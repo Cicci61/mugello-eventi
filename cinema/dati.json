@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-11-27",
+ "controllato": "2026-12-02",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -29,20 +29,7 @@
      "url": "https://www.cinemagaribaldiscarperia.it/"
     }
    ],
-   "film": [
-    {
-     "titolo": "Il canto della foresta",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "21:30"},
-      {"data": "2026-11-28", "ora": "21:30"},
-      {"data": "2026-11-29", "ora": "17:30"},
-      {"data": "2026-11-29", "ora": "21:30"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "don-bosco-borgo",
@@ -69,17 +56,7 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": [
-    {
-     "titolo": "A UFO",
-     "regia": "",
-     "durata": "",
-     "nota": "Il film di Dai Colli Fiorentini. Ingresso a offerta libera, ricavato in beneficenza alla Misericordia di Borgo San Lorenzo; prenotazione consigliata al 349 0734553.",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "21:15"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "giotto-borgo",
@@ -126,16 +103,6 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Wild Horse Nine",
-     "regia": "Martin McDonagh",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-28", "ora": "21:00"},
-      {"data": "2026-11-29", "ora": "21:00"}
-     ]
-    },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "regia": "Jason Hand, Fawn Veerasunthorn",
@@ -195,18 +162,7 @@
      "url": "https://linktr.ee/cinemagiottovicchio"
     }
    ],
-   "film": [
-    {
-     "titolo": "Wild Horse Nine",
-     "regia": "M. McDonagh",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-29", "ora": "17:30"},
-      {"data": "2026-11-29", "ora": "21:30"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "dop-firenzuola",
@@ -230,26 +186,6 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Se domani non torno",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "21:15"},
-      {"data": "2026-11-28", "ora": "21:15"},
-      {"data": "2026-11-29", "ora": "21:15"}
-     ]
-    },
-    {
-     "titolo": "Palestina 36",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-01", "ora": "21:15"}
-     ]
-    },
     {
      "titolo": "Un weekend artificiale",
      "regia": "",
@@ -307,56 +243,26 @@
      "durata": "91 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "18:30"},
-      {"data": "2026-11-25", "ora": "21:00"},
-      {"data": "2026-11-27", "ora": "21:00"},
-      {"data": "2026-11-28", "ora": "16:00"},
-      {"data": "2026-11-28", "ora": "18:45"},
-      {"data": "2026-11-28", "ora": "21:30"},
-      {"data": "2026-11-29", "ora": "17:15"},
-      {"data": "2026-11-29", "ora": "19:15"},
-      {"data": "2026-12-01", "ora": "18:00"},
-      {"data": "2026-12-01", "ora": "21:00"},
-      {"data": "2026-12-02", "ora": "20:30"}
-     ]
-    },
-    {
-     "titolo": "Il rumore delle cose nuove",
-     "regia": "Paolo Genovese",
-     "durata": "113 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-25", "ora": "18:00"},
-      {"data": "2026-11-25", "ora": "21:00"},
-      {"data": "2026-11-28", "ora": "21:00"},
-      {"data": "2026-11-29", "ora": "21:15"}
-     ]
-    },
-    {
-     "titolo": "Se domani non torno",
-     "regia": "Paola Randi",
-     "durata": "107 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "18:00"},
-      {"data": "2026-11-27", "ora": "20:30"},
-      {"data": "2026-11-29", "ora": "21:00"},
-      {"data": "2026-12-01", "ora": "17:30"},
-      {"data": "2026-12-01", "ora": "21:00"}
+      {"data": "2026-12-02", "ora": "20:30"},
+      {"data": "2026-12-04", "ora": "18:30"},
+      {"data": "2026-12-05", "ora": "16:00"},
+      {"data": "2026-12-06", "ora": "21:00"}
      ]
     },
     {
      "titolo": "Hexe - Il regno delle streghe",
      "regia": "Jason Hand, Fawn Veerasunthorn",
      "durata": "103 minuti",
-     "nota": "Sabato 28 alle 16 evento speciale Disney: chi viene vestito da strega riceve un gadget del film.",
+     "nota": "",
      "proiezioni": [
-      {"data": "2026-11-27", "ora": "17:30"},
-      {"data": "2026-11-28", "ora": "16:00"},
-      {"data": "2026-11-28", "ora": "18:00"},
-      {"data": "2026-11-29", "ora": "16:00"},
-      {"data": "2026-11-29", "ora": "18:00"},
-      {"data": "2026-12-02", "ora": "17:30"}
+      {"data": "2026-12-02", "ora": "17:30"},
+      {"data": "2026-12-05", "ora": "18:15"},
+      {"data": "2026-12-05", "ora": "20:30"},
+      {"data": "2026-12-06", "ora": "16:00"},
+      {"data": "2026-12-06", "ora": "18:00"},
+      {"data": "2026-12-07", "ora": "16:30"},
+      {"data": "2026-12-08", "ora": "16:30"},
+      {"data": "2026-12-08", "ora": "18:00"}
      ]
     },
     {
@@ -370,12 +276,59 @@
      ]
     },
     {
+     "titolo": "Succederà questa notte",
+     "regia": "Nanni Moretti",
+     "durata": "103 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-04", "ora": "18:00"},
+      {"data": "2026-12-04", "ora": "21:00"},
+      {"data": "2026-12-05", "ora": "18:00"},
+      {"data": "2026-12-05", "ora": "21:00"},
+      {"data": "2026-12-06", "ora": "15:45"},
+      {"data": "2026-12-06", "ora": "18:30"},
+      {"data": "2026-12-06", "ora": "20:30"},
+      {"data": "2026-12-07", "ora": "18:30"},
+      {"data": "2026-12-07", "ora": "21:00"},
+      {"data": "2026-12-08", "ora": "18:30"},
+      {"data": "2026-12-08", "ora": "20:30"}
+     ]
+    },
+    {
+     "titolo": "Lorenzo - L'incredibile avventura di Jovanotti",
+     "regia": "Dario Zonta, Carlo Zoratti",
+     "durata": "84 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-04", "ora": "21:15"},
+      {"data": "2026-12-07", "ora": "19:00"}
+     ]
+    },
+    {
      "titolo": "La gabbianella e il gatto",
      "regia": "Enzo D'Alò",
      "durata": "85 minuti",
      "nota": "",
      "proiezioni": [
       {"data": "2026-12-05", "ora": "16:00"}
+     ]
+    },
+    {
+     "titolo": "Se domani non torno",
+     "regia": "Paola Randi",
+     "durata": "107 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-07", "ora": "21:00"}
+     ]
+    },
+    {
+     "titolo": "Rocky 4K - 50° anniversario",
+     "regia": "John G. Avildsen",
+     "durata": "119 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-08", "ora": "21:00"}
      ]
     },
     {
@@ -420,84 +373,21 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "16:45"},
-      {"data": "2026-11-25", "ora": "17:30"},
-      {"data": "2026-11-25", "ora": "18:25"},
-      {"data": "2026-11-25", "ora": "19:00"},
-      {"data": "2026-11-25", "ora": "20:15"},
-      {"data": "2026-11-25", "ora": "21:00"},
-      {"data": "2026-11-25", "ora": "21:55"},
-      {"data": "2026-11-26", "ora": "17:20"},
-      {"data": "2026-11-26", "ora": "19:00"},
-      {"data": "2026-11-26", "ora": "20:50"},
-      {"data": "2026-11-26", "ora": "21:45"},
-      {"data": "2026-11-27", "ora": "17:20"},
-      {"data": "2026-11-27", "ora": "19:00"},
-      {"data": "2026-11-27", "ora": "20:50"},
-      {"data": "2026-11-27", "ora": "21:45"},
-      {"data": "2026-11-28", "ora": "18:00"},
-      {"data": "2026-11-28", "ora": "19:00"},
-      {"data": "2026-11-28", "ora": "21:20"},
-      {"data": "2026-11-28", "ora": "22:40"},
-      {"data": "2026-11-29", "ora": "11:10"},
-      {"data": "2026-11-29", "ora": "15:00"},
-      {"data": "2026-11-29", "ora": "17:20"},
-      {"data": "2026-11-29", "ora": "19:00"},
-      {"data": "2026-11-29", "ora": "20:50"},
-      {"data": "2026-11-30", "ora": "17:20"},
-      {"data": "2026-11-30", "ora": "19:00"},
-      {"data": "2026-11-30", "ora": "20:50"}
-     ]
-    },
-    {
-     "titolo": "Ti presento i Fotter",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-25", "ora": "18:50"},
-      {"data": "2026-11-25", "ora": "21:30"},
-      {"data": "2026-11-26", "ora": "16:40"},
-      {"data": "2026-11-26", "ora": "18:45"},
-      {"data": "2026-11-26", "ora": "21:30"},
-      {"data": "2026-11-27", "ora": "17:50"},
-      {"data": "2026-11-27", "ora": "19:30"},
-      {"data": "2026-11-27", "ora": "21:30"},
-      {"data": "2026-11-28", "ora": "16:10"},
-      {"data": "2026-11-28", "ora": "18:50"},
-      {"data": "2026-11-28", "ora": "21:30"},
-      {"data": "2026-11-29", "ora": "16:50"},
-      {"data": "2026-11-29", "ora": "19:30"},
-      {"data": "2026-11-29", "ora": "21:30"},
-      {"data": "2026-11-30", "ora": "16:10"},
-      {"data": "2026-11-30", "ora": "18:50"},
-      {"data": "2026-11-30", "ora": "21:30"}
-     ]
-    },
-    {
-     "titolo": "Un weekend artificiale",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-25", "ora": "16:00"},
-      {"data": "2026-11-25", "ora": "22:30"},
-      {"data": "2026-11-26", "ora": "16:20"},
-      {"data": "2026-11-26", "ora": "18:50"},
-      {"data": "2026-11-26", "ora": "22:40"},
-      {"data": "2026-11-27", "ora": "16:00"},
-      {"data": "2026-11-27", "ora": "17:00"},
-      {"data": "2026-11-27", "ora": "19:15"},
-      {"data": "2026-11-27", "ora": "22:40"},
-      {"data": "2026-11-28", "ora": "14:10"},
-      {"data": "2026-11-28", "ora": "21:50"},
-      {"data": "2026-11-29", "ora": "13:45"},
-      {"data": "2026-11-29", "ora": "16:10"},
-      {"data": "2026-11-29", "ora": "18:35"},
-      {"data": "2026-11-29", "ora": "22:50"},
-      {"data": "2026-11-30", "ora": "18:35"},
-      {"data": "2026-11-30", "ora": "21:50"},
-      {"data": "2026-11-30", "ora": "22:40"}
+      {"data": "2026-12-02", "ora": "16:00"},
+      {"data": "2026-12-02", "ora": "17:20"},
+      {"data": "2026-12-02", "ora": "19:00"},
+      {"data": "2026-12-02", "ora": "19:45"},
+      {"data": "2026-12-02", "ora": "20:50"},
+      {"data": "2026-12-02", "ora": "21:40"},
+      {"data": "2026-12-05", "ora": "14:30"},
+      {"data": "2026-12-05", "ora": "18:15"},
+      {"data": "2026-12-05", "ora": "21:30"},
+      {"data": "2026-12-06", "ora": "17:15"},
+      {"data": "2026-12-06", "ora": "18:20"},
+      {"data": "2026-12-06", "ora": "21:30"},
+      {"data": "2026-12-07", "ora": "21:25"},
+      {"data": "2026-12-08", "ora": "14:55"},
+      {"data": "2026-12-08", "ora": "21:25"}
      ]
     },
     {
@@ -506,25 +396,21 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-26", "ora": "16:10"},
-      {"data": "2026-11-26", "ora": "17:15"},
-      {"data": "2026-11-26", "ora": "18:15"},
-      {"data": "2026-11-26", "ora": "20:00"},
-      {"data": "2026-11-27", "ora": "16:15"},
-      {"data": "2026-11-27", "ora": "17:15"},
-      {"data": "2026-11-27", "ora": "18:50"},
-      {"data": "2026-11-27", "ora": "20:00"},
-      {"data": "2026-11-28", "ora": "14:30"},
-      {"data": "2026-11-28", "ora": "17:15"},
-      {"data": "2026-11-28", "ora": "20:00"},
-      {"data": "2026-11-29", "ora": "14:30"},
-      {"data": "2026-11-29", "ora": "16:20"},
-      {"data": "2026-11-29", "ora": "17:15"},
-      {"data": "2026-11-29", "ora": "20:00"},
-      {"data": "2026-11-30", "ora": "16:20"},
-      {"data": "2026-11-30", "ora": "17:15"},
-      {"data": "2026-11-30", "ora": "19:10"},
-      {"data": "2026-11-30", "ora": "20:00"}
+      {"data": "2026-12-02", "ora": "16:05"},
+      {"data": "2026-12-02", "ora": "17:15"},
+      {"data": "2026-12-02", "ora": "18:45"},
+      {"data": "2026-12-02", "ora": "20:00"},
+      {"data": "2026-12-02", "ora": "21:15"},
+      {"data": "2026-12-05", "ora": "14:50"},
+      {"data": "2026-12-05", "ora": "16:40"},
+      {"data": "2026-12-06", "ora": "12:10"},
+      {"data": "2026-12-06", "ora": "14:50"},
+      {"data": "2026-12-06", "ora": "16:20"},
+      {"data": "2026-12-07", "ora": "16:20"},
+      {"data": "2026-12-07", "ora": "18:10"},
+      {"data": "2026-12-08", "ora": "11:00"},
+      {"data": "2026-12-08", "ora": "14:50"},
+      {"data": "2026-12-08", "ora": "16:20"}
      ]
     },
     {
@@ -533,21 +419,28 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-26", "ora": "16:30"},
-      {"data": "2026-11-26", "ora": "19:20"},
-      {"data": "2026-11-26", "ora": "21:15"},
-      {"data": "2026-11-27", "ora": "16:25"},
-      {"data": "2026-11-27", "ora": "18:30"},
-      {"data": "2026-11-27", "ora": "20:30"},
-      {"data": "2026-11-28", "ora": "16:35"},
-      {"data": "2026-11-28", "ora": "18:35"},
-      {"data": "2026-11-28", "ora": "22:30"},
-      {"data": "2026-11-29", "ora": "15:35"},
-      {"data": "2026-11-29", "ora": "18:00"},
-      {"data": "2026-11-29", "ora": "20:25"},
-      {"data": "2026-11-30", "ora": "16:10"},
-      {"data": "2026-11-30", "ora": "19:25"},
-      {"data": "2026-11-30", "ora": "22:00"}
+      {"data": "2026-12-02", "ora": "16:10"},
+      {"data": "2026-12-02", "ora": "19:05"},
+      {"data": "2026-12-02", "ora": "22:30"},
+      {"data": "2026-12-05", "ora": "22:00"},
+      {"data": "2026-12-06", "ora": "15:45"},
+      {"data": "2026-12-07", "ora": "16:05"},
+      {"data": "2026-12-08", "ora": "11:15"},
+      {"data": "2026-12-08", "ora": "14:15"}
+     ]
+    },
+    {
+     "titolo": "Ti presento i Fotter",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-02", "ora": "16:20"},
+      {"data": "2026-12-02", "ora": "18:35"},
+      {"data": "2026-12-02", "ora": "21:30"},
+      {"data": "2026-12-05", "ora": "22:15"},
+      {"data": "2026-12-06", "ora": "21:50"},
+      {"data": "2026-12-08", "ora": "13:40"}
      ]
     },
     {
@@ -556,34 +449,8 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-26", "ora": "16:00"},
-      {"data": "2026-11-26", "ora": "21:00"},
-      {"data": "2026-11-27", "ora": "16:50"},
-      {"data": "2026-11-27", "ora": "21:00"},
-      {"data": "2026-11-28", "ora": "14:00"},
-      {"data": "2026-11-28", "ora": "21:00"},
-      {"data": "2026-11-29", "ora": "13:20"},
-      {"data": "2026-11-29", "ora": "14:30"},
-      {"data": "2026-11-29", "ora": "21:00"},
-      {"data": "2026-11-30", "ora": "16:45"},
-      {"data": "2026-11-30", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-25", "ora": "16:10"},
-      {"data": "2026-11-25", "ora": "22:30"},
-      {"data": "2026-11-26", "ora": "16:45"},
-      {"data": "2026-11-26", "ora": "22:15"},
-      {"data": "2026-11-28", "ora": "18:55"},
-      {"data": "2026-11-28", "ora": "23:15"},
-      {"data": "2026-11-29", "ora": "14:15"},
-      {"data": "2026-11-29", "ora": "18:40"},
-      {"data": "2026-11-30", "ora": "16:30"}
+      {"data": "2026-12-02", "ora": "16:20"},
+      {"data": "2026-12-02", "ora": "21:00"}
      ]
     },
     {
@@ -592,73 +459,171 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "22:15"},
-      {"data": "2026-11-26", "ora": "19:35"},
-      {"data": "2026-11-27", "ora": "22:10"},
-      {"data": "2026-11-28", "ora": "15:55"},
-      {"data": "2026-11-29", "ora": "11:35"},
-      {"data": "2026-11-29", "ora": "13:30"},
-      {"data": "2026-11-29", "ora": "22:10"},
-      {"data": "2026-11-30", "ora": "22:30"}
+      {"data": "2026-12-02", "ora": "16:25"},
+      {"data": "2026-12-05", "ora": "14:20"},
+      {"data": "2026-12-05", "ora": "21:45"},
+      {"data": "2026-12-06", "ora": "14:30"},
+      {"data": "2026-12-06", "ora": "16:40"},
+      {"data": "2026-12-08", "ora": "12:10"},
+      {"data": "2026-12-08", "ora": "14:35"},
+      {"data": "2026-12-08", "ora": "16:40"}
      ]
     },
     {
-     "titolo": "Il rumore delle cose nuove",
+     "titolo": "Un weekend artificiale",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "16:05"},
-      {"data": "2026-11-26", "ora": "22:30"},
-      {"data": "2026-11-27", "ora": "22:30"},
-      {"data": "2026-11-29", "ora": "22:30"}
+      {"data": "2026-12-02", "ora": "18:35"},
+      {"data": "2026-12-02", "ora": "22:40"},
+      {"data": "2026-12-06", "ora": "13:50"},
+      {"data": "2026-12-06", "ora": "22:35"},
+      {"data": "2026-12-08", "ora": "22:40"}
      ]
     },
     {
-     "titolo": "La luce del mondo",
+     "titolo": "Spider-Man: Brand New Day",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-28", "ora": "15:00"},
-      {"data": "2026-11-28", "ora": "15:45"},
-      {"data": "2026-11-28", "ora": "16:25"}
+      {"data": "2026-12-05", "ora": "17:30"},
+      {"data": "2026-12-05", "ora": "18:50"},
+      {"data": "2026-12-05", "ora": "21:00"},
+      {"data": "2026-12-06", "ora": "11:10"},
+      {"data": "2026-12-06", "ora": "17:30"},
+      {"data": "2026-12-06", "ora": "18:50"},
+      {"data": "2026-12-06", "ora": "21:00"},
+      {"data": "2026-12-07", "ora": "17:30"},
+      {"data": "2026-12-07", "ora": "18:50"},
+      {"data": "2026-12-07", "ora": "21:00"},
+      {"data": "2026-12-08", "ora": "17:30"},
+      {"data": "2026-12-08", "ora": "18:50"},
+      {"data": "2026-12-08", "ora": "21:00"}
      ]
     },
     {
-     "titolo": "Il gatto col cappello",
+     "titolo": "Succederà questa notte",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "11:05"}
+      {"data": "2026-12-05", "ora": "16:00"},
+      {"data": "2026-12-05", "ora": "18:00"},
+      {"data": "2026-12-05", "ora": "20:50"},
+      {"data": "2026-12-06", "ora": "16:10"},
+      {"data": "2026-12-06", "ora": "20:50"},
+      {"data": "2026-12-06", "ora": "22:25"},
+      {"data": "2026-12-07", "ora": "16:10"},
+      {"data": "2026-12-07", "ora": "20:50"},
+      {"data": "2026-12-07", "ora": "22:00"},
+      {"data": "2026-12-08", "ora": "16:05"},
+      {"data": "2026-12-08", "ora": "18:10"},
+      {"data": "2026-12-08", "ora": "20:50"}
      ]
     },
     {
-     "titolo": "La ballata del re delle api",
+     "titolo": "Scrooge e gli spiriti del Natale",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "11:25"}
+      {"data": "2026-12-05", "ora": "15:15"},
+      {"data": "2026-12-05", "ora": "23:25"},
+      {"data": "2026-12-06", "ora": "11:40"},
+      {"data": "2026-12-06", "ora": "14:10"},
+      {"data": "2026-12-07", "ora": "16:30"},
+      {"data": "2026-12-07", "ora": "22:35"},
+      {"data": "2026-12-08", "ora": "11:45"},
+      {"data": "2026-12-08", "ora": "14:00"},
+      {"data": "2026-12-08", "ora": "21:55"}
      ]
     },
     {
-     "titolo": "Paw Patrol: missione dinosauri",
+     "titolo": "Shrek - 25° anniversario",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "11:00"}
+      {"data": "2026-12-05", "ora": "14:00"},
+      {"data": "2026-12-05", "ora": "16:25"},
+      {"data": "2026-12-05", "ora": "19:00"},
+      {"data": "2026-12-06", "ora": "11:45"},
+      {"data": "2026-12-06", "ora": "19:00"},
+      {"data": "2026-12-07", "ora": "19:00"},
+      {"data": "2026-12-08", "ora": "19:00"}
      ]
     },
     {
-     "titolo": "Un tranquillo funerale di famiglia",
+     "titolo": "Il re dei re. La più grande storia mai raccontata",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "11:00"}
+      {"data": "2026-12-05", "ora": "14:00"},
+      {"data": "2026-12-05", "ora": "17:00"},
+      {"data": "2026-12-06", "ora": "17:00"},
+      {"data": "2026-12-07", "ora": "17:00"},
+      {"data": "2026-12-08", "ora": "17:00"}
+     ]
+    },
+    {
+     "titolo": "Kiki - Consegne a domicilio",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-05", "ora": "19:20"},
+      {"data": "2026-12-06", "ora": "11:10"},
+      {"data": "2026-12-06", "ora": "19:20"},
+      {"data": "2026-12-07", "ora": "19:20"},
+      {"data": "2026-12-08", "ora": "11:10"},
+      {"data": "2026-12-08", "ora": "19:20"}
+     ]
+    },
+    {
+     "titolo": "Behemoth! Una vita. Da ricomporre.",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-05", "ora": "19:35"},
+      {"data": "2026-12-06", "ora": "19:35"},
+      {"data": "2026-12-07", "ora": "19:35"},
+      {"data": "2026-12-08", "ora": "19:35"}
+     ]
+    },
+    {
+     "titolo": "Un'altra notte violenta e silenziosa",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-05", "ora": "22:35"},
+      {"data": "2026-12-06", "ora": "22:00"},
+      {"data": "2026-12-07", "ora": "22:20"},
+      {"data": "2026-12-08", "ora": "22:25"}
+     ]
+    },
+    {
+     "titolo": "Taddeo - L'esploratore e la lampada magica",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "11:00"}
+     ]
+    },
+    {
+     "titolo": "Rocky 4K - 50° anniversario",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-07", "ora": "21:10"},
+      {"data": "2026-12-08", "ora": "11:30"},
+      {"data": "2026-12-08", "ora": "21:10"}
      ]
     }
    ]
@@ -686,25 +651,60 @@
    ],
    "film": [
     {
-     "titolo": "You Can See Everything",
-     "regia": "Nathan Fielder, Lance Oppenheim",
-     "durata": "174 minuti",
-     "nota": "Versione originale con sottotitoli in italiano, biglietto unico 15 euro",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "21:00"},
-      {"data": "2026-11-28", "ora": "21:00"},
-      {"data": "2026-11-29", "ora": "21:00"}
-     ]
-    },
-    {
      "titolo": "Hunger Games: L'alba sulla mietitura",
      "regia": "Francis Lawrence",
      "durata": "158 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-11-30", "ora": "21:00"},
-      {"data": "2026-12-01", "ora": "21:00"},
-      {"data": "2026-12-02", "ora": "21:00"}
+      {"data": "2026-12-02", "ora": "21:00"},
+      {"data": "2026-12-03", "ora": "21:00"},
+      {"data": "2026-12-04", "ora": "21:00"},
+      {"data": "2026-12-05", "ora": "21:00"},
+      {"data": "2026-12-06", "ora": "21:00"}
+     ]
+    },
+    {
+     "titolo": "Kiki - Consegne a domicilio 4K",
+     "regia": "Hayao Miyazaki",
+     "durata": "103 minuti",
+     "nota": "Versione restaurata, originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-07", "ora": "21:00"},
+      {"data": "2026-12-08", "ora": "21:00"},
+      {"data": "2026-12-09", "ora": "21:00"}
+     ]
+    },
+    {
+     "titolo": "You Can See Everything",
+     "regia": "Nathan Fielder, Lance Oppenheim",
+     "durata": "174 minuti",
+     "nota": "Versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-13", "ora": "21:00"},
+      {"data": "2026-12-14", "ora": "21:00"}
+     ]
+    },
+    {
+     "titolo": "Dune: Parte Tre",
+     "regia": "Denis Villeneuve",
+     "durata": "150 minuti",
+     "nota": "Versione originale con sottotitoli in italiano; martedì 15 in anteprima",
+     "proiezioni": [
+      {"data": "2026-12-15", "ora": "21:00"},
+      {"data": "2026-12-16", "ora": "21:00"},
+      {"data": "2026-12-17", "ora": "21:00"},
+      {"data": "2026-12-18", "ora": "21:00"},
+      {"data": "2026-12-19", "ora": "21:00"},
+      {"data": "2026-12-20", "ora": "21:00"}
+     ]
+    },
+    {
+     "titolo": "Cambiare l'acqua ai fiori",
+     "regia": "Jean-Pierre Jeunet",
+     "durata": "132 minuti",
+     "nota": "Anteprima, versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-31", "ora": "21:00"}
      ]
     },
     {
@@ -750,46 +750,23 @@
      "titolo": "Fjord",
      "regia": "Cristian Mungiu",
      "durata": "146 minuti",
-     "nota": "Molte proiezioni in versione originale inglese e rumeno con sottotitoli; venerdì 27 alle 21 nella rassegna Buio in sala, cinema e psicanalisi",
+     "nota": "Molte proiezioni in versione originale inglese e rumeno con sottotitoli; sabato 5 alle 16 a seguire cineforum a cura di don Andrea Bigalli",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "16:00"},
-      {"data": "2026-11-25", "ora": "21:15"},
-      {"data": "2026-11-26", "ora": "21:00"},
-      {"data": "2026-11-27", "ora": "16:15"},
-      {"data": "2026-11-27", "ora": "21:00"},
-      {"data": "2026-11-28", "ora": "15:30"},
-      {"data": "2026-11-28", "ora": "18:15"},
-      {"data": "2026-11-28", "ora": "21:15"},
-      {"data": "2026-11-29", "ora": "15:30"},
-      {"data": "2026-11-29", "ora": "18:15"},
       {"data": "2026-12-02", "ora": "16:15"},
       {"data": "2026-12-02", "ora": "21:15"},
       {"data": "2026-12-03", "ora": "16:15"},
       {"data": "2026-12-04", "ora": "16:00"},
       {"data": "2026-12-04", "ora": "18:45"},
-      {"data": "2026-12-04", "ora": "21:30"}
-     ]
-    },
-    {
-     "titolo": "Se domani non torno",
-     "regia": "Paola Randi",
-     "durata": "107 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-25", "ora": "11:00"},
-      {"data": "2026-12-03", "ora": "11:00"}
-     ]
-    },
-    {
-     "titolo": "Lorenzo - L'incredibile avventura di Jovanotti",
-     "regia": "Dario Zonta e Carlo Zoratti",
-     "durata": "84 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "19:00"},
-      {"data": "2026-11-28", "ora": "13:45"},
-      {"data": "2026-11-29", "ora": "11:00"},
-      {"data": "2026-11-30", "ora": "21:00"}
+      {"data": "2026-12-04", "ora": "21:30"},
+      {"data": "2026-12-05", "ora": "16:00"},
+      {"data": "2026-12-05", "ora": "21:30"},
+      {"data": "2026-12-06", "ora": "15:15"},
+      {"data": "2026-12-06", "ora": "18:00"},
+      {"data": "2026-12-07", "ora": "15:15"},
+      {"data": "2026-12-07", "ora": "18:00"},
+      {"data": "2026-12-08", "ora": "18:30"},
+      {"data": "2026-12-08", "ora": "21:15"},
+      {"data": "2026-12-09", "ora": "16:15"}
      ]
     },
     {
@@ -798,9 +775,19 @@
      "durata": "115 minuti",
      "nota": "Versione restaurata",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "13:00"},
-      {"data": "2026-11-30", "ora": "16:00"},
       {"data": "2026-12-02", "ora": "19:00"}
+     ]
+    },
+    {
+     "titolo": "Se domani non torno",
+     "regia": "Paola Randi",
+     "durata": "107 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-03", "ora": "11:00"},
+      {"data": "2026-12-05", "ora": "19:15"},
+      {"data": "2026-12-06", "ora": "13:15"},
+      {"data": "2026-12-08", "ora": "13:15"}
      ]
     },
     {
@@ -809,7 +796,6 @@
      "durata": "82 minuti",
      "nota": "Versione originale inglese con sottotitoli, rassegna Ti amo Sean Baker",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "21:00"},
       {"data": "2026-12-03", "ora": "19:00"}
      ]
     },
@@ -819,7 +805,61 @@
      "durata": "145 minuti",
      "nota": "Versione originale francese con sottotitoli",
      "proiezioni": [
-      {"data": "2026-12-03", "ora": "21:00"}
+      {"data": "2026-12-03", "ora": "21:00"},
+      {"data": "2026-12-08", "ora": "10:30"}
+     ]
+    },
+    {
+     "titolo": "Gli uccelli del Monte Qaf",
+     "regia": "Morteza Ahmadvand e Firouzeh Khosrovani",
+     "durata": "80 minuti",
+     "nota": "Versione originale persiano con sottotitoli; domenica 6 alla presenza dei registi",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "11:00"},
+      {"data": "2026-12-08", "ora": "15:15"}
+     ]
+    },
+    {
+     "titolo": "Starlet",
+     "regia": "Sean Baker",
+     "durata": "103 minuti",
+     "nota": "Versione originale inglese con sottotitoli, rassegna Ti amo Sean Baker",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "21:00"},
+      {"data": "2026-12-09", "ora": "19:00"}
+     ]
+    },
+    {
+     "titolo": "Il caso Marie Claire",
+     "regia": "Lauriane Escaffre e Yvo Muller",
+     "durata": "102 minuti",
+     "nota": "Alcune proiezioni in versione originale francese con sottotitoli",
+     "proiezioni": [
+      {"data": "2026-12-07", "ora": "21:00"},
+      {"data": "2026-12-10", "ora": "16:30"},
+      {"data": "2026-12-10", "ora": "21:00"},
+      {"data": "2026-12-11", "ora": "17:00"},
+      {"data": "2026-12-11", "ora": "19:00"}
+     ]
+    },
+    {
+     "titolo": "Lorenzo - L'incredibile avventura di Jovanotti",
+     "regia": "Dario Zonta e Carlo Zoratti",
+     "durata": "84 minuti",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-08", "ora": "16:50"}
+     ]
+    },
+    {
+     "titolo": "I Swear - È più forte di me",
+     "regia": "Kirk Jones",
+     "durata": "120 minuti",
+     "nota": "Versione originale inglese con sottotitoli; venerdì 11 nella rassegna Buio in sala",
+     "proiezioni": [
+      {"data": "2026-12-09", "ora": "21:00"},
+      {"data": "2026-12-10", "ora": "18:30"},
+      {"data": "2026-12-11", "ora": "21:00"}
      ]
     }
    ]
@@ -847,92 +887,21 @@
    ],
    "film": [
     {
-     "titolo": "La ballata del re delle api",
+     "titolo": "Il canto della foresta",
      "regia": "",
      "durata": "",
-     "nota": "Venerdì 27 e martedì 1 dicembre in versione originale sottotitolata",
+     "nota": "",
      "proiezioni": [
-      {"data": "2026-11-25", "ora": "14:30"},
-      {"data": "2026-11-26", "ora": "16:30"},
-      {"data": "2026-11-27", "ora": "19:00"},
-      {"data": "2026-11-28", "ora": "21:15"},
-      {"data": "2026-11-29", "ora": "17:00"},
-      {"data": "2026-12-01", "ora": "21:15"}
+      {"data": "2026-12-02", "ora": "15:00"}
      ]
     },
     {
      "titolo": "L'essere amato",
      "regia": "",
      "durata": "",
-     "nota": "Giovedì 26 in versione originale sottotitolata",
+     "nota": "",
      "proiezioni": [
-      {"data": "2026-11-26", "ora": "19:00"},
-      {"data": "2026-11-27", "ora": "16:30"},
-      {"data": "2026-11-28", "ora": "17:00"},
-      {"data": "2026-11-30", "ora": "16:00"},
       {"data": "2026-12-02", "ora": "16:45"}
-     ]
-    },
-    {
-     "titolo": "Lorenzo - L'incredibile avventura di Jovanotti",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-26", "ora": "21:30"},
-      {"data": "2026-11-27", "ora": "21:30"},
-      {"data": "2026-11-28", "ora": "19:30"},
-      {"data": "2026-11-29", "ora": "21:30"}
-     ]
-    },
-    {
-     "titolo": "Il canto della foresta",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "14:45"},
-      {"data": "2026-11-28", "ora": "15:15"},
-      {"data": "2026-11-29", "ora": "15:15"},
-      {"data": "2026-11-30", "ora": "18:30"},
-      {"data": "2026-12-01", "ora": "15:45"},
-      {"data": "2026-12-02", "ora": "15:00"}
-     ]
-    },
-    {
-     "titolo": "Shaun, vita da pecora: operazione Z.U.C.C.A.",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-28", "ora": "11:00"}
-     ]
-    },
-    {
-     "titolo": "Alice nel paese di coloni",
-     "regia": "",
-     "durata": "",
-     "nota": "Versione originale sottotitolata",
-     "proiezioni": [
-      {"data": "2026-11-29", "ora": "19:30"}
-     ]
-    },
-    {
-     "titolo": "La zona di interesse",
-     "regia": "",
-     "durata": "",
-     "nota": "Serata Ecce Pizze; a seguire Palestina 36",
-     "proiezioni": [
-      {"data": "2026-11-30", "ora": "20:30"}
-     ]
-    },
-    {
-     "titolo": "Sorry We Missed You",
-     "regia": "",
-     "durata": "",
-     "nota": "Rassegna Lavorare stanca",
-     "proiezioni": [
-      {"data": "2026-12-01", "ora": "17:30"}
      ]
     },
     {
@@ -948,31 +917,50 @@
      "titolo": "Radio Praga",
      "regia": "",
      "durata": "",
-     "nota": "Mercoledì 2 in versione originale sottotitolata; gli altri orari sul sito della sala",
+     "nota": "Mercoledì 2 e venerdì 4 in versione originale sottotitolata; dal 10 dicembre gli orari sul sito della sala",
      "proiezioni": [
       {"data": "2026-12-02", "ora": "21:15"},
-      {"data": "2026-12-03", "ora": ""},
-      {"data": "2026-12-04", "ora": ""},
-      {"data": "2026-12-05", "ora": ""},
-      {"data": "2026-12-06", "ora": ""},
-      {"data": "2026-12-07", "ora": ""},
-      {"data": "2026-12-08", "ora": ""},
-      {"data": "2026-12-09", "ora": ""}
+      {"data": "2026-12-03", "ora": "21:15"},
+      {"data": "2026-12-04", "ora": "21:15"},
+      {"data": "2026-12-05", "ora": "14:45"},
+      {"data": "2026-12-05", "ora": "19:15"},
+      {"data": "2026-12-06", "ora": "16:30"},
+      {"data": "2026-12-07", "ora": "18:45"},
+      {"data": "2026-12-08", "ora": "16:30"},
+      {"data": "2026-12-09", "ora": "18:30"},
+      {"data": "2026-12-10", "ora": ""},
+      {"data": "2026-12-11", "ora": ""},
+      {"data": "2026-12-12", "ora": ""},
+      {"data": "2026-12-13", "ora": ""},
+      {"data": "2026-12-14", "ora": ""},
+      {"data": "2026-12-15", "ora": ""}
      ]
     },
     {
      "titolo": "Club Kid",
      "regia": "",
      "durata": "",
-     "nota": "Gli orari sul sito della sala",
+     "nota": "Le proiezioni serali dal 4 al 9 dicembre (19 di venerdì 4, 21.30 di sabato, 21.15 di domenica, lunedì e martedì, 21 di mercoledì 9) in versione originale sottotitolata; dal 10 dicembre gli orari sul sito della sala",
      "proiezioni": [
-      {"data": "2026-12-03", "ora": ""},
-      {"data": "2026-12-04", "ora": ""},
-      {"data": "2026-12-05", "ora": ""},
-      {"data": "2026-12-06", "ora": ""},
-      {"data": "2026-12-07", "ora": ""},
-      {"data": "2026-12-08", "ora": ""},
-      {"data": "2026-12-09", "ora": ""}
+      {"data": "2026-12-03", "ora": "16:45"},
+      {"data": "2026-12-04", "ora": "15:00"},
+      {"data": "2026-12-04", "ora": "19:00"},
+      {"data": "2026-12-05", "ora": "17:00"},
+      {"data": "2026-12-05", "ora": "21:30"},
+      {"data": "2026-12-06", "ora": "19:00"},
+      {"data": "2026-12-06", "ora": "21:15"},
+      {"data": "2026-12-07", "ora": "15:00"},
+      {"data": "2026-12-07", "ora": "21:15"},
+      {"data": "2026-12-08", "ora": "19:00"},
+      {"data": "2026-12-08", "ora": "21:15"},
+      {"data": "2026-12-09", "ora": "16:15"},
+      {"data": "2026-12-09", "ora": "21:00"},
+      {"data": "2026-12-10", "ora": ""},
+      {"data": "2026-12-11", "ora": ""},
+      {"data": "2026-12-12", "ora": ""},
+      {"data": "2026-12-13", "ora": ""},
+      {"data": "2026-12-14", "ora": ""},
+      {"data": "2026-12-15", "ora": ""}
      ]
     },
     {
@@ -990,9 +978,34 @@
      "durata": "",
      "nota": "Sabato 5 nella rassegna per ragazzi Un mondo da A(ni)mare",
      "proiezioni": [
-      {"data": "2026-12-04", "ora": "15:00"},
+      {"data": "2026-12-04", "ora": "17:15"},
       {"data": "2026-12-05", "ora": "11:00"},
-      {"data": "2026-12-06", "ora": "15:00"}
+      {"data": "2026-12-06", "ora": "15:00"},
+      {"data": "2026-12-07", "ora": "17:15"},
+      {"data": "2026-12-08", "ora": "15:00"}
+     ]
+    },
+    {
+     "titolo": "Il corsetto - Iron boy",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "11:00"}
+     ]
+    },
+    {
+     "titolo": "Fjord",
+     "regia": "",
+     "durata": "",
+     "nota": "Gli orari sul sito della sala",
+     "proiezioni": [
+      {"data": "2026-12-10", "ora": ""},
+      {"data": "2026-12-11", "ora": ""},
+      {"data": "2026-12-12", "ora": ""},
+      {"data": "2026-12-13", "ora": ""},
+      {"data": "2026-12-14", "ora": ""},
+      {"data": "2026-12-15", "ora": ""}
      ]
     },
     {
@@ -1038,35 +1051,17 @@
    ],
    "film": [
     {
-     "titolo": "Minotaur - Nel labirinto del potere",
+     "titolo": "River to River - Florence Indian Film Festival 2026",
      "regia": "",
      "durata": "",
-     "nota": "",
+     "nota": "Il programma giorno per giorno è sul sito della sala",
      "proiezioni": [
-      {"data": "2026-11-27", "ora": "18:00"},
-      {"data": "2026-11-28", "ora": "20:30"},
-      {"data": "2026-12-01", "ora": "16:00"},
-      {"data": "2026-12-02", "ora": "20:30"}
-     ]
-    },
-    {
-     "titolo": "The Girl Next Door",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-27", "ora": "20:30"}
-     ]
-    },
-    {
-     "titolo": "Fjord",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-11-28", "ora": "18:00"},
-      {"data": "2026-12-02", "ora": "18:00"},
-      {"data": "2026-12-03", "ora": "20:30"}
+      {"data": "2026-12-02", "ora": ""},
+      {"data": "2026-12-03", "ora": ""},
+      {"data": "2026-12-05", "ora": ""},
+      {"data": "2026-12-06", "ora": ""},
+      {"data": "2026-12-07", "ora": ""},
+      {"data": "2026-12-08", "ora": ""}
      ]
     },
     {
@@ -1075,53 +1070,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-11-29", "ora": "21:00"},
-      {"data": "2026-12-02", "ora": "16:30"}
-     ]
-    },
-    {
-     "titolo": "River to River - Florence Indian Film Festival 2026",
-     "regia": "",
-     "durata": "",
-     "nota": "Il programma giorno per giorno è sul sito della sala",
-     "proiezioni": [
-      {"data": "2026-11-30", "ora": ""}
-     ]
-    },
-    {
-     "titolo": "Le cose che posso cambiare",
-     "regia": "Serena Mannelli e Federico Micali",
-     "durata": "79 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-01", "ora": "18:30"}
-     ]
-    },
-    {
-     "titolo": "Comrades: Almost a Love Story",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-01", "ora": "20:30"}
-     ]
-    },
-    {
-     "titolo": "Dobbiamo rassegnarci alla legge del più forte?",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "10:00"}
-     ]
-    },
-    {
-     "titolo": "Bats & Bugs",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-03", "ora": "17:00"}
+      {"data": "2026-12-04", "ora": "21:00"}
      ]
     }
    ]
