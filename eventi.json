@@ -1,258 +1,308 @@
 {
- "edizione": "27-29nov2026",
- "titolo": "27–29 novembre 2026",
- "url": "https://mugelloeventi.it/weekend/27-29nov2026/",
+ "edizione": "4-8dic2026",
+ "titolo": "4–8 dicembre 2026",
+ "url": "https://mugelloeventi.it/weekend/4-8dic2026/",
  "aggiornato": "2026-12-02",
  "eventi": [
   {
-   "titolo": "«Se le donne abbassassero le braccia, il cielo cadrebbe»",
-   "quando": "Venerdì 27 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-27",
-   "luogo": "Atrio del Comune, piazza Dante 2, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/se-le-donne-abbassassero-le-braccia-il-cielo-cadrebbe/"
-  },
-  {
-   "titolo": "«Il canto della foresta»",
-   "quando": "Da venerdì 27 a domenica 29 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-29",
-   "luogo": "Cinema Garibaldi, largo De André, Scarperia",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/il-canto-della-foresta/"
-  },
-  {
-   "titolo": "«Suoni e parole», laboratorio sulla canzone",
-   "quando": "Venerdì 27 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-27",
-   "luogo": "Centro d'Incontro, piazza Dante 33, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/suoni-e-parole-laboratorio-sulla-canzone/"
-  },
-  {
-   "titolo": "«A tavola con il cuore», cena di solidarietà",
-   "quando": "Venerdì 27 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-27",
-   "luogo": "Circolo Arci di Pelago",
-   "comune": "Pelago",
-   "cslug": "pelago",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/a-tavola-con-il-cuore-cena-di-solidarieta/"
-  },
-  {
-   "titolo": "Sagra del Tortello, Polenta e Cinghiale (fino a domenica)",
-   "quando": "Venerdì 27 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-27",
-   "luogo": "Stadio comunale, viale Hanoi, Pontassieve",
+   "titolo": "La Lanterna della Pace",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Piazza Vittorio Emanuele II, Pontassieve",
    "comune": "Pontassieve",
    "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/sagra-del-tortello-polenta-e-cinghiale/"
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/la-lanterna-della-pace/"
   },
   {
-   "titolo": "Baratto Kid e Regalo Sospeso, raccolta",
-   "quando": "Venerdì 27 novembre 2026",
-   "inizio": "2026-11-27",
-   "fine": "2026-11-27",
-   "luogo": "Pro Loco, via Giovanni della Casa, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/baratto-kid-e-regalo-sospeso-raccolta/"
-  },
-  {
-   "titolo": "Si apre la mostra su Giovanni delle Bande Nere",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Palazzo dei Vicari, Scarperia",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/si-apre-la-mostra-su-giovanni-delle-bande-nere/"
-  },
-  {
-   "titolo": "«Roccu u Stortu», Fulvio Cauteruccio",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Spazio Brizzolari, viale Kennedy 188, Scarperia",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/roccu-u-stortu-fulvio-cauteruccio/"
-  },
-  {
-   "titolo": "ArtigianArte",
-   "quando": "Sabato 28 e domenica 29 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-29",
-   "luogo": "Centro storico, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/artigianarte/"
-  },
-  {
-   "titolo": "Pista di pattinaggio sul ghiaccio, inaugurazione",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Foro Boario, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/pista-di-pattinaggio-sul-ghiaccio-inaugurazione/"
-  },
-  {
-   "titolo": "«Don't Panic, Run!» con Matteo Lucii",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Monastero di Santa Caterina, via San Francesco 5, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/don-t-panic-run-con-matteo-lucii/"
-  },
-  {
-   "titolo": "Convegno «Mugello, paesaggio in trasformazione»",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Auditorium Istituto Giotto Ulivi, via Caiani 64/66, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/convegno-mugello-paesaggio-in-trasformazione/"
-  },
-  {
-   "titolo": "«La Repubblica nasce con le donne»",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Saletta Pio La Torre, via Giotto 17, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/la-repubblica-nasce-con-le-donne/"
-  },
-  {
-   "titolo": "«Fili di donne, trame di libertà»",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Circolo di Casaglia, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/fili-di-donne-trame-di-liberta/"
-  },
-  {
-   "titolo": "Corteo «La responsabilità di esserci»",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Partenza dal Circolo Arci Rinascita 72, piazza Unità d'Italia, San Francesco (Pelago)",
-   "comune": "Pelago",
-   "cslug": "pelago",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/corteo-la-responsabilita-di-esserci/"
-  },
-  {
-   "titolo": "«Riconoscere, prevenire, proteggere»",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Sala Vangi, Palazzo Pretorio, Barberino di Mugello",
-   "comune": "Barberino di Mugello",
-   "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/riconoscere-prevenire-proteggere/"
-  },
-  {
-   "titolo": "«Una questione delicata» (anche dom)",
-   "quando": "Sabato 28 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-28",
-   "luogo": "Piccolo Teatro, piazza Umberto I, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/una-questione-delicata/"
-  },
-  {
-   "titolo": "Sagra della Polenta e Sapori d'inverno",
-   "quando": "Sabato 28 e domenica 29 novembre 2026",
-   "inizio": "2026-11-28",
-   "fine": "2026-11-29",
-   "luogo": "Croce Azzurra, piazza Sergio Chiari 5, Sieci",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/sagra-della-polenta-e-sapori-d-inverno/"
-  },
-  {
-   "titolo": "Mercatino di Natale a San Godenzo",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
-   "luogo": "Le piazze di San Godenzo",
-   "comune": "San Godenzo",
-   "cslug": "san-godenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/mercatino-di-natale-a-san-godenzo/"
-  },
-  {
-   "titolo": "Red Ride, la pedalata contro la violenza",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
-   "luogo": "Davanti al Comune, piazza Dante, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/red-ride-la-pedalata-contro-la-violenza/"
-  },
-  {
-   "titolo": "«Voci che non si spengono»",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
-   "luogo": "Pieve di San Clemente, piazza Cavalcanti 1/A, Pelago",
-   "comune": "Pelago",
-   "cslug": "pelago",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/voci-che-non-si-spengono/"
-  },
-  {
-   "titolo": "«Peter Pan» per i più piccoli",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
+   "titolo": "«Le donne che amano muoiono»",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
    "luogo": "Teatro Corsini, Barberino di Mugello",
    "comune": "Barberino di Mugello",
    "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/peter-pan-per-i-piu-piccoli/"
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/le-donne-che-amano-muoiono/"
   },
   {
-   "titolo": "Festa del patrono a Sant'Andrea a Camoggiano",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
-   "luogo": "Chiesa di Sant'Andrea a Camoggiano, Barberino di Mugello",
-   "comune": "Barberino di Mugello",
-   "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/festa-del-patrono-a-sant-andrea-a-camoggiano/"
+   "titolo": "Lois Pryce, «Un viaggio rivoluzionario»",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Biblioteca comunale, piazza Garibaldi 10, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/lois-pryce-un-viaggio-rivoluzionario/"
   },
   {
-   "titolo": "«La memoria è il nostro futuro»",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
+   "titolo": "«Suoni e parole», ultimo incontro",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Centro d'Incontro, piazza Dante 33, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/suoni-e-parole-ultimo-incontro/"
+  },
+  {
+   "titolo": "Mercatino dei libri di Natale",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Biblioteca G.C. Montagni, piazza Trieste 3, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/mercatino-dei-libri-di-natale/"
+  },
+  {
+   "titolo": "Baratto Kid, ultima raccolta",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Pro Loco, via Giovanni della Casa, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/baratto-kid-ultima-raccolta/"
+  },
+  {
+   "titolo": "Pista sul ghiaccio (tutti i giorni)",
+   "quando": "Venerdì 4 dicembre 2026",
+   "inizio": "2026-12-04",
+   "fine": "2026-12-04",
+   "luogo": "Foro Boario, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/pista-sul-ghiaccio/"
+  },
+  {
+   "titolo": "Borgo DiVino Wine Festival",
+   "quando": "Sabato 5 e domenica 6 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-06",
+   "luogo": "Autodromo Internazionale del Mugello",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/borgo-divino-wine-festival/"
+  },
+  {
+   "titolo": "Atmosfere d'inverno in Palazzo",
+   "quando": "Sabato 5 e domenica 6 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-06",
    "luogo": "Palazzo dei Vicari, Scarperia",
    "comune": "Scarperia e San Piero",
    "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/la-memoria-e-il-nostro-futuro/"
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/atmosfere-d-inverno-in-palazzo/"
   },
   {
-   "titolo": "«Storie ai margini», cineforum",
-   "quando": "Domenica 29 novembre 2026",
-   "inizio": "2026-11-29",
-   "fine": "2026-11-29",
-   "luogo": "Sede di Ellera, via San Donato 6, Polcanto",
+   "titolo": "Claude Monet con Paolo Marini",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Saletta Pio La Torre, via Giotto 17, Borgo San Lorenzo",
    "comune": "Borgo San Lorenzo",
    "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/27-29nov2026/storie-ai-margini-cineforum/"
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/claude-monet-con-paolo-marini/"
+  },
+  {
+   "titolo": "Una conversazione su Pinocchio",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Convento di Quadalto, Palazzuolo sul Senio",
+   "comune": "Palazzuolo sul Senio",
+   "cslug": "palazzuolo-sul-senio",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/una-conversazione-su-pinocchio/"
+  },
+  {
+   "titolo": "Cortina a Dicomano",
+   "quando": "Da sabato 5 a martedì 8 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-08",
+   "luogo": "Piazza Buonamici, Dicomano",
+   "comune": "Dicomano",
+   "cslug": "dicomano",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/cortina-a-dicomano/"
+  },
+  {
+   "titolo": "«Ti porto nell'anima»",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Oratorio della Compagnia, San Piero a Sieve",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/ti-porto-nell-anima/"
+  },
+  {
+   "titolo": "«Una questione delicata»",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Piccolo Teatro, piazza Umberto I 46, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/una-questione-delicata/"
+  },
+  {
+   "titolo": "«La gabbianella e il gatto»",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Teatro Cinema Italia, via Tanzini 48, Pontassieve",
+   "comune": "Pontassieve",
+   "cslug": "pontassieve",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/la-gabbianella-e-il-gatto/"
+  },
+  {
+   "titolo": "«Un libro sotto il cielo di Natale»",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Chiesa di San Giusto, Falgano (Rufina)",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/un-libro-sotto-il-cielo-di-natale/"
+  },
+  {
+   "titolo": "«Io sono così», lettura per bambini",
+   "quando": "Sabato 5 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-05",
+   "luogo": "Libreria Capitolo 7, Barberino di Mugello",
+   "comune": "Barberino di Mugello",
+   "cslug": "barberino-di-mugello",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/io-sono-cosi-lettura-per-bambini/"
+  },
+  {
+   "titolo": "Mercatini di Natale in Villa",
+   "quando": "Sabato 5 e domenica 6 dicembre 2026",
+   "inizio": "2026-12-05",
+   "fine": "2026-12-06",
+   "luogo": "Villa Poggio Reale, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/mercatini-di-natale-in-villa/"
+  },
+  {
+   "titolo": "Collezionisti in piazza",
+   "quando": "Domenica 6 dicembre 2026",
+   "inizio": "2026-12-06",
+   "fine": "2026-12-06",
+   "luogo": "Centro storico di Scarperia",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/collezionisti-in-piazza/"
+  },
+  {
+   "titolo": "Marrone d'inverno",
+   "quando": "Domenica 6 dicembre 2026",
+   "inizio": "2026-12-06",
+   "fine": "2026-12-06",
+   "luogo": "Centro storico di Marradi",
+   "comune": "Marradi",
+   "cslug": "marradi",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/marrone-d-inverno/"
+  },
+  {
+   "titolo": "Frozen Celebration",
+   "quando": "Domenica 6 dicembre 2026",
+   "inizio": "2026-12-06",
+   "fine": "2026-12-06",
+   "luogo": "Centro storico di Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/frozen-celebration/"
+  },
+  {
+   "titolo": "Stella del Natale",
+   "quando": "Lunedì 7 e martedì 8 dicembre 2026",
+   "inizio": "2026-12-07",
+   "fine": "2026-12-08",
+   "luogo": "Centro storico di Vicchio",
+   "comune": "Vicchio",
+   "cslug": "vicchio",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/stella-del-natale/"
+  },
+  {
+   "titolo": "Incontro per neogenitori",
+   "quando": "Lunedì 7 dicembre 2026",
+   "inizio": "2026-12-07",
+   "fine": "2026-12-07",
+   "luogo": "Misericordia, largo Antonio Frilli 1/2, San Piero a Sieve",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/incontro-per-neogenitori/"
+  },
+  {
+   "titolo": "Natale a San Piero e «Note di Luce»",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Via Provinciale e Pieve di San Piero a Sieve",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/natale-a-san-piero-e-note-di-luce/"
+  },
+  {
+   "titolo": "Natale in Corso",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Piazza Cavour e corso Corsini, Barberino di Mugello",
+   "comune": "Barberino di Mugello",
+   "cslug": "barberino-di-mugello",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/natale-in-corso/"
+  },
+  {
+   "titolo": "Albero di Natale e «L'arte di vestire la storia»",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Piazza dei Vicari, Scarperia",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/albero-di-natale-e-l-arte-di-vestire-la-storia/"
+  },
+  {
+   "titolo": "Requiem di Mozart",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Pieve di San Lorenzo, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/requiem-di-mozart/"
+  },
+  {
+   "titolo": "L'8 a Londa",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Piazza Umberto I, Londa",
+   "comune": "Londa",
+   "cslug": "londa",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/l-8-a-londa/"
+  },
+  {
+   "titolo": "Aspettando il Natale",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Palazzo comunale, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/aspettando-il-natale/"
+  },
+  {
+   "titolo": "Baratto Kid, lo scambio",
+   "quando": "Martedì 8 dicembre 2026",
+   "inizio": "2026-12-08",
+   "fine": "2026-12-08",
+   "luogo": "Piazza Garibaldi, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/4-8dic2026/baratto-kid-lo-scambio/"
   }
  ]
 }
