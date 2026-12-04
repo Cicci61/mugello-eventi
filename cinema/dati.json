@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-12-02",
+ "controllato": "2026-12-04",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -29,7 +29,20 @@
      "url": "https://www.cinemagaribaldiscarperia.it/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Fjord",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-04", "ora": "21:30"},
+      {"data": "2026-12-05", "ora": "21:30"},
+      {"data": "2026-12-06", "ora": "17:30"},
+      {"data": "2026-12-06", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "don-bosco-borgo",
@@ -56,7 +69,32 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Novembre 1963 - L'assassinio di J.F. Kennedy",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-05", "ora": "21:30"},
+      {"data": "2026-12-06", "ora": "21:30"},
+      {"data": "2026-12-07", "ora": "21:30"},
+      {"data": "2026-12-08", "ora": "21:30"}
+     ]
+    },
+    {
+     "titolo": "Hexe - Il regno delle streghe",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "17:30"},
+      {"data": "2026-12-07", "ora": "17:30"},
+      {"data": "2026-12-08", "ora": "15:00"},
+      {"data": "2026-12-08", "ora": "17:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "giotto-borgo",
@@ -162,7 +200,18 @@
      "url": "https://linktr.ee/cinemagiottovicchio"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Se domani non torno",
+     "regia": "Paola Randi",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "17:30"},
+      {"data": "2026-12-06", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "dop-firenzuola",
@@ -208,6 +257,38 @@
       {"data": "2026-12-07", "ora": "21:15"},
       {"data": "2026-12-08", "ora": "17:00"}
      ]
+    },
+    {
+     "titolo": "Il rumore delle cose nuove",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-11", "ora": "21:15"},
+      {"data": "2026-12-12", "ora": "21:15"},
+      {"data": "2026-12-13", "ora": "21:15"}
+     ]
+    },
+    {
+     "titolo": "I figli della scimmia",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-14", "ora": "20:45"}
+     ]
+    },
+    {
+     "titolo": "Succederà questa notte",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-18", "ora": "21:15"},
+      {"data": "2026-12-19", "ora": "21:15"},
+      {"data": "2026-12-20", "ora": "17:00"},
+      {"data": "2026-12-20", "ora": "21:15"}
+     ]
     }
    ]
   },
@@ -243,7 +324,6 @@
      "durata": "91 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "20:30"},
       {"data": "2026-12-04", "ora": "18:30"},
       {"data": "2026-12-05", "ora": "16:00"},
       {"data": "2026-12-06", "ora": "21:00"}
@@ -255,7 +335,6 @@
      "durata": "103 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "17:30"},
       {"data": "2026-12-05", "ora": "18:15"},
       {"data": "2026-12-05", "ora": "20:30"},
       {"data": "2026-12-06", "ora": "16:00"},
@@ -263,16 +342,6 @@
       {"data": "2026-12-07", "ora": "16:30"},
       {"data": "2026-12-08", "ora": "16:30"},
       {"data": "2026-12-08", "ora": "18:00"}
-     ]
-    },
-    {
-     "titolo": "Il Bhutan e la felicità",
-     "regia": "Arun Bhattarai, Dorottya Zurbò",
-     "durata": "93 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-03", "ora": "17:30"},
-      {"data": "2026-12-03", "ora": "21:00"}
      ]
     },
     {
@@ -373,12 +442,9 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:00"},
-      {"data": "2026-12-02", "ora": "17:20"},
-      {"data": "2026-12-02", "ora": "19:00"},
-      {"data": "2026-12-02", "ora": "19:45"},
-      {"data": "2026-12-02", "ora": "20:50"},
-      {"data": "2026-12-02", "ora": "21:40"},
+      {"data": "2026-12-04", "ora": "18:35"},
+      {"data": "2026-12-04", "ora": "20:30"},
+      {"data": "2026-12-04", "ora": "21:30"},
       {"data": "2026-12-05", "ora": "14:30"},
       {"data": "2026-12-05", "ora": "18:15"},
       {"data": "2026-12-05", "ora": "21:30"},
@@ -396,11 +462,8 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:05"},
-      {"data": "2026-12-02", "ora": "17:15"},
-      {"data": "2026-12-02", "ora": "18:45"},
-      {"data": "2026-12-02", "ora": "20:00"},
-      {"data": "2026-12-02", "ora": "21:15"},
+      {"data": "2026-12-04", "ora": "16:40"},
+      {"data": "2026-12-04", "ora": "17:45"},
       {"data": "2026-12-05", "ora": "14:50"},
       {"data": "2026-12-05", "ora": "16:40"},
       {"data": "2026-12-06", "ora": "12:10"},
@@ -419,9 +482,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:10"},
-      {"data": "2026-12-02", "ora": "19:05"},
-      {"data": "2026-12-02", "ora": "22:30"},
+      {"data": "2026-12-04", "ora": "22:35"},
       {"data": "2026-12-05", "ora": "22:00"},
       {"data": "2026-12-06", "ora": "15:45"},
       {"data": "2026-12-07", "ora": "16:05"},
@@ -435,22 +496,11 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:20"},
-      {"data": "2026-12-02", "ora": "18:35"},
-      {"data": "2026-12-02", "ora": "21:30"},
+      {"data": "2026-12-04", "ora": "16:20"},
+      {"data": "2026-12-04", "ora": "21:55"},
       {"data": "2026-12-05", "ora": "22:15"},
       {"data": "2026-12-06", "ora": "21:50"},
       {"data": "2026-12-08", "ora": "13:40"}
-     ]
-    },
-    {
-     "titolo": "Lorenzo - L'incredibile avventura di Jovanotti",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:20"},
-      {"data": "2026-12-02", "ora": "21:00"}
      ]
     },
     {
@@ -459,7 +509,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:25"},
+      {"data": "2026-12-04", "ora": "16:10"},
       {"data": "2026-12-05", "ora": "14:20"},
       {"data": "2026-12-05", "ora": "21:45"},
       {"data": "2026-12-06", "ora": "14:30"},
@@ -475,8 +525,6 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "18:35"},
-      {"data": "2026-12-02", "ora": "22:40"},
       {"data": "2026-12-06", "ora": "13:50"},
       {"data": "2026-12-06", "ora": "22:35"},
       {"data": "2026-12-08", "ora": "22:40"}
@@ -488,6 +536,9 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "17:30"},
+      {"data": "2026-12-04", "ora": "18:50"},
+      {"data": "2026-12-04", "ora": "21:00"},
       {"data": "2026-12-05", "ora": "17:30"},
       {"data": "2026-12-05", "ora": "18:50"},
       {"data": "2026-12-05", "ora": "21:00"},
@@ -509,6 +560,9 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "16:00"},
+      {"data": "2026-12-04", "ora": "18:15"},
+      {"data": "2026-12-04", "ora": "20:50"},
       {"data": "2026-12-05", "ora": "16:00"},
       {"data": "2026-12-05", "ora": "18:00"},
       {"data": "2026-12-05", "ora": "20:50"},
@@ -529,6 +583,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "22:10"},
       {"data": "2026-12-05", "ora": "15:15"},
       {"data": "2026-12-05", "ora": "23:25"},
       {"data": "2026-12-06", "ora": "11:40"},
@@ -546,6 +601,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "19:00"},
       {"data": "2026-12-05", "ora": "14:00"},
       {"data": "2026-12-05", "ora": "16:25"},
       {"data": "2026-12-05", "ora": "19:00"},
@@ -561,6 +617,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "17:00"},
       {"data": "2026-12-05", "ora": "14:00"},
       {"data": "2026-12-05", "ora": "17:00"},
       {"data": "2026-12-06", "ora": "17:00"},
@@ -574,6 +631,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "19:20"},
       {"data": "2026-12-05", "ora": "19:20"},
       {"data": "2026-12-06", "ora": "11:10"},
       {"data": "2026-12-06", "ora": "19:20"},
@@ -588,6 +646,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "19:35"},
       {"data": "2026-12-05", "ora": "19:35"},
       {"data": "2026-12-06", "ora": "19:35"},
       {"data": "2026-12-07", "ora": "19:35"},
@@ -600,6 +659,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
+      {"data": "2026-12-04", "ora": "22:25"},
       {"data": "2026-12-05", "ora": "22:35"},
       {"data": "2026-12-06", "ora": "22:00"},
       {"data": "2026-12-07", "ora": "22:20"},
@@ -624,6 +684,16 @@
       {"data": "2026-12-07", "ora": "21:10"},
       {"data": "2026-12-08", "ora": "11:30"},
       {"data": "2026-12-08", "ora": "21:10"}
+     ]
+    },
+    {
+     "titolo": "Detective Conan: L'angelo ribelle dell'autostrada",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-08", "ora": "11:30"},
+      {"data": "2026-12-08", "ora": "18:30"}
      ]
     }
    ]
@@ -656,8 +726,6 @@
      "durata": "158 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "21:00"},
-      {"data": "2026-12-03", "ora": "21:00"},
       {"data": "2026-12-04", "ora": "21:00"},
       {"data": "2026-12-05", "ora": "21:00"},
       {"data": "2026-12-06", "ora": "21:00"}
@@ -752,9 +820,6 @@
      "durata": "146 minuti",
      "nota": "Molte proiezioni in versione originale inglese e rumeno con sottotitoli; sabato 5 alle 16 a seguire cineforum a cura di don Andrea Bigalli",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:15"},
-      {"data": "2026-12-02", "ora": "21:15"},
-      {"data": "2026-12-03", "ora": "16:15"},
       {"data": "2026-12-04", "ora": "16:00"},
       {"data": "2026-12-04", "ora": "18:45"},
       {"data": "2026-12-04", "ora": "21:30"},
@@ -770,33 +835,15 @@
      ]
     },
     {
-     "titolo": "Bellissima",
-     "regia": "Luchino Visconti",
-     "durata": "115 minuti",
-     "nota": "Versione restaurata",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "19:00"}
-     ]
-    },
-    {
      "titolo": "Se domani non torno",
      "regia": "Paola Randi",
      "durata": "107 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-03", "ora": "11:00"},
+      {"data": "2026-12-04", "ora": "11:00"},
       {"data": "2026-12-05", "ora": "19:15"},
       {"data": "2026-12-06", "ora": "13:15"},
       {"data": "2026-12-08", "ora": "13:15"}
-     ]
-    },
-    {
-     "titolo": "Four Letter Words",
-     "regia": "Sean Baker",
-     "durata": "82 minuti",
-     "nota": "Versione originale inglese con sottotitoli, rassegna Ti amo Sean Baker",
-     "proiezioni": [
-      {"data": "2026-12-03", "ora": "19:00"}
      ]
     },
     {
@@ -805,7 +852,6 @@
      "durata": "145 minuti",
      "nota": "Versione originale francese con sottotitoli",
      "proiezioni": [
-      {"data": "2026-12-03", "ora": "21:00"},
       {"data": "2026-12-08", "ora": "10:30"}
      ]
     },
@@ -887,40 +933,11 @@
    ],
    "film": [
     {
-     "titolo": "Il canto della foresta",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "15:00"}
-     ]
-    },
-    {
-     "titolo": "L'essere amato",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "16:45"}
-     ]
-    },
-    {
-     "titolo": "La città dei bambini",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-02", "ora": "19:15"}
-     ]
-    },
-    {
      "titolo": "Radio Praga",
      "regia": "",
      "durata": "",
-     "nota": "Mercoledì 2 e venerdì 4 in versione originale sottotitolata; dal 10 dicembre gli orari sul sito della sala",
+     "nota": "Venerdì 4 in versione originale sottotitolata; dal 10 dicembre gli orari sul sito della sala",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": "21:15"},
-      {"data": "2026-12-03", "ora": "21:15"},
       {"data": "2026-12-04", "ora": "21:15"},
       {"data": "2026-12-05", "ora": "14:45"},
       {"data": "2026-12-05", "ora": "19:15"},
@@ -942,7 +959,6 @@
      "durata": "",
      "nota": "Le proiezioni serali dal 4 al 9 dicembre (19 di venerdì 4, 21.30 di sabato, 21.15 di domenica, lunedì e martedì, 21 di mercoledì 9) in versione originale sottotitolata; dal 10 dicembre gli orari sul sito della sala",
      "proiezioni": [
-      {"data": "2026-12-03", "ora": "16:45"},
       {"data": "2026-12-04", "ora": "15:00"},
       {"data": "2026-12-04", "ora": "19:00"},
       {"data": "2026-12-05", "ora": "17:00"},
@@ -961,15 +977,6 @@
       {"data": "2026-12-13", "ora": ""},
       {"data": "2026-12-14", "ora": ""},
       {"data": "2026-12-15", "ora": ""}
-     ]
-    },
-    {
-     "titolo": "L'anima della Terra vista dalle Stelle",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-03", "ora": "19:15"}
      ]
     },
     {
@@ -1056,21 +1063,41 @@
      "durata": "",
      "nota": "Il programma giorno per giorno è sul sito della sala",
      "proiezioni": [
-      {"data": "2026-12-02", "ora": ""},
-      {"data": "2026-12-03", "ora": ""},
+      {"data": "2026-12-04", "ora": ""},
       {"data": "2026-12-05", "ora": ""},
-      {"data": "2026-12-06", "ora": ""},
-      {"data": "2026-12-07", "ora": ""},
-      {"data": "2026-12-08", "ora": ""}
+      {"data": "2026-12-08", "ora": ""},
+      {"data": "2026-12-09", "ora": ""},
+      {"data": "2026-12-10", "ora": ""}
      ]
     },
     {
-     "titolo": "Fatherland",
+     "titolo": "Butterfly Jam",
      "regia": "",
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-04", "ora": "21:00"}
+      {"data": "2026-12-06", "ora": "17:00"},
+      {"data": "2026-12-06", "ora": "21:00"},
+      {"data": "2026-12-07", "ora": "17:00"}
+     ]
+    },
+    {
+     "titolo": "L'insegna verde",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-06", "ora": "19:00"}
+     ]
+    },
+    {
+     "titolo": "N.I.C.E. - 35 years of new Italian cinema",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-07", "ora": "20:00"},
+      {"data": "2026-12-07", "ora": "21:00"}
      ]
     }
    ]
