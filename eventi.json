@@ -95,6 +95,16 @@
    "url": "https://mugelloeventi.it/weekend/11-13dic2026/pista-sul-ghiaccio/"
   },
   {
+   "titolo": "«Pinocchio è qui»: mostra e laboratorio",
+   "quando": "Da venerdì 11 a domenica 13 dicembre 2026",
+   "inizio": "2026-12-11",
+   "fine": "2026-12-13",
+   "luogo": "Teatro Corsini e Galleria 53 Corsini, Barberino",
+   "comune": "Barberino di Mugello",
+   "cslug": "barberino-di-mugello",
+   "url": "https://mugelloeventi.it/weekend/11-13dic2026/pinocchio-e-qui-mostra-e-laboratorio/"
+  },
+  {
    "titolo": "Gospel Christmas",
    "quando": "Sabato 12 dicembre 2026",
    "inizio": "2026-12-12",
@@ -185,6 +195,16 @@
    "url": "https://mugelloeventi.it/weekend/11-13dic2026/aspettando-il-natale-con-sergio-forconi/"
   },
   {
+   "titolo": "Il bosco in uno scatto, foto di Mirko Ulivi",
+   "quando": "Sabato 12 e domenica 13 dicembre 2026",
+   "inizio": "2026-12-12",
+   "fine": "2026-12-13",
+   "luogo": "Scuola elementare di Luco, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/11-13dic2026/il-bosco-in-uno-scatto-foto-di-mirko-ulivi/"
+  },
+  {
    "titolo": "Elfi'n Borg",
    "quando": "Domenica 13 dicembre 2026",
    "inizio": "2026-12-13",
@@ -273,6 +293,26 @@
    "comune": "Rufina",
    "cslug": "rufina",
    "url": "https://mugelloeventi.it/weekend/11-13dic2026/il-club-dei-39-scalini/"
+  },
+  {
+   "titolo": "Orchestra da Camera Fiorentina, concerto di Natale",
+   "quando": "Domenica 13 dicembre 2026",
+   "inizio": "2026-12-13",
+   "fine": "2026-12-13",
+   "luogo": "Teatro Italia, Pontassieve",
+   "comune": "Pontassieve",
+   "cslug": "pontassieve",
+   "url": "https://mugelloeventi.it/weekend/11-13dic2026/orchestra-da-camera-fiorentina-concerto-di-natale/"
+  },
+  {
+   "titolo": "Mercato natalizio straordinario",
+   "quando": "Domenica 13 dicembre 2026",
+   "inizio": "2026-12-13",
+   "fine": "2026-12-13",
+   "luogo": "Centro di Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/11-13dic2026/mercato-natalizio-straordinario/"
   }
  ]
 }
