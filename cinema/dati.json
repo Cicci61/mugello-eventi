@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-12-16",
+ "controllato": "2026-12-18",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -69,7 +69,21 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Avengers: Doomsday",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-19", "ora": "17:00"},
+      {"data": "2026-12-19", "ora": "21:30"},
+      {"data": "2026-12-20", "ora": "17:00"},
+      {"data": "2026-12-20", "ora": "21:30"},
+      {"data": "2026-12-21", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "giotto-borgo",
@@ -92,7 +106,17 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/6104/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-18", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "corsini-barberino",
@@ -261,7 +285,7 @@
      "durata": "",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-24", "ora": "21:15"}
+      {"data": "2026-12-24", "ora": "17:00"}
      ]
     },
     {
@@ -320,33 +344,11 @@
    ],
    "film": [
     {
-     "titolo": "Hunger Games: L'alba sulla mietitura",
-     "regia": "Francis Lawrence",
-     "durata": "158 minuti",
-     "nota": "Versione originale inglese con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "17:30"}
-     ]
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "regia": "Nanni Moretti",
-     "durata": "103 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "18:00"},
-      {"data": "2026-12-16", "ora": "21:00"}
-     ]
-    },
-    {
      "titolo": "Dune: Parte Tre",
      "regia": "Denis Villeneuve",
      "durata": "150 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-16", "ora": "21:00"},
-      {"data": "2026-12-17", "ora": "17:30"},
-      {"data": "2026-12-17", "ora": "20:30"},
       {"data": "2026-12-18", "ora": "18:00"},
       {"data": "2026-12-18", "ora": "21:00"},
       {"data": "2026-12-19", "ora": "14:00"},
@@ -366,8 +368,6 @@
      "durata": "135 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-17", "ora": "17:30"},
-      {"data": "2026-12-17", "ora": "21:00"},
       {"data": "2026-12-18", "ora": "17:30"},
       {"data": "2026-12-18", "ora": "21:00"},
       {"data": "2026-12-19", "ora": "18:15"},
@@ -480,42 +480,41 @@
    ],
    "film": [
     {"titolo": "Avengers: Doomsday", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "14:10"}, {"data": "2026-12-16", "ora": "14:40"}, {"data": "2026-12-16", "ora": "14:55"}, {"data": "2026-12-16", "ora": "15:20"}, {"data": "2026-12-16", "ora": "16:20"}, {"data": "2026-12-16", "ora": "16:45"}, {"data": "2026-12-16", "ora": "17:20"}, {"data": "2026-12-16", "ora": "17:50"}, {"data": "2026-12-16", "ora": "18:20"}, {"data": "2026-12-16", "ora": "19:00"}, {"data": "2026-12-16", "ora": "20:00"}, {"data": "2026-12-16", "ora": "21:00"}, {"data": "2026-12-16", "ora": "21:30"}, {"data": "2026-12-16", "ora": "22:00"}, {"data": "2026-12-16", "ora": "22:40"}, {"data": "2026-12-16", "ora": "22:50"},
-      {"data": "2026-12-17", "ora": "14:10"}, {"data": "2026-12-17", "ora": "14:40"}, {"data": "2026-12-17", "ora": "15:20"}, {"data": "2026-12-17", "ora": "15:40"}, {"data": "2026-12-17", "ora": "16:20"}, {"data": "2026-12-17", "ora": "17:20"}, {"data": "2026-12-17", "ora": "18:00"}, {"data": "2026-12-17", "ora": "18:20"}, {"data": "2026-12-17", "ora": "19:00"}, {"data": "2026-12-17", "ora": "20:00"}, {"data": "2026-12-17", "ora": "21:00"}, {"data": "2026-12-17", "ora": "21:40"}, {"data": "2026-12-17", "ora": "22:00"}, {"data": "2026-12-17", "ora": "22:40"},
-      {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "14:40"}, {"data": "2026-12-18", "ora": "15:20"}, {"data": "2026-12-18", "ora": "16:20"}, {"data": "2026-12-18", "ora": "17:20"}, {"data": "2026-12-18", "ora": "18:10"}, {"data": "2026-12-18", "ora": "18:20"}, {"data": "2026-12-18", "ora": "18:25"}, {"data": "2026-12-18", "ora": "19:00"}, {"data": "2026-12-18", "ora": "20:00"}, {"data": "2026-12-18", "ora": "21:00"}, {"data": "2026-12-18", "ora": "21:40"}, {"data": "2026-12-18", "ora": "22:00"}, {"data": "2026-12-18", "ora": "22:40"},
+      {"data": "2026-12-18", "ora": "11:30"}, {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "14:40"}, {"data": "2026-12-18", "ora": "15:20"}, {"data": "2026-12-18", "ora": "16:20"}, {"data": "2026-12-18", "ora": "17:20"}, {"data": "2026-12-18", "ora": "18:10"}, {"data": "2026-12-18", "ora": "18:20"}, {"data": "2026-12-18", "ora": "18:25"}, {"data": "2026-12-18", "ora": "19:00"}, {"data": "2026-12-18", "ora": "20:00"}, {"data": "2026-12-18", "ora": "21:00"}, {"data": "2026-12-18", "ora": "21:40"}, {"data": "2026-12-18", "ora": "22:00"}, {"data": "2026-12-18", "ora": "22:40"},
       {"data": "2026-12-19", "ora": "14:40"}, {"data": "2026-12-19", "ora": "15:20"}, {"data": "2026-12-19", "ora": "16:20"}, {"data": "2026-12-19", "ora": "16:50"}, {"data": "2026-12-19", "ora": "17:20"}, {"data": "2026-12-19", "ora": "18:20"}, {"data": "2026-12-19", "ora": "18:25"}, {"data": "2026-12-19", "ora": "19:00"}, {"data": "2026-12-19", "ora": "20:00"}, {"data": "2026-12-19", "ora": "21:00"}, {"data": "2026-12-19", "ora": "21:30"}, {"data": "2026-12-19", "ora": "22:00"}, {"data": "2026-12-19", "ora": "22:40"},
       {"data": "2026-12-20", "ora": "10:00"}, {"data": "2026-12-20", "ora": "12:40"}, {"data": "2026-12-20", "ora": "13:40"}, {"data": "2026-12-20", "ora": "14:10"}, {"data": "2026-12-20", "ora": "14:40"}, {"data": "2026-12-20", "ora": "15:10"}, {"data": "2026-12-20", "ora": "16:20"}, {"data": "2026-12-20", "ora": "17:00"}, {"data": "2026-12-20", "ora": "17:20"}, {"data": "2026-12-20", "ora": "17:50"}, {"data": "2026-12-20", "ora": "18:20"}, {"data": "2026-12-20", "ora": "20:00"}, {"data": "2026-12-20", "ora": "20:40"}, {"data": "2026-12-20", "ora": "21:00"}, {"data": "2026-12-20", "ora": "21:30"}, {"data": "2026-12-20", "ora": "22:00"},
-      {"data": "2026-12-21", "ora": "16:20"}, {"data": "2026-12-21", "ora": "17:20"}, {"data": "2026-12-21", "ora": "17:50"}, {"data": "2026-12-21", "ora": "18:20"}, {"data": "2026-12-21", "ora": "20:00"}, {"data": "2026-12-21", "ora": "21:00"}, {"data": "2026-12-21", "ora": "21:30"}, {"data": "2026-12-21", "ora": "22:00"},
-      {"data": "2026-12-22", "ora": "16:20"}, {"data": "2026-12-22", "ora": "17:20"}, {"data": "2026-12-22", "ora": "17:50"}, {"data": "2026-12-22", "ora": "18:20"}, {"data": "2026-12-22", "ora": "20:00"}, {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-22", "ora": "21:30"}, {"data": "2026-12-22", "ora": "22:00"}]},
+      {"data": "2026-12-21", "ora": "16:20"}, {"data": "2026-12-21", "ora": "16:50"}, {"data": "2026-12-21", "ora": "17:20"}, {"data": "2026-12-21", "ora": "17:50"}, {"data": "2026-12-21", "ora": "18:20"}, {"data": "2026-12-21", "ora": "19:20"}, {"data": "2026-12-21", "ora": "20:00"}, {"data": "2026-12-21", "ora": "21:00"}, {"data": "2026-12-21", "ora": "21:30"}, {"data": "2026-12-21", "ora": "22:00"},
+      {"data": "2026-12-22", "ora": "16:20"}, {"data": "2026-12-22", "ora": "16:50"}, {"data": "2026-12-22", "ora": "17:20"}, {"data": "2026-12-22", "ora": "17:50"}, {"data": "2026-12-22", "ora": "18:20"}, {"data": "2026-12-22", "ora": "19:20"}, {"data": "2026-12-22", "ora": "20:00"}, {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-22", "ora": "21:30"}, {"data": "2026-12-22", "ora": "22:00"},
+      {"data": "2026-12-23", "ora": "11:00"}, {"data": "2026-12-23", "ora": "11:40"}, {"data": "2026-12-23", "ora": "12:40"}, {"data": "2026-12-23", "ora": "13:40"}, {"data": "2026-12-23", "ora": "14:15"}, {"data": "2026-12-23", "ora": "14:40"}, {"data": "2026-12-23", "ora": "15:20"}, {"data": "2026-12-23", "ora": "16:20"}, {"data": "2026-12-23", "ora": "17:20"}, {"data": "2026-12-23", "ora": "18:05"}, {"data": "2026-12-23", "ora": "18:20"}, {"data": "2026-12-23", "ora": "19:00"}, {"data": "2026-12-23", "ora": "20:00"}, {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-23", "ora": "21:30"}, {"data": "2026-12-23", "ora": "22:00"}, {"data": "2026-12-23", "ora": "22:40"}]},
     {"titolo": "Dune: Parte Tre", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "14:00"}, {"data": "2026-12-16", "ora": "17:15"}, {"data": "2026-12-16", "ora": "20:45"}, {"data": "2026-12-16", "ora": "21:45"},
-      {"data": "2026-12-17", "ora": "14:00"}, {"data": "2026-12-17", "ora": "17:30"}, {"data": "2026-12-17", "ora": "20:50"}, {"data": "2026-12-17", "ora": "21:45"},
       {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "17:30"}, {"data": "2026-12-18", "ora": "20:50"}, {"data": "2026-12-18", "ora": "21:45"},
       {"data": "2026-12-19", "ora": "14:00"}, {"data": "2026-12-19", "ora": "17:30"}, {"data": "2026-12-19", "ora": "20:50"}, {"data": "2026-12-19", "ora": "21:45"},
       {"data": "2026-12-20", "ora": "10:35"}, {"data": "2026-12-20", "ora": "14:00"}, {"data": "2026-12-20", "ora": "17:30"}, {"data": "2026-12-20", "ora": "20:50"}, {"data": "2026-12-20", "ora": "21:45"},
       {"data": "2026-12-21", "ora": "17:30"}, {"data": "2026-12-21", "ora": "20:50"}, {"data": "2026-12-21", "ora": "21:45"},
-      {"data": "2026-12-22", "ora": "17:30"}, {"data": "2026-12-22", "ora": "20:50"}, {"data": "2026-12-22", "ora": "21:45"}]},
+      {"data": "2026-12-22", "ora": "17:30"}, {"data": "2026-12-22", "ora": "20:50"}, {"data": "2026-12-22", "ora": "21:45"},
+      {"data": "2026-12-23", "ora": "11:35"}, {"data": "2026-12-23", "ora": "14:05"}, {"data": "2026-12-23", "ora": "17:30"}, {"data": "2026-12-23", "ora": "20:50"}, {"data": "2026-12-23", "ora": "21:45"}]},
     {"titolo": "Succederà questa notte", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "14:00"}, {"data": "2026-12-16", "ora": "20:15"},
-      {"data": "2026-12-17", "ora": "19:05"},
       {"data": "2026-12-18", "ora": "15:50"},
       {"data": "2026-12-19", "ora": "15:50"},
-      {"data": "2026-12-20", "ora": "18:00"}]},
+      {"data": "2026-12-20", "ora": "18:00"},
+      {"data": "2026-12-21", "ora": "16:00"},
+      {"data": "2026-12-22", "ora": "16:00"},
+      {"data": "2026-12-23", "ora": "11:20"}, {"data": "2026-12-23", "ora": "17:50"}]},
     {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-17", "ora": "14:00"}, {"data": "2026-12-17", "ora": "17:10"}, {"data": "2026-12-17", "ora": "20:30"},
       {"data": "2026-12-18", "ora": "15:00"}, {"data": "2026-12-18", "ora": "17:25"}, {"data": "2026-12-18", "ora": "20:30"},
       {"data": "2026-12-19", "ora": "15:00"}, {"data": "2026-12-19", "ora": "18:10"}, {"data": "2026-12-19", "ora": "20:30"},
       {"data": "2026-12-20", "ora": "11:00"}, {"data": "2026-12-20", "ora": "14:50"}, {"data": "2026-12-20", "ora": "18:35"}, {"data": "2026-12-20", "ora": "20:30"},
-      {"data": "2026-12-21", "ora": "20:30"},
-      {"data": "2026-12-22", "ora": "20:30"}]},
-    {"titolo": "Puella Magi Madoka Magica The Movie - Il risveglio di Walpurgis", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "14:30"}]},
+      {"data": "2026-12-21", "ora": "16:05"}, {"data": "2026-12-21", "ora": "18:35"}, {"data": "2026-12-21", "ora": "20:30"},
+      {"data": "2026-12-22", "ora": "16:10"}, {"data": "2026-12-22", "ora": "18:35"}, {"data": "2026-12-22", "ora": "20:30"},
+      {"data": "2026-12-23", "ora": "11:10"}, {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-23", "ora": "18:15"}, {"data": "2026-12-23", "ora": "20:30"}]},
     {"titolo": "La notte delle fragole", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "14:50"}, {"data": "2026-12-19", "ora": "14:20"}]},
+      {"data": "2026-12-18", "ora": "14:50"}, {"data": "2026-12-19", "ora": "14:20"}, {"data": "2026-12-21", "ora": "22:45"}, {"data": "2026-12-22", "ora": "22:45"}, {"data": "2026-12-23", "ora": "15:15"}]},
     {"titolo": "Hexe - Il regno delle streghe", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-19", "ora": "14:30"}, {"data": "2026-12-20", "ora": "10:00"}]},
+      {"data": "2026-12-19", "ora": "14:30"}, {"data": "2026-12-20", "ora": "10:00"}, {"data": "2026-12-23", "ora": "11:25"}]},
     {"titolo": "Oceania (live action 2026)", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-20", "ora": "10:10"}]}
+      {"data": "2026-12-20", "ora": "10:10"}]},
+    {"titolo": "Il corsetto", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-23", "ora": "11:20"}]}
    ]
   },
   {
@@ -546,8 +545,6 @@
      "durata": "150 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-16", "ora": "21:00"},
-      {"data": "2026-12-17", "ora": "21:00"},
       {"data": "2026-12-18", "ora": "21:00"},
       {"data": "2026-12-19", "ora": "21:00"},
       {"data": "2026-12-20", "ora": "21:00"},
@@ -619,8 +616,6 @@
     {"titolo": "Il caso Marie Claire", "regia": "Lauriane Escaffre e Yvo Muller", "durata": "102 minuti",
      "nota": "In versione originale francese con sottotitoli sabato 19, martedì 22, sabato 26 e domenica 27 alle 13; venerdì 18 nella rassegna Buio in sala",
      "proiezioni": [
-      {"data": "2026-12-16", "ora": "21:00"},
-      {"data": "2026-12-17", "ora": "16:30"},
       {"data": "2026-12-18", "ora": "21:00"},
       {"data": "2026-12-19", "ora": "19:00"},
       {"data": "2026-12-20", "ora": "16:40"},
@@ -631,8 +626,6 @@
     {"titolo": "I Swear - È più forte di me", "regia": "Kirk Jones", "durata": "120 minuti",
      "nota": "In versione originale inglese con sottotitoli venerdì 18 alle 18.40, sabato 19 alle 21.15, domenica 20, lunedì 21, venerdì 25 alle 21, sabato 26 alle 16 e domenica 27 alle 21.15",
      "proiezioni": [
-      {"data": "2026-12-16", "ora": "16:40"},
-      {"data": "2026-12-17", "ora": "21:00"},
       {"data": "2026-12-18", "ora": "16:30"}, {"data": "2026-12-18", "ora": "18:40"},
       {"data": "2026-12-19", "ora": "16:45"}, {"data": "2026-12-19", "ora": "21:15"},
       {"data": "2026-12-20", "ora": "13:00"}, {"data": "2026-12-20", "ora": "18:40"},
@@ -641,10 +634,6 @@
       {"data": "2026-12-25", "ora": "18:40"}, {"data": "2026-12-25", "ora": "21:00"},
       {"data": "2026-12-26", "ora": "16:00"}, {"data": "2026-12-26", "ora": "18:15"},
       {"data": "2026-12-27", "ora": "17:00"}, {"data": "2026-12-27", "ora": "21:15"}]},
-    {"titolo": "Prince of Broadway", "regia": "Sean Baker", "durata": "100 minuti",
-     "nota": "Versione originale inglese con sottotitoli, rassegna Ti amo Sean Baker",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "19:00"}]},
     {"titolo": "Fatherland", "regia": "Pawel Pawlikowski", "durata": "85 minuti",
      "nota": "Versione originale tedesca con sottotitoli",
      "proiezioni": [
@@ -670,7 +659,11 @@
     {"titolo": "Lorenzo - L'incredibile avventura di Jovanotti", "regia": "Dario Zonta e Carlo Zoratti", "durata": "84 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-27", "ora": "15:15"}, {"data": "2026-12-28", "ora": "18:15"}]}
+      {"data": "2026-12-27", "ora": "15:15"}, {"data": "2026-12-28", "ora": "18:15"}]},
+    {"titolo": "Un weekend artificiale", "regia": "Leonardo Pieraccioni", "durata": "91 minuti",
+     "nota": "Proiezione accessibile alla presenza del regista Leonardo Pieraccioni, riservata su prenotazione",
+     "proiezioni": [
+      {"data": "2026-12-28", "ora": "21:00"}]}
    ]
   },
   {
@@ -695,25 +688,17 @@
     }
    ],
    "film": [
-    {"titolo": "Radio Praga", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "15:30"}]},
-    {"titolo": "Fjord", "regia": "", "durata": "", "nota": "Giovedì 17 in versione originale sottotitolata", "proiezioni": [
-      {"data": "2026-12-16", "ora": "17:45"},
-      {"data": "2026-12-17", "ora": "21:00"},
+    {"titolo": "Fjord", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-18", "ora": "16:00"},
       {"data": "2026-12-19", "ora": "16:15"},
       {"data": "2026-12-20", "ora": "21:00"},
       {"data": "2026-12-23", "ora": "21:15"}]},
-    {"titolo": "Ippocrate - Una scelta d'amore", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-16", "ora": "21:00"}]},
     {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "Venerdì 18 in versione originale sottotitolata", "proiezioni": [
-      {"data": "2026-12-17", "ora": "16:30"},
       {"data": "2026-12-18", "ora": "21:30"},
       {"data": "2026-12-19", "ora": "19:00"},
       {"data": "2026-12-20", "ora": "16:30"},
       {"data": "2026-12-23", "ora": "19:00"}]},
     {"titolo": "Club Kid", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-17", "ora": "18:45"},
       {"data": "2026-12-19", "ora": "21:15"},
       {"data": "2026-12-20", "ora": "18:45"},
       {"data": "2026-12-23", "ora": "16:30"}]},
@@ -741,7 +726,8 @@
       {"data": "2027-01-03", "ora": ""},
       {"data": "2027-01-04", "ora": ""},
       {"data": "2027-01-05", "ora": ""},
-      {"data": "2027-01-06", "ora": ""}]},
+      {"data": "2027-01-06", "ora": ""},
+      {"data": "2027-01-07", "ora": ""}]},
     {"titolo": "Kiki - Consegne a domicilio", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-03", "ora": "11:00"}]},
     {"titolo": "Il canto segreto", "regia": "", "durata": "", "nota": "", "proiezioni": [
@@ -770,46 +756,54 @@
     }
    ],
    "film": [
-    {"titolo": "La Compagnia Cult [XMAS Edition] 2026", "regia": "", "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "16:30"}, {"data": "2026-12-21", "ora": "19:00"}]},
-    {"titolo": "Look Back", "regia": "Hirokazu Kore-eda", "durata": "100 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "18:30"}, {"data": "2026-12-21", "ora": "21:00"}]},
-    {"titolo": "Lion Rock", "regia": "Prisca Bouchet e Nick Mayow", "durata": "17 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-16", "ora": "20:30"}]},
     {"titolo": "Wild Horse Nine", "regia": "Martin McDonagh", "durata": "116 minuti",
-     "nota": "Versione originale con sottotitoli",
-     "proiezioni": [
-      {"data": "2026-12-17", "ora": "15:00"}, {"data": "2026-12-20", "ora": "21:00"}]},
-    {"titolo": "Club Kid", "regia": "Jordan Firstman", "durata": "122 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-17", "ora": "20:30"}]},
-    {"titolo": "Fjord", "regia": "Cristian Mungiu", "durata": "146 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
+      {"data": "2026-12-18", "ora": "21:00"}, {"data": "2026-12-22", "ora": "15:00"}, {"data": "2026-12-23", "ora": "21:00"}]},
+    {"titolo": "Wildwood - I segreti del bosco proibito", "regia": "Travis Knight", "durata": "132 minuti",
+     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
      "proiezioni": [
-      {"data": "2026-12-18", "ora": "16:00"}]},
-    {"titolo": "Butterfly Jam", "regia": "Kantemir Balagov", "durata": "102 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-18", "ora": "18:30"}]},
-    {"titolo": "Yi Yi - E uno... e due", "regia": "Edward Yang", "durata": "173 minuti",
-     "nota": "Rassegna Polifonia cinematica, versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-18", "ora": "20:30"}]},
-    {"titolo": "La Compagnia Family [XMAS Edition] - Avventure dell'altro mondo", "regia": "", "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-21", "ora": "15:00"}]},
+      {"data": "2026-12-19", "ora": "15:00"}]},
     {"titolo": "Le cose che posso cambiare", "regia": "Serena Mannelli e Federico Micali", "durata": "79 minuti",
      "nota": "",
      "proiezioni": [
-      {"data": "2026-12-21", "ora": "17:30"}]}
+      {"data": "2026-12-19", "ora": "17:30"}]},
+    {"titolo": "Notorious - L'amante perduta", "regia": "Alfred Hitchcock", "durata": "101 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-19", "ora": "19:00"}]},
+    {"titolo": "Look Back", "regia": "Hirokazu Kore-eda", "durata": "100 minuti",
+     "nota": "Versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-19", "ora": "21:00"}, {"data": "2026-12-21", "ora": "18:30"}]},
+    {"titolo": "L'asso nella manica (Ace in the Hole)", "regia": "Billy Wilder", "durata": "111 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-21", "ora": "16:30"}]},
+    {"titolo": "Lion Rock e In the Cut", "regia": "Prisca Bouchet e Nick Mayow; Jane Campion", "durata": "",
+     "nota": "Rassegna Ribelli nella tempesta. Il cinema di Jane Campion: il corto Lion Rock (17 minuti) e a seguire In the Cut (119 minuti), versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-21", "ora": "20:30"}]},
+    {"titolo": "Il gigante (Giant)", "regia": "George Stevens", "durata": "198 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-22", "ora": "17:00"}]},
+    {"titolo": "Club Kid", "regia": "Jordan Firstman", "durata": "122 minuti",
+     "nota": "Versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-22", "ora": "20:30"}]},
+    {"titolo": "Il silenzio degli innocenti", "regia": "Jonathan Demme", "durata": "119 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-23", "ora": "15:00"}]},
+    {"titolo": "Hook - Capitano Uncino", "regia": "Steven Spielberg", "durata": "139 minuti",
+     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
+     "proiezioni": [
+      {"data": "2026-12-23", "ora": "17:00"}]},
+    {"titolo": "L'invasione degli ultracorpi", "regia": "Don Siegel", "durata": "80 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2026-12-23", "ora": "19:30"}]}
    ]
   }
  ]
