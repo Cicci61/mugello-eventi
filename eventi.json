@@ -1,358 +1,118 @@
 {
- "edizione": "18-20dic2026",
- "titolo": "18–20 dicembre 2026",
- "url": "https://mugelloeventi.it/weekend/18-20dic2026/",
+ "edizione": "24-27dic2026",
+ "titolo": "24–27 dicembre 2026",
+ "url": "https://mugelloeventi.it/weekend/24-27dic2026/",
  "aggiornato": "2026-12-23",
  "eventi": [
   {
-   "titolo": "Concerto di Natale dei The Pilgrims",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Cinema Teatro Don Bosco, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/concerto-di-natale-dei-the-pilgrims/"
+   "titolo": "Il Fusigno e il presepe vivente di Londa",
+   "quando": "Giovedì 24 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-24",
+   "luogo": "Piazza della Repubblica, Londa",
+   "comune": "Londa",
+   "cslug": "londa",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/il-fusigno-e-il-presepe-vivente-di-londa/"
   },
   {
-   "titolo": "«Lavoro da morire»",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Teatro Corsini, Barberino di Mugello",
-   "comune": "Barberino di Mugello",
-   "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/lavoro-da-morire/"
+   "titolo": "Presepe vivente di Santa Brigida",
+   "quando": "Da giovedì 24 a sabato 26 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-26",
+   "luogo": "Sotto la chiesa parrocchiale, Santa Brigida",
+   "comune": "Pontassieve",
+   "cslug": "pontassieve",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/presepe-vivente-di-santa-brigida/"
   },
   {
-   "titolo": "Fiaccolata Passi di Pace",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Piazzale della Ghiacciaia, Convento di Montesenario",
-   "comune": "Vaglia",
-   "cslug": "vaglia",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/fiaccolata-passi-di-pace/"
-  },
-  {
-   "titolo": "Cena di marroni al Garibaldi",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Cinema Garibaldi, Scarperia",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/cena-di-marroni-al-garibaldi/"
-  },
-  {
-   "titolo": "Youth Vision Christmas",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Oratorio della Compagnia, San Piero a Sieve",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/youth-vision-christmas/"
-  },
-  {
-   "titolo": "Saggio di pianoforte",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Auditorium Ciaf, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/saggio-di-pianoforte/"
-  },
-  {
-   "titolo": "Christmas Art Lab",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Centro Giovani Chicchessia, piazza Dante 33",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/christmas-art-lab/"
-  },
-  {
-   "titolo": "Pista sul ghiaccio (tutto il weekend)",
-   "quando": "Venerdì 18 dicembre 2026",
-   "inizio": "2026-12-18",
-   "fine": "2026-12-18",
-   "luogo": "Foro Boario, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/pista-sul-ghiaccio/"
-  },
-  {
-   "titolo": "Natale di Voci",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Auditorium Ciaf, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/natale-di-voci/"
-  },
-  {
-   "titolo": "Scintille di Note",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
+   "titolo": "Presepe vivente di Rufina",
+   "quando": "Giovedì 24 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-24",
    "luogo": "Piazza Umberto I, Rufina",
    "comune": "Rufina",
    "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/scintille-di-note/"
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/presepe-vivente-di-rufina/"
   },
   {
-   "titolo": "Concerto di Natale in Villa",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Villa Poggio Reale, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/concerto-di-natale-in-villa/"
-  },
-  {
-   "titolo": "Canti sacri di tradizione orale",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Pieve di San Lorenzo a Montefiesole",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/canti-sacri-di-tradizione-orale/"
-  },
-  {
-   "titolo": "La Banda di San Godenzo al PIN",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Montebonello",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/la-banda-di-san-godenzo-al-pin/"
-  },
-  {
-   "titolo": "«Forza venite gente», il musical",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Teatro Cinema Italia, Pontassieve",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/forza-venite-gente-il-musical/"
-  },
-  {
-   "titolo": "Concerto di Natale a Meleto",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Oratorio della Madonna di Meleto, Villore",
-   "comune": "Vicchio",
-   "cslug": "vicchio",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/concerto-di-natale-a-meleto/"
-  },
-  {
-   "titolo": "Opplà per Fondazione Telethon",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Teatro Giotto, Vicchio",
-   "comune": "Vicchio",
-   "cslug": "vicchio",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/oppla-per-fondazione-telethon/"
-  },
-  {
-   "titolo": "Natale in piazza Trieste",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Piazza Trieste, Dicomano",
-   "comune": "Dicomano",
-   "cslug": "dicomano",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/natale-in-piazza-trieste/"
-  },
-  {
-   "titolo": "Storie di Natale dal mondo",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Biblioteca comunale, Dicomano",
-   "comune": "Dicomano",
-   "cslug": "dicomano",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/storie-di-natale-dal-mondo/"
-  },
-  {
-   "titolo": "«Mi fa felice stare con te»",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Biblioteca Balducci, Barberino di Mugello",
-   "comune": "Barberino di Mugello",
-   "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/mi-fa-felice-stare-con-te/"
-  },
-  {
-   "titolo": "Mostra «Pinocchio con i bambini del mondo»",
-   "quando": "Sabato 19 dicembre 2026",
-   "inizio": "2026-12-19",
-   "fine": "2026-12-19",
-   "luogo": "Biblioteca G.C. Montagni, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/mostra-pinocchio-con-i-bambini-del-mondo/"
-  },
-  {
-   "titolo": "Rassegna dei Cori del Mugello",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Pieve di San Lorenzo, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/rassegna-dei-cori-del-mugello/"
-  },
-  {
-   "titolo": "Stella del Natale e Babbo Run",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
+   "titolo": "Stella del Natale, la Vigilia a Vicchio",
+   "quando": "Giovedì 24 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-24",
    "luogo": "Piazza Giotto, Vicchio",
    "comune": "Vicchio",
    "cslug": "vicchio",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/stella-del-natale-e-babbo-run/"
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/stella-del-natale-la-vigilia-a-vicchio/"
   },
   {
-   "titolo": "Natale in Corso",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Piazza Cavour e corso Corsini, Barberino",
-   "comune": "Barberino di Mugello",
-   "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/natale-in-corso/"
-  },
-  {
-   "titolo": "Collezionisti in piazza",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Centro storico di Scarperia",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/collezionisti-in-piazza/"
-  },
-  {
-   "titolo": "Babbo Natale in piazza Trieste",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Piazza Trieste, Dicomano",
-   "comune": "Dicomano",
-   "cslug": "dicomano",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/babbo-natale-in-piazza-trieste/"
-  },
-  {
-   "titolo": "Natale BorgoasSieve",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Via Ghiberti, Pontassieve",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/natale-borgoassieve/"
-  },
-  {
-   "titolo": "Falgano in concerto",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Falgano, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/falgano-in-concerto/"
-  },
-  {
-   "titolo": "Polar express",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Piccolo Teatro di Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/polar-express/"
-  },
-  {
-   "titolo": "Concerto della Scuola Sound",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Villa Adami, San Piero a Sieve",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/concerto-della-scuola-sound/"
-  },
-  {
-   "titolo": "Natale in Musica, Camerata de' Bardi",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Chiesa di San Pietro, Luco di Mugello",
+   "titolo": "Messa di Natale con la cioccolata calda",
+   "quando": "Giovedì 24 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-24",
+   "luogo": "Chiesa di Santo Stefano, Grezzano",
    "comune": "Borgo San Lorenzo",
    "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/natale-in-musica-camerata-de-bardi/"
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/messa-di-natale-con-la-cioccolata-calda/"
   },
   {
-   "titolo": "Coro parrocchiale di San Francesco",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Montebonello",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/coro-parrocchiale-di-san-francesco/"
+   "titolo": "Pista sul ghiaccio (tutto il weekend)",
+   "quando": "Giovedì 24 dicembre 2026",
+   "inizio": "2026-12-24",
+   "fine": "2026-12-24",
+   "luogo": "Foro Boario, Borgo San Lorenzo",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/pista-sul-ghiaccio/"
   },
   {
-   "titolo": "Sound Gospel Train",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Circolo ricreativo di Monteloro",
-   "comune": "Pontassieve",
-   "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/sound-gospel-train/"
+   "titolo": "Concerto di Santo Stefano, Trio Mila",
+   "quando": "Sabato 26 dicembre 2026",
+   "inizio": "2026-12-26",
+   "fine": "2026-12-26",
+   "luogo": "Chiesa di Santo Stefano, Grezzano",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/concerto-di-santo-stefano-trio-mila/"
   },
   {
-   "titolo": "«Il vestito nuovo dell'Imperatopo»",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
+   "titolo": "Santo Stefano a Castiglioni",
+   "quando": "Sabato 26 dicembre 2026",
+   "inizio": "2026-12-26",
+   "fine": "2026-12-26",
+   "luogo": "Pieve di Santo Stefano a Castiglioni, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/santo-stefano-a-castiglioni/"
+  },
+  {
+   "titolo": "«Scrooge e gli spiriti del Natale»",
+   "quando": "Sabato 26 e domenica 27 dicembre 2026",
+   "inizio": "2026-12-26",
+   "fine": "2026-12-27",
    "luogo": "Teatro Corsini, Barberino di Mugello",
    "comune": "Barberino di Mugello",
    "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/il-vestito-nuovo-dell-imperatopo/"
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/scrooge-e-gli-spiriti-del-natale/"
   },
   {
-   "titolo": "Asta d'arte «Colori per un sorriso»",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Salone Mediceo, San Piero a Sieve",
-   "comune": "Scarperia e San Piero",
-   "cslug": "scarperia-e-san-piero",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/asta-d-arte-colori-per-un-sorriso/"
-  },
-  {
-   "titolo": "Mercato natalizio straordinario",
-   "quando": "Domenica 20 dicembre 2026",
-   "inizio": "2026-12-20",
-   "fine": "2026-12-20",
-   "luogo": "Piazza Dante e corso Matteotti, Borgo San Lorenzo",
+   "titolo": "Concerto per cornamusa e organo",
+   "quando": "Domenica 27 dicembre 2026",
+   "inizio": "2026-12-27",
+   "fine": "2026-12-27",
+   "luogo": "Santuario del SS. Crocifisso, Borgo San Lorenzo",
    "comune": "Borgo San Lorenzo",
    "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/18-20dic2026/mercato-natalizio-straordinario/"
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/concerto-per-cornamusa-e-organo/"
+  },
+  {
+   "titolo": "Passeggiata dei Presepi",
+   "quando": "Domenica 27 dicembre 2026",
+   "inizio": "2026-12-27",
+   "fine": "2026-12-27",
+   "luogo": "Piazza Verdi, San Francesco (Pelago)",
+   "comune": "Pelago",
+   "cslug": "pelago",
+   "url": "https://mugelloeventi.it/weekend/24-27dic2026/passeggiata-dei-presepi/"
   }
  ]
 }
