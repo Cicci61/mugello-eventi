@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-12-23",
+ "controllato": "2026-12-25",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -70,7 +70,31 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Salute!",
+     "regia": "Riccardo Milani",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-25", "ora": "17:30"},
+      {"data": "2026-12-26", "ora": "17:30"},
+      {"data": "2026-12-27", "ora": "17:30"}
+     ]
+    },
+    {
+     "titolo": "Avengers: Doomsday",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-25", "ora": "21:00"},
+      {"data": "2026-12-26", "ora": "21:00"},
+      {"data": "2026-12-27", "ora": "21:00"},
+      {"data": "2026-12-28", "ora": "21:00"}
+     ]
+    }
+   ]
   },
   {
    "id": "giotto-borgo",
@@ -93,7 +117,18 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/6104/"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "Nella gioia e nel dolore",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-25", "ora": "17:30"},
+      {"data": "2026-12-25", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "corsini-barberino",
@@ -201,7 +236,18 @@
      "url": "https://linktr.ee/cinemagiottovicchio"
     }
    ],
-   "film": []
+   "film": [
+    {
+     "titolo": "È andata così",
+     "regia": "Gianni Zanasi",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-27", "ora": "17:30"},
+      {"data": "2026-12-27", "ora": "21:30"}
+     ]
+    }
+   ]
   },
   {
    "id": "dop-firenzuola",
@@ -225,15 +271,6 @@
     }
    ],
    "film": [
-    {
-     "titolo": "La storia infinita",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-24", "ora": "17:00"}
-     ]
-    },
     {
      "titolo": "Jumanji: Open World",
      "regia": "",
@@ -259,6 +296,31 @@
       {"data": "2026-12-27", "ora": "21:15"},
       {"data": "2026-12-29", "ora": "21:15"},
       {"data": "2027-01-01", "ora": "21:15"}
+     ]
+    },
+    {
+     "titolo": "Angry Birds 3 - Terremoto in famiglia",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "17:00"},
+      {"data": "2027-01-03", "ora": "17:00"},
+      {"data": "2027-01-05", "ora": "17:00"},
+      {"data": "2027-01-06", "ora": "17:00"}
+     ]
+    },
+    {
+     "titolo": "Salute!",
+     "regia": "",
+     "durata": "",
+     "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "21:15"},
+      {"data": "2027-01-03", "ora": "21:15"},
+      {"data": "2027-01-04", "ora": "21:15"},
+      {"data": "2027-01-05", "ora": "21:15"},
+      {"data": "2027-01-06", "ora": "21:15"}
      ]
     }
    ]
@@ -330,17 +392,6 @@
       {"data": "2026-12-27", "ora": "19:15"},
       {"data": "2026-12-29", "ora": "21:00"},
       {"data": "2026-12-30", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Il re dei re. La più grande storia mai raccontata",
-     "regia": "Seongho Jang",
-     "durata": "103 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-20", "ora": "16:00"},
-      {"data": "2026-12-24", "ora": "15:15"},
-      {"data": "2026-12-24", "ora": "18:00"}
      ]
     },
     {
@@ -423,7 +474,13 @@
       {"data": "2026-12-21", "ora": "16:20"}, {"data": "2026-12-21", "ora": "16:50"}, {"data": "2026-12-21", "ora": "17:20"}, {"data": "2026-12-21", "ora": "17:50"}, {"data": "2026-12-21", "ora": "18:20"}, {"data": "2026-12-21", "ora": "19:20"}, {"data": "2026-12-21", "ora": "20:00"}, {"data": "2026-12-21", "ora": "21:00"}, {"data": "2026-12-21", "ora": "21:30"}, {"data": "2026-12-21", "ora": "22:00"},
       {"data": "2026-12-22", "ora": "16:20"}, {"data": "2026-12-22", "ora": "16:50"}, {"data": "2026-12-22", "ora": "17:20"}, {"data": "2026-12-22", "ora": "17:50"}, {"data": "2026-12-22", "ora": "18:20"}, {"data": "2026-12-22", "ora": "19:20"}, {"data": "2026-12-22", "ora": "20:00"}, {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-22", "ora": "21:30"}, {"data": "2026-12-22", "ora": "22:00"},
       {"data": "2026-12-23", "ora": "11:00"}, {"data": "2026-12-23", "ora": "11:40"}, {"data": "2026-12-23", "ora": "12:40"}, {"data": "2026-12-23", "ora": "13:40"}, {"data": "2026-12-23", "ora": "14:15"}, {"data": "2026-12-23", "ora": "14:40"}, {"data": "2026-12-23", "ora": "15:20"}, {"data": "2026-12-23", "ora": "16:20"}, {"data": "2026-12-23", "ora": "17:20"}, {"data": "2026-12-23", "ora": "18:05"}, {"data": "2026-12-23", "ora": "18:20"}, {"data": "2026-12-23", "ora": "19:00"}, {"data": "2026-12-23", "ora": "20:00"}, {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-23", "ora": "21:30"}, {"data": "2026-12-23", "ora": "22:00"}, {"data": "2026-12-23", "ora": "22:40"},
-      {"data": "2026-12-27", "ora": "11:30"}, {"data": "2026-12-27", "ora": "12:50"}, {"data": "2026-12-27", "ora": "13:55"}, {"data": "2026-12-27", "ora": "15:20"}, {"data": "2026-12-27", "ora": "16:30"}, {"data": "2026-12-27", "ora": "17:20"}, {"data": "2026-12-27", "ora": "18:20"}, {"data": "2026-12-27", "ora": "20:10"}, {"data": "2026-12-27", "ora": "21:00"}]},
+      {"data": "2026-12-25", "ora": "11:30"}, {"data": "2026-12-25", "ora": "12:50"}, {"data": "2026-12-25", "ora": "13:50"}, {"data": "2026-12-25", "ora": "15:45"}, {"data": "2026-12-25", "ora": "16:30"}, {"data": "2026-12-25", "ora": "17:20"}, {"data": "2026-12-25", "ora": "18:20"}, {"data": "2026-12-25", "ora": "20:10"}, {"data": "2026-12-25", "ora": "21:00"}, {"data": "2026-12-25", "ora": "22:50"},
+      {"data": "2026-12-26", "ora": "11:30"}, {"data": "2026-12-26", "ora": "12:50"}, {"data": "2026-12-26", "ora": "13:50"}, {"data": "2026-12-26", "ora": "15:45"}, {"data": "2026-12-26", "ora": "16:30"}, {"data": "2026-12-26", "ora": "17:20"}, {"data": "2026-12-26", "ora": "18:20"}, {"data": "2026-12-26", "ora": "20:10"}, {"data": "2026-12-26", "ora": "21:00"}, {"data": "2026-12-26", "ora": "22:50"},
+      {"data": "2026-12-27", "ora": "11:30"}, {"data": "2026-12-27", "ora": "12:50"}, {"data": "2026-12-27", "ora": "13:55"}, {"data": "2026-12-27", "ora": "15:20"}, {"data": "2026-12-27", "ora": "16:30"}, {"data": "2026-12-27", "ora": "17:20"}, {"data": "2026-12-27", "ora": "18:20"}, {"data": "2026-12-27", "ora": "20:10"}, {"data": "2026-12-27", "ora": "21:00"},
+      {"data": "2026-12-28", "ora": "11:30"}, {"data": "2026-12-28", "ora": "12:50"}, {"data": "2026-12-28", "ora": "13:50"}, {"data": "2026-12-28", "ora": "15:45"}, {"data": "2026-12-28", "ora": "16:30"}, {"data": "2026-12-28", "ora": "17:20"}, {"data": "2026-12-28", "ora": "18:20"}, {"data": "2026-12-28", "ora": "20:10"}, {"data": "2026-12-28", "ora": "21:00"},
+      {"data": "2026-12-29", "ora": "11:30"}, {"data": "2026-12-29", "ora": "12:35"}, {"data": "2026-12-29", "ora": "13:50"}, {"data": "2026-12-29", "ora": "15:10"}, {"data": "2026-12-29", "ora": "16:40"}, {"data": "2026-12-29", "ora": "17:20"}, {"data": "2026-12-29", "ora": "18:10"}, {"data": "2026-12-29", "ora": "18:35"}, {"data": "2026-12-29", "ora": "20:10"}, {"data": "2026-12-29", "ora": "21:00"},
+      {"data": "2026-12-30", "ora": "11:30"}, {"data": "2026-12-30", "ora": "12:50"}, {"data": "2026-12-30", "ora": "13:50"}, {"data": "2026-12-30", "ora": "15:00"}, {"data": "2026-12-30", "ora": "16:30"}, {"data": "2026-12-30", "ora": "17:20"}, {"data": "2026-12-30", "ora": "18:20"}, {"data": "2026-12-30", "ora": "20:10"}, {"data": "2026-12-30", "ora": "21:00"},
+      {"data": "2026-12-31", "ora": "18:00"}, {"data": "2026-12-31", "ora": "21:30"}]},
     {"titolo": "Dune: Parte Tre", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "17:30"}, {"data": "2026-12-18", "ora": "20:50"}, {"data": "2026-12-18", "ora": "21:45"},
       {"data": "2026-12-19", "ora": "14:00"}, {"data": "2026-12-19", "ora": "17:30"}, {"data": "2026-12-19", "ora": "20:50"}, {"data": "2026-12-19", "ora": "21:45"},
@@ -431,14 +488,12 @@
       {"data": "2026-12-21", "ora": "17:30"}, {"data": "2026-12-21", "ora": "20:50"}, {"data": "2026-12-21", "ora": "21:45"},
       {"data": "2026-12-22", "ora": "17:30"}, {"data": "2026-12-22", "ora": "20:50"}, {"data": "2026-12-22", "ora": "21:45"},
       {"data": "2026-12-23", "ora": "11:35"}, {"data": "2026-12-23", "ora": "14:05"}, {"data": "2026-12-23", "ora": "17:30"}, {"data": "2026-12-23", "ora": "20:50"}, {"data": "2026-12-23", "ora": "21:45"},
-      {"data": "2026-12-27", "ora": "12:00"}, {"data": "2026-12-27", "ora": "17:00"}, {"data": "2026-12-27", "ora": "18:45"}, {"data": "2026-12-27", "ora": "22:00"}]},
-    {"titolo": "Succederà questa notte", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "15:50"},
-      {"data": "2026-12-19", "ora": "15:50"},
-      {"data": "2026-12-20", "ora": "18:00"},
-      {"data": "2026-12-21", "ora": "16:00"},
-      {"data": "2026-12-22", "ora": "16:00"},
-      {"data": "2026-12-23", "ora": "11:20"}, {"data": "2026-12-23", "ora": "17:50"}]},
+      {"data": "2026-12-25", "ora": "12:00"}, {"data": "2026-12-25", "ora": "13:30"}, {"data": "2026-12-25", "ora": "17:00"}, {"data": "2026-12-25", "ora": "19:20"}, {"data": "2026-12-25", "ora": "22:00"},
+      {"data": "2026-12-26", "ora": "12:00"}, {"data": "2026-12-26", "ora": "13:30"}, {"data": "2026-12-26", "ora": "17:00"}, {"data": "2026-12-26", "ora": "19:20"}, {"data": "2026-12-26", "ora": "22:00"},
+      {"data": "2026-12-27", "ora": "12:00"}, {"data": "2026-12-27", "ora": "17:00"}, {"data": "2026-12-27", "ora": "18:45"}, {"data": "2026-12-27", "ora": "22:00"},
+      {"data": "2026-12-28", "ora": "12:00"}, {"data": "2026-12-28", "ora": "13:30"}, {"data": "2026-12-28", "ora": "17:00"}, {"data": "2026-12-28", "ora": "19:20"}, {"data": "2026-12-28", "ora": "22:00"},
+      {"data": "2026-12-29", "ora": "12:00"}, {"data": "2026-12-29", "ora": "14:40"}, {"data": "2026-12-29", "ora": "17:00"}, {"data": "2026-12-29", "ora": "22:00"},
+      {"data": "2026-12-30", "ora": "12:00"}, {"data": "2026-12-30", "ora": "15:30"}, {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "22:00"}]},
     {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-18", "ora": "15:00"}, {"data": "2026-12-18", "ora": "17:25"}, {"data": "2026-12-18", "ora": "20:30"},
       {"data": "2026-12-19", "ora": "15:00"}, {"data": "2026-12-19", "ora": "18:10"}, {"data": "2026-12-19", "ora": "20:30"},
@@ -446,21 +501,47 @@
       {"data": "2026-12-21", "ora": "16:05"}, {"data": "2026-12-21", "ora": "18:35"}, {"data": "2026-12-21", "ora": "20:30"},
       {"data": "2026-12-22", "ora": "16:10"}, {"data": "2026-12-22", "ora": "18:35"}, {"data": "2026-12-22", "ora": "20:30"},
       {"data": "2026-12-23", "ora": "11:10"}, {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-23", "ora": "18:15"}, {"data": "2026-12-23", "ora": "20:30"},
-      {"data": "2026-12-27", "ora": "15:10"}, {"data": "2026-12-27", "ora": "20:30"}, {"data": "2026-12-27", "ora": "22:10"}]},
-    {"titolo": "La notte delle fragole", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "14:50"}, {"data": "2026-12-19", "ora": "14:20"}, {"data": "2026-12-21", "ora": "22:45"}, {"data": "2026-12-22", "ora": "22:45"}, {"data": "2026-12-23", "ora": "15:15"}]},
+      {"data": "2026-12-25", "ora": "12:20"}, {"data": "2026-12-25", "ora": "15:10"}, {"data": "2026-12-25", "ora": "20:30"},
+      {"data": "2026-12-26", "ora": "12:20"}, {"data": "2026-12-26", "ora": "15:10"}, {"data": "2026-12-26", "ora": "20:30"},
+      {"data": "2026-12-27", "ora": "15:10"}, {"data": "2026-12-27", "ora": "20:30"}, {"data": "2026-12-27", "ora": "22:10"},
+      {"data": "2026-12-28", "ora": "12:20"}, {"data": "2026-12-28", "ora": "15:10"}, {"data": "2026-12-28", "ora": "20:30"},
+      {"data": "2026-12-29", "ora": "11:25"}, {"data": "2026-12-29", "ora": "14:15"}, {"data": "2026-12-29", "ora": "21:50"},
+      {"data": "2026-12-30", "ora": "11:35"}, {"data": "2026-12-30", "ora": "17:40"}, {"data": "2026-12-30", "ora": "20:50"}]},
     {"titolo": "Hexe - Il regno delle streghe", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-19", "ora": "14:30"}, {"data": "2026-12-20", "ora": "10:00"}, {"data": "2026-12-23", "ora": "11:25"}, {"data": "2026-12-27", "ora": "11:10"}]},
+      {"data": "2026-12-25", "ora": "11:05"}, {"data": "2026-12-26", "ora": "11:05"}, {"data": "2026-12-27", "ora": "11:10"}, {"data": "2026-12-28", "ora": "11:05"}, {"data": "2026-12-29", "ora": "11:05"}, {"data": "2026-12-30", "ora": "11:05"}]},
     {"titolo": "Oceania (live action 2026)", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-27", "ora": "11:00"}]},
-    {"titolo": "Il corsetto", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-23", "ora": "11:20"}]},
     {"titolo": "Bentornati al Sud", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-27", "ora": "14:00"}, {"data": "2026-12-27", "ora": "16:20"}, {"data": "2026-12-27", "ora": "19:00"}, {"data": "2026-12-27", "ora": "21:40"}, {"data": "2026-12-27", "ora": "22:30"}]},
+      {"data": "2026-12-25", "ora": "13:40"}, {"data": "2026-12-25", "ora": "16:20"}, {"data": "2026-12-25", "ora": "19:00"}, {"data": "2026-12-25", "ora": "21:40"}, {"data": "2026-12-25", "ora": "22:30"}, {"data": "2026-12-25", "ora": "23:45"},
+      {"data": "2026-12-26", "ora": "13:40"}, {"data": "2026-12-26", "ora": "16:20"}, {"data": "2026-12-26", "ora": "19:00"}, {"data": "2026-12-26", "ora": "21:40"}, {"data": "2026-12-26", "ora": "22:30"}, {"data": "2026-12-26", "ora": "23:45"},
+      {"data": "2026-12-27", "ora": "11:00"}, {"data": "2026-12-27", "ora": "13:40"}, {"data": "2026-12-27", "ora": "14:00"}, {"data": "2026-12-27", "ora": "16:20"}, {"data": "2026-12-27", "ora": "19:00"}, {"data": "2026-12-27", "ora": "21:40"}, {"data": "2026-12-27", "ora": "22:30"},
+      {"data": "2026-12-28", "ora": "13:40"}, {"data": "2026-12-28", "ora": "16:20"}, {"data": "2026-12-28", "ora": "19:00"}, {"data": "2026-12-28", "ora": "21:40"}, {"data": "2026-12-28", "ora": "22:30"},
+      {"data": "2026-12-29", "ora": "14:00"}, {"data": "2026-12-29", "ora": "16:20"}, {"data": "2026-12-29", "ora": "19:00"}, {"data": "2026-12-29", "ora": "21:40"}, {"data": "2026-12-29", "ora": "22:30"},
+      {"data": "2026-12-30", "ora": "13:35"}, {"data": "2026-12-30", "ora": "14:50"}, {"data": "2026-12-30", "ora": "16:20"}, {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "21:40"}, {"data": "2026-12-30", "ora": "22:40"},
+      {"data": "2026-12-31", "ora": "16:00"}, {"data": "2026-12-31", "ora": "18:40"}, {"data": "2026-12-31", "ora": "21:20"}]},
     {"titolo": "Jumanji: Open World", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-27", "ora": "12:30"}, {"data": "2026-12-27", "ora": "14:30"}, {"data": "2026-12-27", "ora": "15:30"}, {"data": "2026-12-27", "ora": "18:30"}, {"data": "2026-12-27", "ora": "21:30"}]},
+      {"data": "2026-12-25", "ora": "11:15"}, {"data": "2026-12-25", "ora": "14:20"}, {"data": "2026-12-25", "ora": "15:30"}, {"data": "2026-12-25", "ora": "18:30"}, {"data": "2026-12-25", "ora": "21:30"},
+      {"data": "2026-12-26", "ora": "11:15"}, {"data": "2026-12-26", "ora": "14:20"}, {"data": "2026-12-26", "ora": "15:30"}, {"data": "2026-12-26", "ora": "18:30"}, {"data": "2026-12-26", "ora": "21:30"},
+      {"data": "2026-12-27", "ora": "11:20"}, {"data": "2026-12-27", "ora": "12:30"}, {"data": "2026-12-27", "ora": "14:30"}, {"data": "2026-12-27", "ora": "15:30"}, {"data": "2026-12-27", "ora": "18:30"}, {"data": "2026-12-27", "ora": "21:30"},
+      {"data": "2026-12-28", "ora": "11:15"}, {"data": "2026-12-28", "ora": "14:20"}, {"data": "2026-12-28", "ora": "15:30"}, {"data": "2026-12-28", "ora": "18:30"}, {"data": "2026-12-28", "ora": "21:30"},
+      {"data": "2026-12-29", "ora": "11:10"}, {"data": "2026-12-29", "ora": "15:30"}, {"data": "2026-12-29", "ora": "18:30"}, {"data": "2026-12-29", "ora": "20:30"}, {"data": "2026-12-29", "ora": "21:30"},
+      {"data": "2026-12-30", "ora": "12:20"}, {"data": "2026-12-30", "ora": "15:20"}, {"data": "2026-12-30", "ora": "16:50"}, {"data": "2026-12-30", "ora": "18:30"}, {"data": "2026-12-30", "ora": "21:50"},
+      {"data": "2026-12-31", "ora": "17:00"}]},
     {"titolo": "Salute!", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-27", "ora": "17:30"}, {"data": "2026-12-27", "ora": "20:00"}]}
+      {"data": "2026-12-25", "ora": "11:00"}, {"data": "2026-12-25", "ora": "17:30"}, {"data": "2026-12-25", "ora": "20:00"}, {"data": "2026-12-25", "ora": "23:50"},
+      {"data": "2026-12-26", "ora": "11:00"}, {"data": "2026-12-26", "ora": "17:30"}, {"data": "2026-12-26", "ora": "20:00"}, {"data": "2026-12-26", "ora": "23:50"},
+      {"data": "2026-12-27", "ora": "17:30"}, {"data": "2026-12-27", "ora": "20:00"},
+      {"data": "2026-12-28", "ora": "11:00"}, {"data": "2026-12-28", "ora": "17:30"}, {"data": "2026-12-28", "ora": "20:00"},
+      {"data": "2026-12-29", "ora": "11:20"}, {"data": "2026-12-29", "ora": "17:30"}, {"data": "2026-12-29", "ora": "20:00"},
+      {"data": "2026-12-30", "ora": "11:15"}, {"data": "2026-12-30", "ora": "14:10"}, {"data": "2026-12-30", "ora": "20:00"}, {"data": "2026-12-30", "ora": "22:30"}]},
+    {"titolo": "Il re dei re. La più grande storia mai raccontata", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-28", "ora": "11:05"}, {"data": "2026-12-30", "ora": "11:00"}]},
+    {"titolo": "BTS World Tour Arirang in Jakarta: Live Viewing", "regia": "", "durata": "", "nota": "Lingua originale", "proiezioni": [
+      {"data": "2026-12-29", "ora": "12:45"}]},
+    {"titolo": "Rocky sono io", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-31", "ora": "21:00"}]},
+    {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "", "durata": "", "nota": "Anteprima", "proiezioni": [
+      {"data": "2026-12-31", "ora": "16:30"}]}
    ]
   },
   {
@@ -634,7 +715,7 @@
      "proiezioni": [
       {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-23", "ora": "16:00"}, {"data": "2026-12-26", "ora": "13:15"}, {"data": "2026-12-29", "ora": "20:45"}]},
     {"titolo": "Dov'è la Fiesta?", "regia": "Niccolò Gentili", "durata": "102 minuti",
-     "nota": "Mercoledì 23 alla presenza del regista Niccolò Gentili e della sceneggiatrice Lisa Nur Sultan",
+     "nota": "",
      "proiezioni": [
       {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-24", "ora": "17:45"}, {"data": "2026-12-28", "ora": "16:15"}]},
     {"titolo": "Lorenzo - L'incredibile avventura di Jovanotti", "regia": "Dario Zonta e Carlo Zoratti", "durata": "84 minuti",
@@ -678,7 +759,7 @@
       {"data": "2026-12-25", "ora": "18:45"},
       {"data": "2026-12-26", "ora": "14:45"},
       {"data": "2026-12-27", "ora": "21:15"}]},
-    {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "In versione originale sottotitolata giovedì 24, lunedì 28 e mercoledì 30", "proiezioni": [
+    {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "In versione originale sottotitolata lunedì 28 e mercoledì 30", "proiezioni": [
       {"data": "2026-12-23", "ora": "19:00"},
       {"data": "2026-12-24", "ora": "21:15"},
       {"data": "2026-12-25", "ora": "16:45"},
@@ -716,7 +797,9 @@
     {"titolo": "La bola negra", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-31", "ora": "21:00"},
       {"data": "2027-01-14", "ora": ""},
-      {"data": "2027-01-15", "ora": ""}]},
+      {"data": "2027-01-15", "ora": ""},
+      {"data": "2027-01-16", "ora": ""},
+      {"data": "2027-01-17", "ora": ""}]},
     {"titolo": "The debut - La grande occasione", "regia": "", "durata": "", "nota": "Martedì 29 in versione originale sottotitolata", "proiezioni": [
       {"data": "2026-12-29", "ora": "21:15"},
       {"data": "2027-01-01", "ora": ""},
@@ -786,14 +869,6 @@
      "nota": "Cinefilante alla Compagnia, film per piccoli",
      "proiezioni": [
       {"data": "2026-12-27", "ora": "17:00"}]},
-    {"titolo": "Labyrinth - Dove tutto è possibile", "regia": "Jim Henson", "durata": "101 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-24", "ora": "15:00"}]},
-    {"titolo": "Pomi d'ottone e manici di scopa", "regia": "Robert Stevenson", "durata": "112 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-24", "ora": "17:00"}]},
     {"titolo": "Trainspotting", "regia": "Danny Boyle", "durata": "94 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
@@ -841,15 +916,7 @@
     {"titolo": "Il silenzio degli innocenti", "regia": "Jonathan Demme", "durata": "119 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-31", "ora": "17:00"}]},
-    {"titolo": "Hook - Capitano Uncino", "regia": "Steven Spielberg", "durata": "139 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-23", "ora": "17:00"}]},
-    {"titolo": "L'invasione degli ultracorpi", "regia": "Don Siegel", "durata": "80 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-23", "ora": "19:30"}]}
+      {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-31", "ora": "17:00"}]}
    ]
   }
  ]
