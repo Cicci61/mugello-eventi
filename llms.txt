@@ -9,5 +9,6 @@
 ## Altro
 
 - [Archivio e guida illustrata](https://mugelloeventi.it/)
+- [Carnevale in Mugello 2027](https://mugelloeventi.it/carnevale/)
 - [Notizie](https://mugelloeventi.it/notizie/)
 - [Pubblica il tuo evento](https://mugelloeventi.it/pubblica-evento.html)
