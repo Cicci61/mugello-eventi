@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-12-25",
+ "controllato": "2026-12-30",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -29,21 +29,7 @@
      "url": "https://www.cinemagaribaldiscarperia.it/"
     }
    ],
-   "film": [
-    {
-     "titolo": "Salute!",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "17:30"},
-      {"data": "2026-12-25", "ora": "21:30"},
-      {"data": "2026-12-26", "ora": "21:30"},
-      {"data": "2026-12-27", "ora": "17:30"},
-      {"data": "2026-12-27", "ora": "21:30"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "don-bosco-borgo",
@@ -70,31 +56,7 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": [
-    {
-     "titolo": "Salute!",
-     "regia": "Riccardo Milani",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "17:30"},
-      {"data": "2026-12-26", "ora": "17:30"},
-      {"data": "2026-12-27", "ora": "17:30"}
-     ]
-    },
-    {
-     "titolo": "Avengers: Doomsday",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "21:00"},
-      {"data": "2026-12-26", "ora": "21:00"},
-      {"data": "2026-12-27", "ora": "21:00"},
-      {"data": "2026-12-28", "ora": "21:00"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "giotto-borgo",
@@ -117,18 +79,7 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/6104/"
     }
    ],
-   "film": [
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "17:30"},
-      {"data": "2026-12-25", "ora": "21:30"}
-     ]
-    }
-   ]
+   "film": []
   },
   {
    "id": "corsini-barberino",
@@ -152,63 +103,19 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Salute!",
-     "regia": "Riccardo Milani",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "18:00"},
-      {"data": "2026-12-25", "ora": "21:00"},
-      {"data": "2026-12-26", "ora": "18:00"},
-      {"data": "2026-12-26", "ora": "21:00"},
-      {"data": "2026-12-27", "ora": "18:00"},
-      {"data": "2026-12-27", "ora": "21:00"},
-      {"data": "2027-01-01", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Scrooge e gli spiriti del Natale",
-     "regia": "Ti West",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-26", "ora": "15:30"},
-      {"data": "2026-12-27", "ora": "15:30"}
-     ]
-    },
-    {
-     "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "regia": "John Rice",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
+    {"titolo": "Salute!", "regia": "Riccardo Milani", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "21:00"}]},
+    {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "John Rice", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-01", "ora": "17:00"},
       {"data": "2027-01-03", "ora": "17:00"},
-      {"data": "2027-01-06", "ora": "17:00"}
-     ]
-    },
-    {
-     "titolo": "Succederà questa notte",
-     "regia": "Nanni Moretti",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
+      {"data": "2027-01-06", "ora": "17:00"}]},
+    {"titolo": "Succederà questa notte", "regia": "Nanni Moretti", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-02", "ora": "21:00"},
-      {"data": "2027-01-03", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Un talento per il crimine",
-     "regia": "Anton Corbijn",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
+      {"data": "2027-01-03", "ora": "21:00"}]},
+    {"titolo": "Un talento per il crimine", "regia": "Anton Corbijn", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-04", "ora": "21:00"},
       {"data": "2027-01-05", "ora": "21:00"},
-      {"data": "2027-01-06", "ora": "21:00"}
-     ]
-    }
+      {"data": "2027-01-06", "ora": "21:00"}]}
    ]
   },
   {
@@ -237,16 +144,9 @@
     }
    ],
    "film": [
-    {
-     "titolo": "È andata così",
-     "regia": "Gianni Zanasi",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-27", "ora": "17:30"},
-      {"data": "2026-12-27", "ora": "21:30"}
-     ]
-    }
+    {"titolo": "Succederà questa notte", "regia": "Nanni Moretti", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-03", "ora": "17:30"},
+      {"data": "2027-01-03", "ora": "21:30"}]}
    ]
   },
   {
@@ -271,58 +171,28 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Jumanji: Open World",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "17:00"},
-      {"data": "2026-12-26", "ora": "17:00"},
-      {"data": "2026-12-27", "ora": "17:00"},
-      {"data": "2026-12-28", "ora": "21:15"},
+    {"titolo": "Jumanji: Open World", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-30", "ora": "21:15"},
-      {"data": "2027-01-01", "ora": "17:00"}
-     ]
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "21:15"},
-      {"data": "2026-12-26", "ora": "21:15"},
-      {"data": "2026-12-27", "ora": "21:15"},
-      {"data": "2026-12-29", "ora": "21:15"},
-      {"data": "2027-01-01", "ora": "21:15"}
-     ]
-    },
-    {
-     "titolo": "Angry Birds 3 - Terremoto in famiglia",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
+      {"data": "2027-01-01", "ora": "17:00"}]},
+    {"titolo": "Bentornati al Sud", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "21:15"}]},
+    {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-02", "ora": "17:00"},
       {"data": "2027-01-03", "ora": "17:00"},
       {"data": "2027-01-05", "ora": "17:00"},
-      {"data": "2027-01-06", "ora": "17:00"}
-     ]
-    },
-    {
-     "titolo": "Salute!",
-     "regia": "",
-     "durata": "",
-     "nota": "",
-     "proiezioni": [
+      {"data": "2027-01-06", "ora": "17:00"}]},
+    {"titolo": "Salute!", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-02", "ora": "21:15"},
       {"data": "2027-01-03", "ora": "21:15"},
       {"data": "2027-01-04", "ora": "21:15"},
       {"data": "2027-01-05", "ora": "21:15"},
-      {"data": "2027-01-06", "ora": "21:15"}
-     ]
-    }
+      {"data": "2027-01-06", "ora": "21:15"}]},
+    {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-08", "ora": "21:15"},
+      {"data": "2027-01-09", "ora": "21:15"},
+      {"data": "2027-01-10", "ora": "17:00"},
+      {"data": "2027-01-10", "ora": "21:15"},
+      {"data": "2027-01-17", "ora": "17:00"}]}
    ]
   },
   {
@@ -351,95 +221,58 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "regia": "Denis Villeneuve",
-     "durata": "150 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-18", "ora": "18:00"},
-      {"data": "2026-12-18", "ora": "21:00"},
-      {"data": "2026-12-19", "ora": "14:00"},
-      {"data": "2026-12-20", "ora": "15:00"},
-      {"data": "2026-12-20", "ora": "18:15"},
-      {"data": "2026-12-24", "ora": "17:30"},
-      {"data": "2026-12-25", "ora": "16:00"},
-      {"data": "2026-12-26", "ora": "15:30"},
-      {"data": "2026-12-27", "ora": "20:30"},
-      {"data": "2026-12-28", "ora": "17:30"},
-      {"data": "2026-12-30", "ora": "17:30"}
-     ]
-    },
-    {
-     "titolo": "Nella gioia e nel dolore",
-     "regia": "Ferzan Ozpetek",
-     "durata": "135 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-18", "ora": "17:30"},
-      {"data": "2026-12-18", "ora": "21:00"},
-      {"data": "2026-12-19", "ora": "18:15"},
-      {"data": "2026-12-19", "ora": "21:15"},
-      {"data": "2026-12-20", "ora": "18:15"},
-      {"data": "2026-12-20", "ora": "21:00"},
-      {"data": "2026-12-22", "ora": "17:30"},
-      {"data": "2026-12-22", "ora": "20:30"},
-      {"data": "2026-12-25", "ora": "18:30"},
-      {"data": "2026-12-25", "ora": "21:00"},
-      {"data": "2026-12-26", "ora": "15:00"},
-      {"data": "2026-12-26", "ora": "21:00"},
-      {"data": "2026-12-27", "ora": "16:00"},
-      {"data": "2026-12-27", "ora": "19:15"},
-      {"data": "2026-12-29", "ora": "21:00"},
-      {"data": "2026-12-30", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Jumanji: Open World",
-     "regia": "Jake Kasdan",
-     "durata": "126 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "16:00"},
-      {"data": "2026-12-26", "ora": "19:15"},
-      {"data": "2026-12-26", "ora": "21:30"},
-      {"data": "2026-12-27", "ora": "16:50"},
-      {"data": "2026-12-28", "ora": "18:00"},
-      {"data": "2026-12-29", "ora": "16:30"}
-     ]
-    },
-    {
-     "titolo": "Bentornati al Sud",
-     "regia": "Luca Miniero",
-     "durata": "90 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-25", "ora": "19:00"},
-      {"data": "2026-12-25", "ora": "21:30"},
-      {"data": "2026-12-26", "ora": "17:30"},
-      {"data": "2026-12-26", "ora": "18:30"},
-      {"data": "2026-12-27", "ora": "15:00"},
-      {"data": "2026-12-27", "ora": "18:30"},
-      {"data": "2026-12-27", "ora": "21:45"},
-      {"data": "2026-12-28", "ora": "21:00"},
-      {"data": "2026-12-29", "ora": "16:30"},
-      {"data": "2026-12-29", "ora": "18:30"},
-      {"data": "2026-12-29", "ora": "21:15"},
-      {"data": "2026-12-30", "ora": "19:00"},
-      {"data": "2026-12-30", "ora": "21:15"}
-     ]
-    },
-    {
-     "titolo": "Exit 8",
-     "regia": "Genki Kawamura",
-     "durata": "95 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-28", "ora": "21:00"},
-      {"data": "2026-12-29", "ora": "19:00"},
-      {"data": "2026-12-30", "ora": "17:00"}
-     ]
-    }
+    {"titolo": "Salute!", "regia": "Riccardo Milani", "durata": "100 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "18:30"}, {"data": "2027-01-01", "ora": "21:15"},
+      {"data": "2027-01-02", "ora": "16:00"}, {"data": "2027-01-02", "ora": "21:00"},
+      {"data": "2027-01-03", "ora": "16:15"}, {"data": "2027-01-03", "ora": "18:00"}, {"data": "2027-01-03", "ora": "21:15"},
+      {"data": "2027-01-05", "ora": "18:00"}, {"data": "2027-01-05", "ora": "21:00"},
+      {"data": "2027-01-06", "ora": "18:00"}, {"data": "2027-01-06", "ora": "21:00"},
+      {"data": "2027-01-08", "ora": "18:30"}, {"data": "2027-01-08", "ora": "21:15"}]},
+    {"titolo": "Bentornati al Sud", "regia": "Luca Miniero", "durata": "90 minuti", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "21:15"},
+      {"data": "2027-01-01", "ora": "18:45"}, {"data": "2027-01-01", "ora": "21:00"},
+      {"data": "2027-01-02", "ora": "16:30"}, {"data": "2027-01-02", "ora": "18:15"}, {"data": "2027-01-02", "ora": "21:15"},
+      {"data": "2027-01-03", "ora": "16:00"}, {"data": "2027-01-03", "ora": "21:00"},
+      {"data": "2027-01-05", "ora": "17:30"}, {"data": "2027-01-05", "ora": "21:00"},
+      {"data": "2027-01-06", "ora": "16:30"}, {"data": "2027-01-06", "ora": "21:00"}]},
+    {"titolo": "Jumanji: Open World", "regia": "Jake Kasdan", "durata": "126 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "15:30"},
+      {"data": "2027-01-02", "ora": "18:30"},
+      {"data": "2027-01-03", "ora": "18:30"}]},
+    {"titolo": "Dune: Parte Tre", "regia": "Denis Villeneuve", "durata": "150 minuti", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "17:30"}]},
+    {"titolo": "Nella gioia e nel dolore", "regia": "Ferzan Ozpetek", "durata": "135 minuti", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "21:00"}]},
+    {"titolo": "Exit 8", "regia": "Genki Kawamura", "durata": "95 minuti", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "17:00"}]},
+    {"titolo": "Asterix e il regno di Nubia", "regia": "Alexandre Heboyan", "durata": "86 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-06", "ora": "16:00"}, {"data": "2027-01-06", "ora": "18:30"}]},
+    {"titolo": "Cambiare l'acqua ai fiori", "regia": "Jean-Pierre Jeunet", "durata": "132 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-08", "ora": "18:00"}, {"data": "2027-01-08", "ora": "21:00"}]},
+    {"titolo": "I Swear - È più forte di me", "regia": "Kirk Jones", "durata": "120 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-21", "ora": "17:30"}, {"data": "2027-01-21", "ora": "21:00"}]},
+    {"titolo": "Un mondo fragile e bellissimo", "regia": "Cyril Aris", "durata": "110 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-01-28", "ora": "17:30"}, {"data": "2027-01-28", "ora": "21:00"}]},
+    {"titolo": "Zustissia", "regia": "Francesco Piras", "durata": "111 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-02-04", "ora": "17:30"}, {"data": "2027-02-04", "ora": "21:00"}]},
+    {"titolo": "Fjord", "regia": "Cristian Mungiu", "durata": "146 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-02-11", "ora": "17:30"}, {"data": "2027-02-11", "ora": "21:00"}]},
+    {"titolo": "È andata così", "regia": "Gianni Zanasi", "durata": "120 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-02-18", "ora": "17:30"}, {"data": "2027-02-18", "ora": "21:00"}]},
+    {"titolo": "L'uomo che poteva cambiare il mondo", "regia": "Anne Paulicevich", "durata": "110 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-02-25", "ora": "17:30"}, {"data": "2027-02-25", "ora": "21:00"}]},
+    {"titolo": "Bellissima", "regia": "Luchino Visconti", "durata": "113 minuti", "nota": "Versione restaurata in 4K", "proiezioni": [
+      {"data": "2027-03-04", "ora": "17:30"}, {"data": "2027-03-04", "ora": "21:00"}]},
+    {"titolo": "Il caso Marie Claire", "regia": "Lauriane Escaffre e Yvo Muller", "durata": "102 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-03-11", "ora": "17:30"}, {"data": "2027-03-11", "ora": "21:00"}]},
+    {"titolo": "Alice nel paese dei coloni", "regia": "Yanis Mhamdi", "durata": "101 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-03-18", "ora": "17:30"}, {"data": "2027-03-18", "ora": "21:00"}]},
+    {"titolo": "La casa delle donne", "regia": "Melisa Godet", "durata": "110 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-03-25", "ora": "17:30"}, {"data": "2027-03-25", "ora": "21:00"}]},
+    {"titolo": "Club Kid", "regia": "Jordan Firstman", "durata": "126 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-04-01", "ora": "17:30"}, {"data": "2027-04-01", "ora": "21:00"}]},
+    {"titolo": "La casa del vento - La maison du vent", "regia": "Auguste Bernard Kouemo Yanghu", "durata": "102 minuti", "nota": "", "proiezioni": [
+      {"data": "2027-04-08", "ora": "17:30"}, {"data": "2027-04-08", "ora": "21:00"}]}
    ]
   }
  ],
@@ -468,80 +301,43 @@
    ],
    "film": [
     {"titolo": "Avengers: Doomsday", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "11:30"}, {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "14:40"}, {"data": "2026-12-18", "ora": "15:20"}, {"data": "2026-12-18", "ora": "16:20"}, {"data": "2026-12-18", "ora": "17:20"}, {"data": "2026-12-18", "ora": "18:10"}, {"data": "2026-12-18", "ora": "18:20"}, {"data": "2026-12-18", "ora": "18:25"}, {"data": "2026-12-18", "ora": "19:00"}, {"data": "2026-12-18", "ora": "20:00"}, {"data": "2026-12-18", "ora": "21:00"}, {"data": "2026-12-18", "ora": "21:40"}, {"data": "2026-12-18", "ora": "22:00"}, {"data": "2026-12-18", "ora": "22:40"},
-      {"data": "2026-12-19", "ora": "14:40"}, {"data": "2026-12-19", "ora": "15:20"}, {"data": "2026-12-19", "ora": "16:20"}, {"data": "2026-12-19", "ora": "16:50"}, {"data": "2026-12-19", "ora": "17:20"}, {"data": "2026-12-19", "ora": "18:20"}, {"data": "2026-12-19", "ora": "18:25"}, {"data": "2026-12-19", "ora": "19:00"}, {"data": "2026-12-19", "ora": "20:00"}, {"data": "2026-12-19", "ora": "21:00"}, {"data": "2026-12-19", "ora": "21:30"}, {"data": "2026-12-19", "ora": "22:00"}, {"data": "2026-12-19", "ora": "22:40"},
-      {"data": "2026-12-20", "ora": "10:00"}, {"data": "2026-12-20", "ora": "12:40"}, {"data": "2026-12-20", "ora": "13:40"}, {"data": "2026-12-20", "ora": "14:10"}, {"data": "2026-12-20", "ora": "14:40"}, {"data": "2026-12-20", "ora": "15:10"}, {"data": "2026-12-20", "ora": "16:20"}, {"data": "2026-12-20", "ora": "17:00"}, {"data": "2026-12-20", "ora": "17:20"}, {"data": "2026-12-20", "ora": "17:50"}, {"data": "2026-12-20", "ora": "18:20"}, {"data": "2026-12-20", "ora": "20:00"}, {"data": "2026-12-20", "ora": "20:40"}, {"data": "2026-12-20", "ora": "21:00"}, {"data": "2026-12-20", "ora": "21:30"}, {"data": "2026-12-20", "ora": "22:00"},
-      {"data": "2026-12-21", "ora": "16:20"}, {"data": "2026-12-21", "ora": "16:50"}, {"data": "2026-12-21", "ora": "17:20"}, {"data": "2026-12-21", "ora": "17:50"}, {"data": "2026-12-21", "ora": "18:20"}, {"data": "2026-12-21", "ora": "19:20"}, {"data": "2026-12-21", "ora": "20:00"}, {"data": "2026-12-21", "ora": "21:00"}, {"data": "2026-12-21", "ora": "21:30"}, {"data": "2026-12-21", "ora": "22:00"},
-      {"data": "2026-12-22", "ora": "16:20"}, {"data": "2026-12-22", "ora": "16:50"}, {"data": "2026-12-22", "ora": "17:20"}, {"data": "2026-12-22", "ora": "17:50"}, {"data": "2026-12-22", "ora": "18:20"}, {"data": "2026-12-22", "ora": "19:20"}, {"data": "2026-12-22", "ora": "20:00"}, {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-22", "ora": "21:30"}, {"data": "2026-12-22", "ora": "22:00"},
-      {"data": "2026-12-23", "ora": "11:00"}, {"data": "2026-12-23", "ora": "11:40"}, {"data": "2026-12-23", "ora": "12:40"}, {"data": "2026-12-23", "ora": "13:40"}, {"data": "2026-12-23", "ora": "14:15"}, {"data": "2026-12-23", "ora": "14:40"}, {"data": "2026-12-23", "ora": "15:20"}, {"data": "2026-12-23", "ora": "16:20"}, {"data": "2026-12-23", "ora": "17:20"}, {"data": "2026-12-23", "ora": "18:05"}, {"data": "2026-12-23", "ora": "18:20"}, {"data": "2026-12-23", "ora": "19:00"}, {"data": "2026-12-23", "ora": "20:00"}, {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-23", "ora": "21:30"}, {"data": "2026-12-23", "ora": "22:00"}, {"data": "2026-12-23", "ora": "22:40"},
-      {"data": "2026-12-25", "ora": "11:30"}, {"data": "2026-12-25", "ora": "12:50"}, {"data": "2026-12-25", "ora": "13:50"}, {"data": "2026-12-25", "ora": "15:45"}, {"data": "2026-12-25", "ora": "16:30"}, {"data": "2026-12-25", "ora": "17:20"}, {"data": "2026-12-25", "ora": "18:20"}, {"data": "2026-12-25", "ora": "20:10"}, {"data": "2026-12-25", "ora": "21:00"}, {"data": "2026-12-25", "ora": "22:50"},
-      {"data": "2026-12-26", "ora": "11:30"}, {"data": "2026-12-26", "ora": "12:50"}, {"data": "2026-12-26", "ora": "13:50"}, {"data": "2026-12-26", "ora": "15:45"}, {"data": "2026-12-26", "ora": "16:30"}, {"data": "2026-12-26", "ora": "17:20"}, {"data": "2026-12-26", "ora": "18:20"}, {"data": "2026-12-26", "ora": "20:10"}, {"data": "2026-12-26", "ora": "21:00"}, {"data": "2026-12-26", "ora": "22:50"},
-      {"data": "2026-12-27", "ora": "11:30"}, {"data": "2026-12-27", "ora": "12:50"}, {"data": "2026-12-27", "ora": "13:55"}, {"data": "2026-12-27", "ora": "15:20"}, {"data": "2026-12-27", "ora": "16:30"}, {"data": "2026-12-27", "ora": "17:20"}, {"data": "2026-12-27", "ora": "18:20"}, {"data": "2026-12-27", "ora": "20:10"}, {"data": "2026-12-27", "ora": "21:00"},
-      {"data": "2026-12-28", "ora": "11:30"}, {"data": "2026-12-28", "ora": "12:50"}, {"data": "2026-12-28", "ora": "13:50"}, {"data": "2026-12-28", "ora": "15:45"}, {"data": "2026-12-28", "ora": "16:30"}, {"data": "2026-12-28", "ora": "17:20"}, {"data": "2026-12-28", "ora": "18:20"}, {"data": "2026-12-28", "ora": "20:10"}, {"data": "2026-12-28", "ora": "21:00"},
-      {"data": "2026-12-29", "ora": "11:30"}, {"data": "2026-12-29", "ora": "12:35"}, {"data": "2026-12-29", "ora": "13:50"}, {"data": "2026-12-29", "ora": "15:10"}, {"data": "2026-12-29", "ora": "16:40"}, {"data": "2026-12-29", "ora": "17:20"}, {"data": "2026-12-29", "ora": "18:10"}, {"data": "2026-12-29", "ora": "18:35"}, {"data": "2026-12-29", "ora": "20:10"}, {"data": "2026-12-29", "ora": "21:00"},
       {"data": "2026-12-30", "ora": "11:30"}, {"data": "2026-12-30", "ora": "12:50"}, {"data": "2026-12-30", "ora": "13:50"}, {"data": "2026-12-30", "ora": "15:00"}, {"data": "2026-12-30", "ora": "16:30"}, {"data": "2026-12-30", "ora": "17:20"}, {"data": "2026-12-30", "ora": "18:20"}, {"data": "2026-12-30", "ora": "20:10"}, {"data": "2026-12-30", "ora": "21:00"},
-      {"data": "2026-12-31", "ora": "18:00"}, {"data": "2026-12-31", "ora": "21:30"}]},
-    {"titolo": "Dune: Parte Tre", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "14:00"}, {"data": "2026-12-18", "ora": "17:30"}, {"data": "2026-12-18", "ora": "20:50"}, {"data": "2026-12-18", "ora": "21:45"},
-      {"data": "2026-12-19", "ora": "14:00"}, {"data": "2026-12-19", "ora": "17:30"}, {"data": "2026-12-19", "ora": "20:50"}, {"data": "2026-12-19", "ora": "21:45"},
-      {"data": "2026-12-20", "ora": "10:35"}, {"data": "2026-12-20", "ora": "14:00"}, {"data": "2026-12-20", "ora": "17:30"}, {"data": "2026-12-20", "ora": "20:50"}, {"data": "2026-12-20", "ora": "21:45"},
-      {"data": "2026-12-21", "ora": "17:30"}, {"data": "2026-12-21", "ora": "20:50"}, {"data": "2026-12-21", "ora": "21:45"},
-      {"data": "2026-12-22", "ora": "17:30"}, {"data": "2026-12-22", "ora": "20:50"}, {"data": "2026-12-22", "ora": "21:45"},
-      {"data": "2026-12-23", "ora": "11:35"}, {"data": "2026-12-23", "ora": "14:05"}, {"data": "2026-12-23", "ora": "17:30"}, {"data": "2026-12-23", "ora": "20:50"}, {"data": "2026-12-23", "ora": "21:45"},
-      {"data": "2026-12-25", "ora": "12:00"}, {"data": "2026-12-25", "ora": "13:30"}, {"data": "2026-12-25", "ora": "17:00"}, {"data": "2026-12-25", "ora": "19:20"}, {"data": "2026-12-25", "ora": "22:00"},
-      {"data": "2026-12-26", "ora": "12:00"}, {"data": "2026-12-26", "ora": "13:30"}, {"data": "2026-12-26", "ora": "17:00"}, {"data": "2026-12-26", "ora": "19:20"}, {"data": "2026-12-26", "ora": "22:00"},
-      {"data": "2026-12-27", "ora": "12:00"}, {"data": "2026-12-27", "ora": "17:00"}, {"data": "2026-12-27", "ora": "18:45"}, {"data": "2026-12-27", "ora": "22:00"},
-      {"data": "2026-12-28", "ora": "12:00"}, {"data": "2026-12-28", "ora": "13:30"}, {"data": "2026-12-28", "ora": "17:00"}, {"data": "2026-12-28", "ora": "19:20"}, {"data": "2026-12-28", "ora": "22:00"},
-      {"data": "2026-12-29", "ora": "12:00"}, {"data": "2026-12-29", "ora": "14:40"}, {"data": "2026-12-29", "ora": "17:00"}, {"data": "2026-12-29", "ora": "22:00"},
-      {"data": "2026-12-30", "ora": "12:00"}, {"data": "2026-12-30", "ora": "15:30"}, {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "22:00"}]},
-    {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "15:00"}, {"data": "2026-12-18", "ora": "17:25"}, {"data": "2026-12-18", "ora": "20:30"},
-      {"data": "2026-12-19", "ora": "15:00"}, {"data": "2026-12-19", "ora": "18:10"}, {"data": "2026-12-19", "ora": "20:30"},
-      {"data": "2026-12-20", "ora": "11:00"}, {"data": "2026-12-20", "ora": "14:50"}, {"data": "2026-12-20", "ora": "18:35"}, {"data": "2026-12-20", "ora": "20:30"},
-      {"data": "2026-12-21", "ora": "16:05"}, {"data": "2026-12-21", "ora": "18:35"}, {"data": "2026-12-21", "ora": "20:30"},
-      {"data": "2026-12-22", "ora": "16:10"}, {"data": "2026-12-22", "ora": "18:35"}, {"data": "2026-12-22", "ora": "20:30"},
-      {"data": "2026-12-23", "ora": "11:10"}, {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-23", "ora": "18:15"}, {"data": "2026-12-23", "ora": "20:30"},
-      {"data": "2026-12-25", "ora": "12:20"}, {"data": "2026-12-25", "ora": "15:10"}, {"data": "2026-12-25", "ora": "20:30"},
-      {"data": "2026-12-26", "ora": "12:20"}, {"data": "2026-12-26", "ora": "15:10"}, {"data": "2026-12-26", "ora": "20:30"},
-      {"data": "2026-12-27", "ora": "15:10"}, {"data": "2026-12-27", "ora": "20:30"}, {"data": "2026-12-27", "ora": "22:10"},
-      {"data": "2026-12-28", "ora": "12:20"}, {"data": "2026-12-28", "ora": "15:10"}, {"data": "2026-12-28", "ora": "20:30"},
-      {"data": "2026-12-29", "ora": "11:25"}, {"data": "2026-12-29", "ora": "14:15"}, {"data": "2026-12-29", "ora": "21:50"},
-      {"data": "2026-12-30", "ora": "11:35"}, {"data": "2026-12-30", "ora": "17:40"}, {"data": "2026-12-30", "ora": "20:50"}]},
-    {"titolo": "Hexe - Il regno delle streghe", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-25", "ora": "11:05"}, {"data": "2026-12-26", "ora": "11:05"}, {"data": "2026-12-27", "ora": "11:10"}, {"data": "2026-12-28", "ora": "11:05"}, {"data": "2026-12-29", "ora": "11:05"}, {"data": "2026-12-30", "ora": "11:05"}]},
-    {"titolo": "Oceania (live action 2026)", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-27", "ora": "11:00"}]},
+      {"data": "2026-12-31", "ora": "11:00"}, {"data": "2026-12-31", "ora": "14:15"}, {"data": "2026-12-31", "ora": "18:00"}, {"data": "2026-12-31", "ora": "21:30"},
+      {"data": "2027-01-01", "ora": "15:50"}, {"data": "2027-01-01", "ora": "18:00"}, {"data": "2027-01-01", "ora": "21:30"}]},
     {"titolo": "Bentornati al Sud", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-25", "ora": "13:40"}, {"data": "2026-12-25", "ora": "16:20"}, {"data": "2026-12-25", "ora": "19:00"}, {"data": "2026-12-25", "ora": "21:40"}, {"data": "2026-12-25", "ora": "22:30"}, {"data": "2026-12-25", "ora": "23:45"},
-      {"data": "2026-12-26", "ora": "13:40"}, {"data": "2026-12-26", "ora": "16:20"}, {"data": "2026-12-26", "ora": "19:00"}, {"data": "2026-12-26", "ora": "21:40"}, {"data": "2026-12-26", "ora": "22:30"}, {"data": "2026-12-26", "ora": "23:45"},
-      {"data": "2026-12-27", "ora": "11:00"}, {"data": "2026-12-27", "ora": "13:40"}, {"data": "2026-12-27", "ora": "14:00"}, {"data": "2026-12-27", "ora": "16:20"}, {"data": "2026-12-27", "ora": "19:00"}, {"data": "2026-12-27", "ora": "21:40"}, {"data": "2026-12-27", "ora": "22:30"},
-      {"data": "2026-12-28", "ora": "13:40"}, {"data": "2026-12-28", "ora": "16:20"}, {"data": "2026-12-28", "ora": "19:00"}, {"data": "2026-12-28", "ora": "21:40"}, {"data": "2026-12-28", "ora": "22:30"},
-      {"data": "2026-12-29", "ora": "14:00"}, {"data": "2026-12-29", "ora": "16:20"}, {"data": "2026-12-29", "ora": "19:00"}, {"data": "2026-12-29", "ora": "21:40"}, {"data": "2026-12-29", "ora": "22:30"},
       {"data": "2026-12-30", "ora": "13:35"}, {"data": "2026-12-30", "ora": "14:50"}, {"data": "2026-12-30", "ora": "16:20"}, {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "21:40"}, {"data": "2026-12-30", "ora": "22:40"},
-      {"data": "2026-12-31", "ora": "16:00"}, {"data": "2026-12-31", "ora": "18:40"}, {"data": "2026-12-31", "ora": "21:20"}]},
+      {"data": "2026-12-31", "ora": "11:10"}, {"data": "2026-12-31", "ora": "13:20"}, {"data": "2026-12-31", "ora": "14:25"}, {"data": "2026-12-31", "ora": "16:00"}, {"data": "2026-12-31", "ora": "17:40"}, {"data": "2026-12-31", "ora": "18:40"}, {"data": "2026-12-31", "ora": "19:30"}, {"data": "2026-12-31", "ora": "20:20"}, {"data": "2026-12-31", "ora": "21:20"}, {"data": "2026-12-31", "ora": "22:30"},
+      {"data": "2027-01-01", "ora": "14:20"}, {"data": "2027-01-01", "ora": "16:00"}, {"data": "2027-01-01", "ora": "18:40"}, {"data": "2027-01-01", "ora": "20:00"}, {"data": "2027-01-01", "ora": "21:20"}, {"data": "2027-01-01", "ora": "22:45"}]},
     {"titolo": "Jumanji: Open World", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-25", "ora": "11:15"}, {"data": "2026-12-25", "ora": "14:20"}, {"data": "2026-12-25", "ora": "15:30"}, {"data": "2026-12-25", "ora": "18:30"}, {"data": "2026-12-25", "ora": "21:30"},
-      {"data": "2026-12-26", "ora": "11:15"}, {"data": "2026-12-26", "ora": "14:20"}, {"data": "2026-12-26", "ora": "15:30"}, {"data": "2026-12-26", "ora": "18:30"}, {"data": "2026-12-26", "ora": "21:30"},
-      {"data": "2026-12-27", "ora": "11:20"}, {"data": "2026-12-27", "ora": "12:30"}, {"data": "2026-12-27", "ora": "14:30"}, {"data": "2026-12-27", "ora": "15:30"}, {"data": "2026-12-27", "ora": "18:30"}, {"data": "2026-12-27", "ora": "21:30"},
-      {"data": "2026-12-28", "ora": "11:15"}, {"data": "2026-12-28", "ora": "14:20"}, {"data": "2026-12-28", "ora": "15:30"}, {"data": "2026-12-28", "ora": "18:30"}, {"data": "2026-12-28", "ora": "21:30"},
-      {"data": "2026-12-29", "ora": "11:10"}, {"data": "2026-12-29", "ora": "15:30"}, {"data": "2026-12-29", "ora": "18:30"}, {"data": "2026-12-29", "ora": "20:30"}, {"data": "2026-12-29", "ora": "21:30"},
       {"data": "2026-12-30", "ora": "12:20"}, {"data": "2026-12-30", "ora": "15:20"}, {"data": "2026-12-30", "ora": "16:50"}, {"data": "2026-12-30", "ora": "18:30"}, {"data": "2026-12-30", "ora": "21:50"},
-      {"data": "2026-12-31", "ora": "17:00"}]},
+      {"data": "2026-12-31", "ora": "12:00"}, {"data": "2026-12-31", "ora": "15:00"}, {"data": "2026-12-31", "ora": "16:15"}, {"data": "2026-12-31", "ora": "17:00"}, {"data": "2026-12-31", "ora": "19:00"}, {"data": "2026-12-31", "ora": "22:00"},
+      {"data": "2027-01-01", "ora": "15:00"}, {"data": "2027-01-01", "ora": "17:00"}, {"data": "2027-01-01", "ora": "19:00"}, {"data": "2027-01-01", "ora": "21:45"}]},
+    {"titolo": "Dune: Parte Tre", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "12:00"}, {"data": "2026-12-30", "ora": "15:30"}, {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "22:00"},
+      {"data": "2026-12-31", "ora": "15:10"}, {"data": "2026-12-31", "ora": "21:45"},
+      {"data": "2027-01-01", "ora": "14:05"}, {"data": "2027-01-01", "ora": "22:30"}]},
     {"titolo": "Salute!", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-25", "ora": "11:00"}, {"data": "2026-12-25", "ora": "17:30"}, {"data": "2026-12-25", "ora": "20:00"}, {"data": "2026-12-25", "ora": "23:50"},
-      {"data": "2026-12-26", "ora": "11:00"}, {"data": "2026-12-26", "ora": "17:30"}, {"data": "2026-12-26", "ora": "20:00"}, {"data": "2026-12-26", "ora": "23:50"},
-      {"data": "2026-12-27", "ora": "17:30"}, {"data": "2026-12-27", "ora": "20:00"},
-      {"data": "2026-12-28", "ora": "11:00"}, {"data": "2026-12-28", "ora": "17:30"}, {"data": "2026-12-28", "ora": "20:00"},
-      {"data": "2026-12-29", "ora": "11:20"}, {"data": "2026-12-29", "ora": "17:30"}, {"data": "2026-12-29", "ora": "20:00"},
-      {"data": "2026-12-30", "ora": "11:15"}, {"data": "2026-12-30", "ora": "14:10"}, {"data": "2026-12-30", "ora": "20:00"}, {"data": "2026-12-30", "ora": "22:30"}]},
-    {"titolo": "Il re dei re. La più grande storia mai raccontata", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-28", "ora": "11:05"}, {"data": "2026-12-30", "ora": "11:00"}]},
-    {"titolo": "BTS World Tour Arirang in Jakarta: Live Viewing", "regia": "", "durata": "", "nota": "Lingua originale", "proiezioni": [
-      {"data": "2026-12-29", "ora": "12:45"}]},
+      {"data": "2026-12-30", "ora": "11:15"}, {"data": "2026-12-30", "ora": "14:10"}, {"data": "2026-12-30", "ora": "20:00"}, {"data": "2026-12-30", "ora": "22:30"},
+      {"data": "2026-12-31", "ora": "11:30"}, {"data": "2026-12-31", "ora": "13:45"}, {"data": "2026-12-31", "ora": "20:00"},
+      {"data": "2027-01-01", "ora": "20:40"}]},
     {"titolo": "Rocky sono io", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-31", "ora": "21:00"}]},
-    {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "", "durata": "", "nota": "Anteprima", "proiezioni": [
-      {"data": "2026-12-31", "ora": "16:30"}]}
+      {"data": "2026-12-31", "ora": "11:45"}, {"data": "2026-12-31", "ora": "14:45"}, {"data": "2026-12-31", "ora": "17:50"}, {"data": "2026-12-31", "ora": "21:00"}, {"data": "2026-12-31", "ora": "22:15"},
+      {"data": "2027-01-01", "ora": "14:40"}, {"data": "2027-01-01", "ora": "17:50"}, {"data": "2027-01-01", "ora": "21:00"}]},
+    {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "11:35"}, {"data": "2026-12-30", "ora": "17:40"}, {"data": "2026-12-30", "ora": "20:50"},
+      {"data": "2026-12-31", "ora": "18:30"},
+      {"data": "2027-01-01", "ora": "17:30"}]},
+    {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-31", "ora": "11:00"}, {"data": "2026-12-31", "ora": "14:00"}, {"data": "2026-12-31", "ora": "16:30"},
+      {"data": "2027-01-01", "ora": "14:00"}, {"data": "2027-01-01", "ora": "16:30"}]},
+    {"titolo": "Hexe - Il regno delle streghe", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "11:05"}, {"data": "2026-12-31", "ora": "12:30"}]},
+    {"titolo": "Il re dei re. La più grande storia mai raccontata", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "11:00"}]},
+    {"titolo": "Cambiare l'acqua ai fiori", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "18:30"}]},
+    {"titolo": "Werwulf", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "15:30"}, {"data": "2027-01-01", "ora": "19:30"}, {"data": "2027-01-01", "ora": "22:00"}, {"data": "2027-01-01", "ora": "23:10"}]}
    ]
   },
   {
@@ -566,31 +362,11 @@
     }
    ],
    "film": [
-    {
-     "titolo": "Dune: Parte Tre",
-     "regia": "Denis Villeneuve",
-     "durata": "150 minuti",
+    {"titolo": "Dune: Parte Tre", "regia": "Denis Villeneuve", "durata": "150 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-18", "ora": "21:00"},
-      {"data": "2026-12-19", "ora": "21:00"},
-      {"data": "2026-12-20", "ora": "21:00"},
-      {"data": "2026-12-21", "ora": "21:00"},
-      {"data": "2026-12-22", "ora": "21:00"},
-      {"data": "2026-12-23", "ora": "21:00"},
-      {"data": "2026-12-24", "ora": "21:00"},
-      {"data": "2026-12-25", "ora": "21:00"},
-      {"data": "2026-12-26", "ora": "21:00"},
-      {"data": "2026-12-27", "ora": "21:00"},
-      {"data": "2026-12-28", "ora": "21:00"},
-      {"data": "2026-12-29", "ora": "21:00"},
-      {"data": "2026-12-30", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Cambiare l'acqua ai fiori",
-     "regia": "Jean-Pierre Jeunet",
-     "durata": "132 minuti",
+      {"data": "2026-12-30", "ora": "21:00"}]},
+    {"titolo": "Cambiare l'acqua ai fiori", "regia": "Jean-Pierre Jeunet", "durata": "132 minuti",
      "nota": "Versione originale con sottotitoli in italiano; giovedì 31 dicembre anteprima nazionale alle 21.30, biglietto 15 euro",
      "proiezioni": [
       {"data": "2026-12-31", "ora": "21:30"},
@@ -599,50 +375,28 @@
       {"data": "2027-01-07", "ora": "21:00"},
       {"data": "2027-01-08", "ora": "21:00"},
       {"data": "2027-01-09", "ora": "21:00"},
-      {"data": "2027-01-10", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Rocky sono io",
-     "regia": "Peter Farrelly",
-     "durata": "127 minuti",
+      {"data": "2027-01-10", "ora": "21:00"}]},
+    {"titolo": "Rocky sono io", "regia": "Peter Farrelly", "durata": "127 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
       {"data": "2027-01-01", "ora": "21:00"},
       {"data": "2027-01-02", "ora": "21:00"},
       {"data": "2027-01-03", "ora": "21:00"},
-      {"data": "2027-01-04", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "La luce del mondo",
-     "regia": "Tom Bancroft e John J. Schafer",
-     "durata": "95 minuti",
+      {"data": "2027-01-04", "ora": "21:00"}]},
+    {"titolo": "Fargo", "regia": "Joel Coen", "durata": "98 minuti",
+     "nota": "Versione restaurata in 4K, originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-11", "ora": "21:00"}]},
+    {"titolo": "La luce del mondo", "regia": "Tom Bancroft e John J. Schafer", "durata": "95 minuti",
      "nota": "Versione italiana, proiezione speciale alle 15 sul ledwall a libreria aperta",
      "proiezioni": [
       {"data": "2027-01-16", "ora": "15:00"},
-      {"data": "2027-01-17", "ora": "15:00"}
-     ]
-    },
-    {
-     "titolo": "Fargo",
-     "regia": "Joel Coen",
-     "durata": "98 minuti",
-     "nota": "Versione restaurata in 4K, originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2027-01-11", "ora": "21:00"}
-     ]
-    },
-    {
-     "titolo": "Lucio",
-     "regia": "Ambrogio Lo Giudice",
-     "durata": "109 minuti",
+      {"data": "2027-01-17", "ora": "15:00"}]},
+    {"titolo": "Lucio", "regia": "Ambrogio Lo Giudice", "durata": "109 minuti",
      "nota": "Versione italiana",
      "proiezioni": [
       {"data": "2027-01-18", "ora": "21:00"},
-      {"data": "2027-01-19", "ora": "21:00"}
-     ]
-    }
+      {"data": "2027-01-19", "ora": "21:00"}]}
    ]
   },
   {
@@ -671,61 +425,83 @@
     }
    ],
    "film": [
-    {"titolo": "Il caso Marie Claire", "regia": "Lauriane Escaffre e Yvo Muller", "durata": "102 minuti",
-     "nota": "In versione originale francese con sottotitoli sabato 26 e domenica 27 alle 13",
-     "proiezioni": [
-      {"data": "2026-12-18", "ora": "21:00"},
-      {"data": "2026-12-19", "ora": "19:00"},
-      {"data": "2026-12-20", "ora": "16:40"},
-      {"data": "2026-12-22", "ora": "16:30"},
-      {"data": "2026-12-25", "ora": "16:30"},
-      {"data": "2026-12-26", "ora": "20:40"},
-      {"data": "2026-12-27", "ora": "13:00"}, {"data": "2026-12-27", "ora": "19:15"},
-      {"data": "2027-01-01", "ora": "15:30"}]},
     {"titolo": "I Swear - È più forte di me", "regia": "Kirk Jones", "durata": "120 minuti",
-     "nota": "In versione originale inglese con sottotitoli venerdì 25 alle 21, sabato 26 alle 16, domenica 27 alle 21.15, martedì 29 alle 18.30, mercoledì 30 alle 21.15 e venerdì 1 gennaio",
+     "nota": "In versione originale inglese con sottotitoli mercoledì 30 dicembre alle 21.15, venerdì 1 gennaio, sabato 2 alle 13, domenica 3 alle 21, lunedì 4, martedì 5 alle 16, mercoledì 6 alle 18.15, venerdì 8, domenica 10 alle 17 e mercoledì 13",
      "proiezioni": [
-      {"data": "2026-12-18", "ora": "16:30"}, {"data": "2026-12-18", "ora": "18:40"},
-      {"data": "2026-12-19", "ora": "16:45"}, {"data": "2026-12-19", "ora": "21:15"},
-      {"data": "2026-12-20", "ora": "13:00"}, {"data": "2026-12-20", "ora": "18:40"},
-      {"data": "2026-12-21", "ora": "21:00"},
-      {"data": "2026-12-23", "ora": "18:40"},
-      {"data": "2026-12-25", "ora": "18:40"}, {"data": "2026-12-25", "ora": "21:00"},
-      {"data": "2026-12-26", "ora": "16:00"}, {"data": "2026-12-26", "ora": "18:15"},
-      {"data": "2026-12-27", "ora": "17:00"}, {"data": "2026-12-27", "ora": "21:15"},
-      {"data": "2026-12-29", "ora": "16:15"}, {"data": "2026-12-29", "ora": "18:30"},
       {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "21:15"},
-      {"data": "2027-01-01", "ora": "17:30"}, {"data": "2027-01-01", "ora": "21:30"}]},
+      {"data": "2027-01-01", "ora": "17:30"}, {"data": "2027-01-01", "ora": "21:30"},
+      {"data": "2027-01-02", "ora": "13:00"}, {"data": "2027-01-02", "ora": "17:20"}, {"data": "2027-01-02", "ora": "21:15"},
+      {"data": "2027-01-03", "ora": "17:00"}, {"data": "2027-01-03", "ora": "21:00"},
+      {"data": "2027-01-04", "ora": "21:00"},
+      {"data": "2027-01-05", "ora": "16:00"}, {"data": "2027-01-05", "ora": "18:30"},
+      {"data": "2027-01-06", "ora": "13:15"}, {"data": "2027-01-06", "ora": "18:15"},
+      {"data": "2027-01-07", "ora": "21:00"},
+      {"data": "2027-01-08", "ora": "18:45"},
+      {"data": "2027-01-09", "ora": "15:00"}, {"data": "2027-01-09", "ora": "21:15"},
+      {"data": "2027-01-10", "ora": "17:00"}, {"data": "2027-01-10", "ora": "19:15"},
+      {"data": "2027-01-11", "ora": "18:00"},
+      {"data": "2027-01-12", "ora": "16:00"},
+      {"data": "2027-01-13", "ora": "21:00"}]},
     {"titolo": "Fatherland", "regia": "Pawel Pawlikowski", "durata": "85 minuti",
      "nota": "Versione originale tedesca con sottotitoli",
      "proiezioni": [
-      {"data": "2026-12-19", "ora": "15:00"}, {"data": "2026-12-21", "ora": "19:00"}, {"data": "2026-12-26", "ora": "11:30"}, {"data": "2026-12-30", "ora": "16:00"}, {"data": "2026-12-31", "ora": "18:00"}, {"data": "2027-01-01", "ora": "19:45"}]},
-    {"titolo": "Se domani non torno", "regia": "Paola Randi", "durata": "107 minuti", "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-20", "ora": "11:00"}, {"data": "2026-12-21", "ora": "17:00"}, {"data": "2026-12-27", "ora": "11:00"}]},
+      {"data": "2026-12-30", "ora": "16:00"},
+      {"data": "2026-12-31", "ora": "18:00"},
+      {"data": "2027-01-01", "ora": "19:45"},
+      {"data": "2027-01-02", "ora": "19:30"},
+      {"data": "2027-01-03", "ora": "19:15"},
+      {"data": "2027-01-06", "ora": "11:30"},
+      {"data": "2027-01-09", "ora": "19:15"}]},
     {"titolo": "Pesciolino e Superverme", "regia": "A. Bain, A. Martin, J. Hamman e S. Scrimgeour", "durata": "60 minuti", "nota": "",
      "proiezioni": [
-      {"data": "2026-12-20", "ora": "15:30"}, {"data": "2026-12-24", "ora": "16:30"}, {"data": "2026-12-30", "ora": "17:40"}]},
+      {"data": "2026-12-30", "ora": "17:40"},
+      {"data": "2027-01-03", "ora": "15:45"},
+      {"data": "2027-01-10", "ora": "15:45"}]},
+    {"titolo": "Lorenzo - L'incredibile avventura di Jovanotti", "regia": "Dario Zonta e Carlo Zoratti", "durata": "84 minuti", "nota": "",
+     "proiezioni": [
+      {"data": "2026-12-31", "ora": "16:15"}]},
     {"titolo": "All'improvviso - All of a Sudden", "regia": "Ryûsuke Hamaguchi", "durata": "196 minuti",
      "nota": "Anteprima, versione originale giapponese e francese con sottotitoli",
      "proiezioni": [
       {"data": "2026-12-31", "ora": "21:30"}]},
+    {"titolo": "Il caso Marie Claire", "regia": "Lauriane Escaffre e Yvo Muller", "durata": "102 minuti", "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-01", "ora": "15:30"}]},
+    {"titolo": "Se domani non torno", "regia": "Paola Randi", "durata": "107 minuti", "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "11:00"},
+      {"data": "2027-01-03", "ora": "13:40"},
+      {"data": "2027-01-06", "ora": "20:40"}]},
+    {"titolo": "Dov'è la Fiesta?", "regia": "Niccolò Gentili", "durata": "102 minuti", "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "15:15"},
+      {"data": "2027-01-07", "ora": "16:30"},
+      {"data": "2027-01-10", "ora": "21:30"}]},
     {"titolo": "La Gradiva", "regia": "Marine Atlan", "durata": "145 minuti",
-     "nota": "Versione originale francese con sottotitoli",
+     "nota": "Versione originale francese con sottotitoli; martedì 12 gennaio ingresso a 4 euro per tutti",
      "proiezioni": [
-      {"data": "2026-12-22", "ora": "21:00"}, {"data": "2026-12-23", "ora": "16:00"}, {"data": "2026-12-26", "ora": "13:15"}, {"data": "2026-12-29", "ora": "20:45"}]},
-    {"titolo": "Dov'è la Fiesta?", "regia": "Niccolò Gentili", "durata": "102 minuti",
-     "nota": "",
+      {"data": "2027-01-03", "ora": "11:00"},
+      {"data": "2027-01-05", "ora": "21:00"},
+      {"data": "2027-01-08", "ora": "16:00"},
+      {"data": "2027-01-12", "ora": "18:15"}]},
+    {"titolo": "Wildwood - I segreti del bosco proibito", "regia": "Travis Knight", "durata": "139 minuti", "nota": "",
      "proiezioni": [
-      {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-24", "ora": "17:45"}, {"data": "2026-12-28", "ora": "16:15"}]},
-    {"titolo": "Lorenzo - L'incredibile avventura di Jovanotti", "regia": "Dario Zonta e Carlo Zoratti", "durata": "84 minuti",
-     "nota": "",
+      {"data": "2027-01-04", "ora": "18:00"},
+      {"data": "2027-01-06", "ora": "15:30"}]},
+    {"titolo": "Dio ride", "regia": "Giovanni Veronesi", "durata": "114 minuti", "nota": "",
      "proiezioni": [
-      {"data": "2026-12-27", "ora": "15:15"}, {"data": "2026-12-28", "ora": "18:15"}, {"data": "2026-12-31", "ora": "16:15"}]},
-    {"titolo": "Un weekend artificiale", "regia": "Leonardo Pieraccioni", "durata": "91 minuti",
-     "nota": "Proiezione accessibile alla presenza del regista Leonardo Pieraccioni, riservata su prenotazione",
+      {"data": "2027-01-07", "ora": "18:30"},
+      {"data": "2027-01-08", "ora": "21:00"},
+      {"data": "2027-01-09", "ora": "17:15"},
+      {"data": "2027-01-10", "ora": "13:30"},
+      {"data": "2027-01-13", "ora": "17:00"}]},
+    {"titolo": "Fargo", "regia": "Joel e Ethan Coen", "durata": "98 minuti",
+     "nota": "Versione originale inglese con sottotitoli",
      "proiezioni": [
-      {"data": "2026-12-28", "ora": "21:00"}]}
+      {"data": "2027-01-10", "ora": "11:30"},
+      {"data": "2027-01-11", "ora": "16:00"}, {"data": "2027-01-11", "ora": "21:00"},
+      {"data": "2027-01-12", "ora": "21:00"},
+      {"data": "2027-01-13", "ora": "19:00"}]}
    ]
   },
   {
@@ -750,69 +526,53 @@
     }
    ],
    "film": [
-    {"titolo": "Fjord", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-18", "ora": "16:00"},
-      {"data": "2026-12-19", "ora": "16:15"},
-      {"data": "2026-12-20", "ora": "21:00"},
-      {"data": "2026-12-23", "ora": "21:15"},
-      {"data": "2026-12-24", "ora": "18:30"},
-      {"data": "2026-12-25", "ora": "18:45"},
-      {"data": "2026-12-26", "ora": "14:45"},
-      {"data": "2026-12-27", "ora": "21:15"}]},
-    {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "In versione originale sottotitolata lunedì 28 e mercoledì 30", "proiezioni": [
-      {"data": "2026-12-23", "ora": "19:00"},
-      {"data": "2026-12-24", "ora": "21:15"},
-      {"data": "2026-12-25", "ora": "16:45"},
-      {"data": "2026-12-26", "ora": "21:15"},
-      {"data": "2026-12-27", "ora": "16:45"},
-      {"data": "2026-12-28", "ora": "19:00"},
-      {"data": "2026-12-29", "ora": "19:00"},
-      {"data": "2026-12-30", "ora": "19:15"}]},
-    {"titolo": "Club Kid", "regia": "", "durata": "", "nota": "In versione originale sottotitolata venerdì 25 e lunedì 28", "proiezioni": [
-      {"data": "2026-12-23", "ora": "16:30"},
-      {"data": "2026-12-24", "ora": "16:15"},
-      {"data": "2026-12-25", "ora": "21:15"},
-      {"data": "2026-12-26", "ora": "19:00"},
-      {"data": "2026-12-27", "ora": "19:00"},
-      {"data": "2026-12-28", "ora": "21:15"},
-      {"data": "2026-12-29", "ora": "15:00"}]},
-    {"titolo": "Mary Anning", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-25", "ora": "15:15"},
-      {"data": "2026-12-27", "ora": "15:00"}]},
-    {"titolo": "Radio Praga", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-28", "ora": "15:00"},
-      {"data": "2026-12-30", "ora": "21:15"}]},
     {"titolo": "Il corsetto - Iron boy", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-26", "ora": "17:15"},
-      {"data": "2026-12-28", "ora": "17:15"},
-      {"data": "2026-12-29", "ora": "17:15"},
       {"data": "2026-12-30", "ora": "15:30"},
-      {"data": "2027-01-02", "ora": "11:00"}]},
-    {"titolo": "La gabbianella e il gatto", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-26", "ora": "11:00"}]},
-    {"titolo": "Scrooge e gli spiriti del Natale", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-27", "ora": "11:00"}]},
+      {"data": "2027-01-02", "ora": "11:00"},
+      {"data": "2027-01-03", "ora": "15:00"},
+      {"data": "2027-01-05", "ora": "15:15"}]},
     {"titolo": "Io sono l'assente - Storia incompleta di un disadattato di successo", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "17:00"}]},
-    {"titolo": "La bola negra", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "17:30"}]},
+    {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "In versione originale sottotitolata", "proiezioni": [
+      {"data": "2026-12-30", "ora": "19:15"}]},
+    {"titolo": "Radio Praga", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2026-12-30", "ora": "21:15"}]},
+    {"titolo": "The debut - La grande occasione", "regia": "", "durata": "", "nota": "In versione originale sottotitolata alle 21.15 di venerdì 1, domenica 3 e lunedì 4 gennaio", "proiezioni": [
+      {"data": "2026-12-31", "ora": "18:00"},
+      {"data": "2027-01-01", "ora": "17:15"}, {"data": "2027-01-01", "ora": "21:15"},
+      {"data": "2027-01-02", "ora": "19:00"},
+      {"data": "2027-01-03", "ora": "21:15"},
+      {"data": "2027-01-04", "ora": "17:15"}, {"data": "2027-01-04", "ora": "21:15"},
+      {"data": "2027-01-05", "ora": "19:15"},
+      {"data": "2027-01-06", "ora": "19:00"},
+      {"data": "2027-01-07", "ora": ""}]},
+    {"titolo": "La bola negra", "regia": "", "durata": "", "nota": "Giovedì 31 dicembre in versione originale sottotitolata", "proiezioni": [
       {"data": "2026-12-31", "ora": "21:00"},
       {"data": "2027-01-14", "ora": ""},
       {"data": "2027-01-15", "ora": ""},
       {"data": "2027-01-16", "ora": ""},
       {"data": "2027-01-17", "ora": ""}]},
-    {"titolo": "The debut - La grande occasione", "regia": "", "durata": "", "nota": "Martedì 29 in versione originale sottotitolata", "proiezioni": [
-      {"data": "2026-12-29", "ora": "21:15"},
-      {"data": "2027-01-01", "ora": ""},
-      {"data": "2027-01-02", "ora": ""},
-      {"data": "2027-01-03", "ora": ""},
-      {"data": "2027-01-04", "ora": ""},
-      {"data": "2027-01-05", "ora": ""},
-      {"data": "2027-01-06", "ora": ""},
-      {"data": "2027-01-07", "ora": ""}]},
+    {"titolo": "La Venere elettrica", "regia": "", "durata": "", "nota": "In versione originale sottotitolata venerdì 1 gennaio alle 19 e martedì 5 alle 21.15", "proiezioni": [
+      {"data": "2027-01-01", "ora": "15:00"}, {"data": "2027-01-01", "ora": "19:00"},
+      {"data": "2027-01-02", "ora": "16:30"}, {"data": "2027-01-02", "ora": "21:15"},
+      {"data": "2027-01-03", "ora": "16:45"}, {"data": "2027-01-03", "ora": "19:00"},
+      {"data": "2027-01-04", "ora": "15:00"}, {"data": "2027-01-04", "ora": "19:00"},
+      {"data": "2027-01-05", "ora": "17:00"}, {"data": "2027-01-05", "ora": "21:15"},
+      {"data": "2027-01-06", "ora": "16:45"}, {"data": "2027-01-06", "ora": "21:00"}]},
+    {"titolo": "La gabbianella e il gatto", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-02", "ora": "15:00"},
+      {"data": "2027-01-06", "ora": "15:00"}]},
     {"titolo": "Kiki - Consegne a domicilio", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-03", "ora": "11:00"}]},
     {"titolo": "Il canto segreto", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2027-01-06", "ora": "11:00"}]}
+      {"data": "2027-01-06", "ora": "11:00"}]},
+    {"titolo": "Artificial", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-18", "ora": ""},
+      {"data": "2027-01-19", "ora": ""},
+      {"data": "2027-01-20", "ora": ""}]},
+    {"titolo": "You can see everything", "regia": "", "durata": "", "nota": "In versione originale sottotitolata", "proiezioni": [
+      {"data": "2027-01-22", "ora": "21:00"},
+      {"data": "2027-01-24", "ora": "21:00"}]}
    ]
   },
   {
@@ -840,83 +600,74 @@
     {"titolo": "Wild Horse Nine", "regia": "Martin McDonagh", "durata": "116 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-23", "ora": "21:00"}, {"data": "2026-12-25", "ora": "19:00"}, {"data": "2026-12-30", "ora": "15:00"}, {"data": "2026-12-31", "ora": "15:00"}]},
-    {"titolo": "Wildwood - I segreti del bosco proibito", "regia": "Travis Knight", "durata": "132 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-26", "ora": "15:00"}]},
-    {"titolo": "Le cose che posso cambiare", "regia": "Serena Mannelli e Federico Micali", "durata": "79 minuti",
-     "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-28", "ora": "18:30"}]},
+      {"data": "2026-12-30", "ora": "15:00"}, {"data": "2026-12-31", "ora": "15:00"}]},
     {"titolo": "Look Back", "regia": "Hirokazu Kore-eda", "durata": "100 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-24", "ora": "19:00"}, {"data": "2026-12-29", "ora": "15:00"}, {"data": "2026-12-30", "ora": "17:00"}]},
-    {"titolo": "Coward", "regia": "Lukas Dhont", "durata": "127 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-26", "ora": "21:00"}, {"data": "2026-12-27", "ora": "21:00"}, {"data": "2026-12-30", "ora": "21:00"}, {"data": "2026-12-31", "ora": "19:00"}]},
-    {"titolo": "Club Kid", "regia": "Jordan Firstman", "durata": "122 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-29", "ora": "21:00"}]},
-    {"titolo": "The Brightness e Bright Star", "regia": "Freya Silas Finch; Jane Campion", "durata": "",
-     "nota": "Rassegna Ribelli nella tempesta. Il cinema di Jane Campion: il corto The Brightness (13 minuti) e a seguire Bright Star (119 minuti), versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-28", "ora": "20:30"}]},
-    {"titolo": "Crispy, Trecciolina e la lettera a Babbo Natale", "regia": "Edmunds Jansons e Dace Riduze", "durata": "33 minuti",
-     "nota": "Cinefilante alla Compagnia, film per piccoli",
-     "proiezioni": [
-      {"data": "2026-12-27", "ora": "17:00"}]},
+      {"data": "2026-12-30", "ora": "17:00"}]},
     {"titolo": "Trainspotting", "regia": "Danny Boyle", "durata": "94 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-24", "ora": "21:00"}, {"data": "2026-12-30", "ora": "19:00"}]},
-    {"titolo": "La storia infinita", "regia": "Wolfgang Petersen", "durata": "102 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], versione restaurata, in italiano",
+      {"data": "2026-12-30", "ora": "19:00"}]},
+    {"titolo": "Coward", "regia": "Lukas Dhont", "durata": "127 minuti",
+     "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-25", "ora": "17:00"}, {"data": "2026-12-29", "ora": "11:00"}]},
-    {"titolo": "Hannah e le sue sorelle", "regia": "Woody Allen", "durata": "107 minuti",
+      {"data": "2026-12-30", "ora": "21:00"}, {"data": "2026-12-31", "ora": "19:00"}, {"data": "2027-01-01", "ora": "18:30"}, {"data": "2027-01-02", "ora": "21:00"}, {"data": "2027-01-04", "ora": "18:30"}, {"data": "2027-01-05", "ora": "15:00"}]},
+    {"titolo": "Il silenzio degli innocenti", "regia": "Jonathan Demme", "durata": "119 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-25", "ora": "21:00"}]},
-    {"titolo": "Chi ha paura di Virginia Woolf?", "regia": "Mike Nichols", "durata": "131 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-26", "ora": "18:00"}]},
-    {"titolo": "Il mago di Oz", "regia": "Victor Fleming", "durata": "102 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-27", "ora": "15:00"}]},
-    {"titolo": "Tutti gli uomini del presidente", "regia": "Alan J. Pakula", "durata": "138 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-27", "ora": "18:30"}]},
-    {"titolo": "Taxi Driver", "regia": "Martin Scorsese", "durata": "114 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-28", "ora": "15:00"}]},
-    {"titolo": "Pagemaster - L'avventura meravigliosa", "regia": "Joe Johnston e Pixote Hunt", "durata": "80 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-28", "ora": "17:00"}]},
-    {"titolo": "Alice nel Paese delle Meraviglie", "regia": "", "durata": "75 minuti",
-     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
-     "proiezioni": [
-      {"data": "2026-12-29", "ora": "17:00"}]},
-    {"titolo": "Carrie - Lo sguardo di Satana", "regia": "Brian De Palma", "durata": "98 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-29", "ora": "19:00"}]},
+      {"data": "2026-12-31", "ora": "17:00"}]},
     {"titolo": "California Suite", "regia": "Herbert Ross", "durata": "103 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
       {"data": "2026-12-31", "ora": "21:15"}]},
-    {"titolo": "Il silenzio degli innocenti", "regia": "Jonathan Demme", "durata": "119 minuti",
+    {"titolo": "Alice nel Paese delle Meraviglie", "regia": "", "durata": "75 minuti",
+     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
+     "proiezioni": [
+      {"data": "2027-01-01", "ora": "17:00"}]},
+    {"titolo": "La maschera della morte rossa", "regia": "Roger Corman", "durata": "90 minuti",
      "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-23", "ora": "15:00"}, {"data": "2026-12-31", "ora": "17:00"}]}
+      {"data": "2027-01-01", "ora": "21:00"}]},
+    {"titolo": "Notorious - L'amante perduta", "regia": "Alfred Hitchcock", "durata": "101 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "15:00"}]},
+    {"titolo": "Pomi d'ottone e manici di scopa", "regia": "Robert Stevenson", "durata": "112 minuti",
+     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "17:00"}]},
+    {"titolo": "I Tenenbaum", "regia": "Wes Anderson", "durata": "110 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-02", "ora": "19:00"}]},
+    {"titolo": "Il mago di Oz", "regia": "Victor Fleming", "durata": "102 minuti",
+     "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
+     "proiezioni": [
+      {"data": "2027-01-03", "ora": "15:00"}]},
+    {"titolo": "Le cose che posso cambiare", "regia": "Serena Mannelli e Federico Micali", "durata": "79 minuti", "nota": "",
+     "proiezioni": [
+      {"data": "2027-01-03", "ora": "17:00"}, {"data": "2027-01-05", "ora": "19:00"}]},
+    {"titolo": "Uscivamo molto la notte", "regia": "Stefano Pistolini", "durata": "75 minuti",
+     "nota": "Evento speciale, unica proiezione",
+     "proiezioni": [
+      {"data": "2027-01-03", "ora": "19:00"}]},
+    {"titolo": "Club Kid", "regia": "Jordan Firstman", "durata": "122 minuti",
+     "nota": "Versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-03", "ora": "21:00"}, {"data": "2027-01-05", "ora": "21:00"}]},
+    {"titolo": "Il gigante", "regia": "George Stevens", "durata": "198 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-04", "ora": "15:00"}]},
+    {"titolo": "In conversation with Jack Maurer e Il potere del cane", "regia": "Hash; Jane Campion", "durata": "",
+     "nota": "Rassegna Ribelli nella tempesta. Il cinema di Jane Campion: il corto In conversation with Jack Maurer (15 minuti) e a seguire Il potere del cane (126 minuti), versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-04", "ora": "20:30"}]},
+    {"titolo": "L'invasione degli ultracorpi", "regia": "Don Siegel", "durata": "80 minuti",
+     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
+     "proiezioni": [
+      {"data": "2027-01-05", "ora": "17:30"}]}
    ]
   }
  ]
