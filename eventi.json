@@ -1,118 +1,128 @@
 {
- "edizione": "24-27dic2026",
- "titolo": "24–27 dicembre 2026",
- "url": "https://mugelloeventi.it/weekend/24-27dic2026/",
+ "edizione": "1-3gen2027",
+ "titolo": "1–3 gennaio 2027",
+ "url": "https://mugelloeventi.it/weekend/1-3gen2027/",
  "aggiornato": "2026-12-30",
  "eventi": [
   {
-   "titolo": "Il Fusigno e il presepe vivente di Londa",
-   "quando": "Giovedì 24 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-24",
-   "luogo": "Piazza della Repubblica, Londa",
-   "comune": "Londa",
-   "cslug": "londa",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/il-fusigno-e-il-presepe-vivente-di-londa/"
-  },
-  {
-   "titolo": "Presepe vivente di Santa Brigida",
-   "quando": "Giovedì 24 e sabato 26 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-26",
-   "luogo": "Sotto la chiesa parrocchiale, Santa Brigida",
+   "titolo": "Concerto di Capodanno",
+   "quando": "Venerdì 1 gennaio 2027",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-01",
+   "luogo": "Teatro Cinema Italia, Pontassieve",
    "comune": "Pontassieve",
    "cslug": "pontassieve",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/presepe-vivente-di-santa-brigida/"
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/concerto-di-capodanno/"
   },
   {
-   "titolo": "Presepe vivente di Rufina",
-   "quando": "Giovedì 24 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-24",
-   "luogo": "Piazza Umberto I, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/presepe-vivente-di-rufina/"
+   "titolo": "Presepe artigianale di Doccia",
+   "quando": "Venerdì 1 e domenica 3 gennaio 2027",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-03",
+   "luogo": "Pieve di Sant'Andrea a Doccia, Pontassieve",
+   "comune": "Pontassieve",
+   "cslug": "pontassieve",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/presepe-artigianale-di-doccia/"
   },
   {
-   "titolo": "Stella del Natale, la Vigilia a Vicchio",
-   "quando": "Giovedì 24 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-24",
-   "luogo": "Piazza Giotto, Vicchio",
-   "comune": "Vicchio",
-   "cslug": "vicchio",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/stella-del-natale-la-vigilia-a-vicchio/"
-  },
-  {
-   "titolo": "Messa di Natale con la cioccolata calda",
-   "quando": "Giovedì 24 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-24",
-   "luogo": "Chiesa di Santo Stefano, Grezzano",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/messa-di-natale-con-la-cioccolata-calda/"
-  },
-  {
-   "titolo": "Pista sul ghiaccio (tutto il weekend)",
-   "quando": "Giovedì 24 dicembre 2026",
-   "inizio": "2026-12-24",
-   "fine": "2026-12-24",
+   "titolo": "Pista sul ghiaccio",
+   "quando": "Da venerdì 1 a domenica 3 gennaio 2027",
+   "inizio": "2027-01-01",
+   "fine": "2027-01-03",
    "luogo": "Foro Boario, Borgo San Lorenzo",
    "comune": "Borgo San Lorenzo",
    "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/pista-sul-ghiaccio/"
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/pista-sul-ghiaccio/"
   },
   {
-   "titolo": "Concerto di Santo Stefano, Trio Mila",
-   "quando": "Sabato 26 dicembre 2026",
-   "inizio": "2026-12-26",
-   "fine": "2026-12-26",
-   "luogo": "Chiesa di Santo Stefano, Grezzano",
+   "titolo": "CPM Sport Day con la Mugello Social Run",
+   "quando": "Sabato 2 gennaio 2027",
+   "inizio": "2027-01-02",
+   "fine": "2027-01-02",
+   "luogo": "Centro Piscine Mugello, Borgo San Lorenzo",
    "comune": "Borgo San Lorenzo",
    "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/concerto-di-santo-stefano-trio-mila/"
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/cpm-sport-day-con-la-mugello-social-run/"
   },
   {
-   "titolo": "Santo Stefano a Castiglioni",
-   "quando": "Sabato 26 dicembre 2026",
-   "inizio": "2026-12-26",
-   "fine": "2026-12-26",
-   "luogo": "Pieve di Santo Stefano a Castiglioni, Rufina",
-   "comune": "Rufina",
-   "cslug": "rufina",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/santo-stefano-a-castiglioni/"
+   "titolo": "La Befana e i pony al PIN di Montebonello",
+   "quando": "Sabato 2 gennaio 2027",
+   "inizio": "2027-01-02",
+   "fine": "2027-01-02",
+   "luogo": "Montebonello, Pontassieve",
+   "comune": "Pontassieve",
+   "cslug": "pontassieve",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/la-befana-e-i-pony-al-pin-di-montebonello/"
   },
   {
-   "titolo": "«Scrooge e gli spiriti del Natale»",
-   "quando": "Sabato 26 e domenica 27 dicembre 2026",
-   "inizio": "2026-12-26",
-   "fine": "2026-12-27",
-   "luogo": "Teatro Corsini, Barberino di Mugello",
+   "titolo": "Collezionisti in piazza",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Centro storico, Scarperia",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/collezionisti-in-piazza/"
+  },
+  {
+   "titolo": "Derby Sagginale-Barberino",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Campo di Sagginale, via Ponte d'Annibale",
+   "comune": "Borgo San Lorenzo",
+   "cslug": "borgo-san-lorenzo",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/derby-sagginale-barberino/"
+  },
+  {
+   "titolo": "Derby Cavallina-Vicchio",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Campo Banti, via del Pozzo, Barberino di Mugello",
    "comune": "Barberino di Mugello",
    "cslug": "barberino-di-mugello",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/scrooge-e-gli-spiriti-del-natale/"
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/derby-cavallina-vicchio/"
   },
   {
-   "titolo": "Concerto per cornamusa e organo",
-   "quando": "Domenica 27 dicembre 2026",
-   "inizio": "2026-12-27",
-   "fine": "2026-12-27",
-   "luogo": "Santuario del SS. Crocifisso, Borgo San Lorenzo",
-   "comune": "Borgo San Lorenzo",
-   "cslug": "borgo-san-lorenzo",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/concerto-per-cornamusa-e-organo/"
+   "titolo": "Presepe di pietra di Rincine",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Pieve di Sant'Elena a Rincine, Londa",
+   "comune": "Londa",
+   "cslug": "londa",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/presepe-di-pietra-di-rincine/"
   },
   {
-   "titolo": "Passeggiata dei Presepi",
-   "quando": "Domenica 27 dicembre 2026",
-   "inizio": "2026-12-27",
-   "fine": "2026-12-27",
-   "luogo": "Piazza Verdi, San Francesco (Pelago)",
-   "comune": "Pelago",
-   "cslug": "pelago",
-   "url": "https://mugelloeventi.it/weekend/24-27dic2026/passeggiata-dei-presepi/"
+   "titolo": "Museo di Leprino",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Centro Polivalente, via Montaccianico, Sant'Agata",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/museo-di-leprino/"
+  },
+  {
+   "titolo": "«In… viaggio», di e con Daniele Giangreco",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Piccolo Teatro, Rufina",
+   "comune": "Rufina",
+   "cslug": "rufina",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/in-viaggio-di-e-con-daniele-giangreco/"
+  },
+  {
+   "titolo": "«A piena voce!», Corale Santa Cecilia",
+   "quando": "Domenica 3 gennaio 2027",
+   "inizio": "2027-01-03",
+   "fine": "2027-01-03",
+   "luogo": "Pieve di San Pietro, San Piero a Sieve",
+   "comune": "Scarperia e San Piero",
+   "cslug": "scarperia-e-san-piero",
+   "url": "https://mugelloeventi.it/weekend/1-3gen2027/a-piena-voce-corale-santa-cecilia/"
   }
  ]
 }
