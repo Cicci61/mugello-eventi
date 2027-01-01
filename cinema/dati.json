@@ -2,7 +2,7 @@
  "titolo": "Cinema del Mugello e della Val di Sieve",
  "sottotitolo": "Sette sale e i film in programma, giorno per giorno. In fondo, cinque sale di Firenze",
  "meta": "I cinema del Mugello e della Val di Sieve e i film in programma: Garibaldi di Scarperia, Don Bosco e Giotto di Borgo San Lorenzo, Corsini di Barberino, Giotto di Vicchio, DOP di Firenzuola e Teatro Cinema Italia di Pontassieve. Orari, indirizzi e contatti. In fondo, cinque sale scelte di Firenze.",
- "controllato": "2026-12-30",
+ "controllato": "2027-01-01",
  "cinema": [
   {
    "id": "garibaldi-scarperia",
@@ -56,7 +56,21 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/5055/"
     }
    ],
-   "film": []
+   "film": [
+    {"titolo": "Salute!", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "17:30"}]},
+    {"titolo": "Avengers: Doomsday", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "21:30"}]},
+    {"titolo": "Jumanji: Open World", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-02", "ora": "17:30"},
+      {"data": "2027-01-03", "ora": "17:30"},
+      {"data": "2027-01-06", "ora": "17:30"}]},
+    {"titolo": "Rocky sono io", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-02", "ora": "21:30"},
+      {"data": "2027-01-03", "ora": "21:30"},
+      {"data": "2027-01-04", "ora": "21:30"},
+      {"data": "2027-01-06", "ora": "21:30"}]}
+   ]
   },
   {
    "id": "giotto-borgo",
@@ -79,7 +93,13 @@
      "url": "https://www.mymovies.it/cinema/firenze/borgosanlorenzo/6104/"
     }
    ],
-   "film": []
+   "film": [
+    {"titolo": "Bentornati al Sud", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "16:00"},
+      {"data": "2027-01-01", "ora": "18:00"}]},
+    {"titolo": "Nella gioia e nel dolore", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-01-01", "ora": "21:30"}]}
+   ]
   },
   {
    "id": "corsini-barberino",
@@ -239,12 +259,6 @@
       {"data": "2027-01-01", "ora": "15:30"},
       {"data": "2027-01-02", "ora": "18:30"},
       {"data": "2027-01-03", "ora": "18:30"}]},
-    {"titolo": "Dune: Parte Tre", "regia": "Denis Villeneuve", "durata": "150 minuti", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "17:30"}]},
-    {"titolo": "Nella gioia e nel dolore", "regia": "Ferzan Ozpetek", "durata": "135 minuti", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "21:00"}]},
-    {"titolo": "Exit 8", "regia": "Genki Kawamura", "durata": "95 minuti", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "17:00"}]},
     {"titolo": "Asterix e il regno di Nubia", "regia": "Alexandre Heboyan", "durata": "86 minuti", "nota": "", "proiezioni": [
       {"data": "2027-01-06", "ora": "16:00"}, {"data": "2027-01-06", "ora": "18:30"}]},
     {"titolo": "Cambiare l'acqua ai fiori", "regia": "Jean-Pierre Jeunet", "durata": "132 minuti", "nota": "", "proiezioni": [
@@ -330,10 +344,6 @@
     {"titolo": "Angry Birds 3 - Terremoto in famiglia", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2026-12-31", "ora": "11:00"}, {"data": "2026-12-31", "ora": "14:00"}, {"data": "2026-12-31", "ora": "16:30"},
       {"data": "2027-01-01", "ora": "14:00"}, {"data": "2027-01-01", "ora": "16:30"}]},
-    {"titolo": "Hexe - Il regno delle streghe", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "11:05"}, {"data": "2026-12-31", "ora": "12:30"}]},
-    {"titolo": "Il re dei re. La più grande storia mai raccontata", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "11:00"}]},
     {"titolo": "Cambiare l'acqua ai fiori", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-01", "ora": "18:30"}]},
     {"titolo": "Werwulf", "regia": "", "durata": "", "nota": "", "proiezioni": [
@@ -362,14 +372,9 @@
     }
    ],
    "film": [
-    {"titolo": "Dune: Parte Tre", "regia": "Denis Villeneuve", "durata": "150 minuti",
+    {"titolo": "Cambiare l'acqua ai fiori", "regia": "Jean-Pierre Jeunet", "durata": "132 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
-      {"data": "2026-12-30", "ora": "21:00"}]},
-    {"titolo": "Cambiare l'acqua ai fiori", "regia": "Jean-Pierre Jeunet", "durata": "132 minuti",
-     "nota": "Versione originale con sottotitoli in italiano; giovedì 31 dicembre anteprima nazionale alle 21.30, biglietto 15 euro",
-     "proiezioni": [
-      {"data": "2026-12-31", "ora": "21:30"},
       {"data": "2027-01-05", "ora": "21:00"},
       {"data": "2027-01-06", "ora": "21:00"},
       {"data": "2027-01-07", "ora": "21:00"},
@@ -426,7 +431,7 @@
    ],
    "film": [
     {"titolo": "I Swear - È più forte di me", "regia": "Kirk Jones", "durata": "120 minuti",
-     "nota": "In versione originale inglese con sottotitoli mercoledì 30 dicembre alle 21.15, venerdì 1 gennaio, sabato 2 alle 13, domenica 3 alle 21, lunedì 4, martedì 5 alle 16, mercoledì 6 alle 18.15, venerdì 8, domenica 10 alle 17 e mercoledì 13",
+     "nota": "In versione originale inglese con sottotitoli venerdì 1 gennaio, sabato 2 alle 13, domenica 3 alle 21, lunedì 4, martedì 5 alle 16, mercoledì 6 alle 18.15, venerdì 8, domenica 10 alle 17 e mercoledì 13",
      "proiezioni": [
       {"data": "2026-12-30", "ora": "19:00"}, {"data": "2026-12-30", "ora": "21:15"},
       {"data": "2027-01-01", "ora": "17:30"}, {"data": "2027-01-01", "ora": "21:30"},
@@ -457,13 +462,6 @@
       {"data": "2026-12-30", "ora": "17:40"},
       {"data": "2027-01-03", "ora": "15:45"},
       {"data": "2027-01-10", "ora": "15:45"}]},
-    {"titolo": "Lorenzo - L'incredibile avventura di Jovanotti", "regia": "Dario Zonta e Carlo Zoratti", "durata": "84 minuti", "nota": "",
-     "proiezioni": [
-      {"data": "2026-12-31", "ora": "16:15"}]},
-    {"titolo": "All'improvviso - All of a Sudden", "regia": "Ryûsuke Hamaguchi", "durata": "196 minuti",
-     "nota": "Anteprima, versione originale giapponese e francese con sottotitoli",
-     "proiezioni": [
-      {"data": "2026-12-31", "ora": "21:30"}]},
     {"titolo": "Il caso Marie Claire", "regia": "Lauriane Escaffre e Yvo Muller", "durata": "102 minuti", "nota": "",
      "proiezioni": [
       {"data": "2027-01-01", "ora": "15:30"}]},
@@ -531,12 +529,6 @@
       {"data": "2027-01-02", "ora": "11:00"},
       {"data": "2027-01-03", "ora": "15:00"},
       {"data": "2027-01-05", "ora": "15:15"}]},
-    {"titolo": "Io sono l'assente - Storia incompleta di un disadattato di successo", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "17:30"}]},
-    {"titolo": "Wild Horse Nine", "regia": "", "durata": "", "nota": "In versione originale sottotitolata", "proiezioni": [
-      {"data": "2026-12-30", "ora": "19:15"}]},
-    {"titolo": "Radio Praga", "regia": "", "durata": "", "nota": "", "proiezioni": [
-      {"data": "2026-12-30", "ora": "21:15"}]},
     {"titolo": "The debut - La grande occasione", "regia": "", "durata": "", "nota": "In versione originale sottotitolata alle 21.15 di venerdì 1, domenica 3 e lunedì 4 gennaio", "proiezioni": [
       {"data": "2026-12-31", "ora": "18:00"},
       {"data": "2027-01-01", "ora": "17:15"}, {"data": "2027-01-01", "ora": "21:15"},
@@ -546,8 +538,7 @@
       {"data": "2027-01-05", "ora": "19:15"},
       {"data": "2027-01-06", "ora": "19:00"},
       {"data": "2027-01-07", "ora": ""}]},
-    {"titolo": "La bola negra", "regia": "", "durata": "", "nota": "Giovedì 31 dicembre in versione originale sottotitolata", "proiezioni": [
-      {"data": "2026-12-31", "ora": "21:00"},
+    {"titolo": "La bola negra", "regia": "", "durata": "", "nota": "", "proiezioni": [
       {"data": "2027-01-14", "ora": ""},
       {"data": "2027-01-15", "ora": ""},
       {"data": "2027-01-16", "ora": ""},
@@ -572,7 +563,9 @@
       {"data": "2027-01-20", "ora": ""}]},
     {"titolo": "You can see everything", "regia": "", "durata": "", "nota": "In versione originale sottotitolata", "proiezioni": [
       {"data": "2027-01-22", "ora": "21:00"},
-      {"data": "2027-01-24", "ora": "21:00"}]}
+      {"data": "2027-01-24", "ora": "21:00"}]},
+    {"titolo": "Il bene comune", "regia": "", "durata": "", "nota": "", "proiezioni": [
+      {"data": "2027-02-10", "ora": "17:30"}]}
    ]
   },
   {
@@ -597,30 +590,10 @@
     }
    ],
    "film": [
-    {"titolo": "Wild Horse Nine", "regia": "Martin McDonagh", "durata": "116 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-30", "ora": "15:00"}, {"data": "2026-12-31", "ora": "15:00"}]},
-    {"titolo": "Look Back", "regia": "Hirokazu Kore-eda", "durata": "100 minuti",
-     "nota": "Versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-30", "ora": "17:00"}]},
-    {"titolo": "Trainspotting", "regia": "Danny Boyle", "durata": "94 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-30", "ora": "19:00"}]},
     {"titolo": "Coward", "regia": "Lukas Dhont", "durata": "127 minuti",
      "nota": "Versione originale con sottotitoli in italiano",
      "proiezioni": [
       {"data": "2026-12-30", "ora": "21:00"}, {"data": "2026-12-31", "ora": "19:00"}, {"data": "2027-01-01", "ora": "18:30"}, {"data": "2027-01-02", "ora": "21:00"}, {"data": "2027-01-04", "ora": "18:30"}, {"data": "2027-01-05", "ora": "15:00"}]},
-    {"titolo": "Il silenzio degli innocenti", "regia": "Jonathan Demme", "durata": "119 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-31", "ora": "17:00"}]},
-    {"titolo": "California Suite", "regia": "Herbert Ross", "durata": "103 minuti",
-     "nota": "Rassegna La Compagnia Cult [XMAS Edition], versione originale con sottotitoli in italiano",
-     "proiezioni": [
-      {"data": "2026-12-31", "ora": "21:15"}]},
     {"titolo": "Alice nel Paese delle Meraviglie", "regia": "", "durata": "75 minuti",
      "nota": "Rassegna La Compagnia Family [XMAS Edition], in italiano",
      "proiezioni": [
